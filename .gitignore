@@ -18,7 +18,6 @@ releases/
 
 # Generated document builds and exports
 /output/build/
-/output/reports/*.pdf
 /output/pdf/
 /pdf/
 /dist/
@@ -35,3 +34,5 @@ report/missfont.log
 report/previews/
 report/page-check.png
 repro/
+/docs/research_report/main.pdf
+/docs/research_report/*.out
