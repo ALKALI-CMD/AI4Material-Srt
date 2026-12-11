@@ -1,0 +1,530 @@
+[
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "frozen_mace",
+    "values": [
+      10.429807070570973
+    ],
+    "mean": 10.429807070570973,
+    "sample_sd": null,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "frozen_chgnet",
+    "values": [
+      10.317230224609375
+    ],
+    "mean": 10.317230224609375,
+    "sample_sd": null,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "efs",
+    "values": [
+      6.6526653410136305,
+      8.724867982884632,
+      7.01550081504223
+    ],
+    "mean": 7.464344712980164,
+    "sample_sd": 1.1066171789654173,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "magnetic",
+    "values": [
+      6.656174801172199,
+      8.717131448914017,
+      7.016867990657261
+    ],
+    "mean": 7.463391413581159,
+    "sample_sd": 1.100646606037812,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "auxiliary",
+    "values": [
+      8.464304374646758,
+      5.9563928134352295,
+      7.268094542637016
+    ],
+    "mean": 7.229597243573001,
+    "sample_sd": 1.2543989123245565,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "fusion",
+    "values": [
+      8.442922729035729,
+      5.93200630098778,
+      7.260460208402719
+    ],
+    "mean": 7.211796412808742,
+    "sample_sd": 1.2561653756219668,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "capacity",
+    "values": [
+      7.736849768301113,
+      8.816079351130668,
+      7.033023198633259
+    ],
+    "mean": 7.86198410602168,
+    "sample_sd": 0.8980903421133585,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "chgnet_efsm",
+    "values": [
+      10.317230224609375,
+      10.317230224609375,
+      10.317230224609375
+    ],
+    "mean": 10.317230224609375,
+    "sample_sd": 0.0,
+    "reference": 15.921405983135628,
+    "DFT_setting_range": [
+      10.345579863314924,
+      15.921405983135628
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "frozen_mace",
+    "values": [
+      10.43816561733896
+    ],
+    "mean": 10.43816561733896,
+    "sample_sd": null,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "frozen_chgnet",
+    "values": [
+      9.299513349074989
+    ],
+    "mean": 9.299513349074989,
+    "sample_sd": null,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "efs",
+    "values": [
+      9.305892401298676,
+      10.352711646188009,
+      9.694554017636923
+    ],
+    "mean": 9.784386021707869,
+    "sample_sd": 0.5291596872251516,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "magnetic",
+    "values": [
+      9.30702843901918,
+      10.353006181059238,
+      9.695940730924573
+    ],
+    "mean": 9.785325117000998,
+    "sample_sd": 0.5286866137576194,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "auxiliary",
+    "values": [
+      10.07784017398892,
+      9.28769585052375,
+      9.757188750280296
+    ],
+    "mean": 9.70757492493099,
+    "sample_sd": 0.3974017636163698,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "fusion",
+    "values": [
+      10.077876178741839,
+      9.287433245959708,
+      9.760558963672334
+    ],
+    "mean": 9.708622796124628,
+    "sample_sd": 0.3977725878199274,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "capacity",
+    "values": [
+      9.901929449886344,
+      10.375078174401983,
+      9.688188136137773
+    ],
+    "mean": 9.9883985868087,
+    "sample_sd": 0.3515141034108371,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "SrMnO3",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "chgnet_efsm",
+    "values": [
+      9.299534745670401,
+      9.2995198321448,
+      9.29952838585287
+    ],
+    "mean": 9.299527654556025,
+    "sample_sd": 7.483609274856947e-06,
+    "reference": 12.583021387305129,
+    "DFT_setting_range": [
+      11.378182130435787,
+      12.583021387305129
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "frozen_mace",
+    "values": [
+      -15.62292631065425
+    ],
+    "mean": -15.62292631065425,
+    "sample_sd": null,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "frozen_chgnet",
+    "values": [
+      -19.938087463378906
+    ],
+    "mean": -19.938087463378906,
+    "sample_sd": null,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "efs",
+    "values": [
+      -15.596791152205824,
+      -15.748696975069976,
+      -15.874392935079841
+    ],
+    "mean": -15.739960354118546,
+    "sample_sd": 0.1390069562034394,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "magnetic",
+    "values": [
+      -15.610382755707164,
+      -15.778107621187587,
+      -15.89670328495636
+    ],
+    "mean": -15.761731220617037,
+    "sample_sd": 0.14386104837349195,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "auxiliary",
+    "values": [
+      -16.059622235530213,
+      -16.282623202490853,
+      -16.131339660097055
+    ],
+    "mean": -16.157861699372706,
+    "sample_sd": 0.11384165205165278,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "fusion",
+    "values": [
+      -16.10030470892667,
+      -16.328899579120204,
+      -16.173078692381537
+    ],
+    "mean": -16.200760993476138,
+    "sample_sd": 0.11678457096345639,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "capacity",
+    "values": [
+      -16.015270107066115,
+      -15.831992153109198,
+      -15.94064488735967
+    ],
+    "mean": -15.92930238251166,
+    "sample_sd": 0.09216393770791699,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "relative_energy_meV_per_atom",
+    "variant": "chgnet_efsm",
+    "values": [
+      -19.938087463378906,
+      -19.938087463378906,
+      -19.938087463378906
+    ],
+    "mean": -19.938087463378906,
+    "sample_sd": 0.0,
+    "reference": -15.00715694783139,
+    "DFT_setting_range": [
+      -17.343019457621267,
+      -15.00715694783139
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "frozen_mace",
+    "values": [
+      -3.6219319033246293
+    ],
+    "mean": -3.6219319033246293,
+    "sample_sd": null,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "frozen_chgnet",
+    "values": [
+      -4.589760516234221
+    ],
+    "mean": -4.589760516234221,
+    "sample_sd": null,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "efs",
+    "values": [
+      -3.6105510965197,
+      -3.855325696759484,
+      -3.7542750059502943
+    ],
+    "mean": -3.7400505997431597,
+    "sample_sd": 0.12300569714283854,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "magnetic",
+    "values": [
+      -3.6130956880838587,
+      -3.861494168790739,
+      -3.7592404055620676
+    ],
+    "mean": -3.7446100874788883,
+    "sample_sd": 0.12484384630322337,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "auxiliary",
+    "values": [
+      -3.8637096652168337,
+      -4.02962478997453,
+      -3.8721312579490075
+    ],
+    "mean": -3.921821904380124,
+    "sample_sd": 0.09345494857361579,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "fusion",
+    "values": [
+      -3.8735990502518773,
+      -4.042102551938962,
+      -3.883160444626346
+    ],
+    "mean": -3.9329540156057288,
+    "sample_sd": 0.09464622181239683,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "capacity",
+    "values": [
+      -3.869311080047498,
+      -3.8867406846094577,
+      -3.776437691473872
+    ],
+    "mean": -3.8441631520436093,
+    "sample_sd": 0.059295879164018205,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  },
+  {
+    "system": "CsPbI3_black",
+    "metric": "directional_derivative_meV_per_atom_per_degree",
+    "variant": "chgnet_efsm",
+    "values": [
+      -4.589760823123215,
+      -4.589761211849274,
+      -4.589761201619641
+    ],
+    "mean": -4.5897610788640435,
+    "sample_sd": 2.2153710721998028e-07,
+    "reference": -2.8797722420476872,
+    "DFT_setting_range": [
+      -3.5379218933960956,
+      -2.8797722420476872
+    ]
+  }
+]

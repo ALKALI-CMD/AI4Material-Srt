@@ -1,121 +1,63 @@
-# atomlens
+# AtomLens：原子级模型归因与物理验证
 
-`atomlens` starts the SRT project from the prior proposal: interpretable analysis of pretrained atomistic machine-learning force fields.
+AtomLens 研究预训练机器学习力场如何利用原子、周期邻接边和局域环境预测能量、力与应力。项目以 MACE 和 CHGNet 为主要模型，在 SrMnO₃、LaMnO₃ 和 CsPbI₃ 结构上开展归因分析、干预对照和数值验证。
 
-## 中文阅读入口与项目状态
+核心目标是建立可复核的原子级归因方法及分析工具。归因分数描述指定模型、输出目标和积分路径下的响应，不直接等于真实键能或物理因果作用。
 
-- [实验成果报告](docs/实验成果报告.md)：完成情况、主要数据、图表与尚未解决的问题。
-- [中文使用说明](docs/中文指南.md)：方法解释和运行步骤。
-- [第一期记录](results/case1/RESULTS.md)、[第二期记录](results/case2/RESULTS.md)、[第三期记录](results/case3/RESULTS.md)。
+## 功能与入口
 
-目前可用于阶段汇报，尚未完成全部研究验证。前两期已有主要实验输出；第三期通道门控仍在复核。CHGNet 忠实性的能量口径、MACE 通道切片、物理参照与模型权重记录需要补齐。下面列出已实现的功能，不表示每项研究结论均已验证。
+| 内容 | 入口 | 范围 |
+| --- | --- | --- |
+| 坐标路径归因 | `src/atomlens/`，命令 `atomlens` | 力积分、完整性、积分网格比较、结构导出 |
+| 周期消息边归因 | [结构文件工具](tools/structure_attribution/README.md) | 读入 CIF、POSCAR、extxyz；使用显式本地权重计算边归因与删边响应 |
+| 交互式结果浏览 | [离线浏览器](output/interactive/atomlens_attribution_20261119/index.html) | 浏览已冻结的 16 份 MACE 系列权重 × 42 个结构结果 |
+| 训练与物理验证 | `scripts/`、`configs/`、`releases/` | 训练对照、归因干预、声子数值检查、DFT 和有限温度采样分析 |
 
-## What is implemented (phase 1 + phase 2 + phase 3)
+根目录 Python 包保留坐标路径方法；周期消息边工具复用经过哈希校验的门控实现。两种归因定义和输出不可直接混用。完整历史训练实现与权重记录见[实验资产索引](docs/artifact_index.md)，不能只凭当前最小包重现全部研究。
 
-- **Structures**: cubic CsPbI3, n x n x n supercells (2x2x2 and 4x4x4 used),
-  checkerboard octahedral tilting, one-iodine vacancy, reproducible thermal
-  noise (`atomlens.structures`).
-- **Models**: pretrained MACE-MP ("small") and CHGNet with package versions recorded;
-  per-atom energy decomposition for both (`atomlens decompose`).
-- **Method A — structure-path integrated attribution**: force integration along a
-  physical path (octahedral tilt), for both models (`atomlens attribute`).
-- **Method B — symmetry-preserving edge gating (core)**: per-edge gates on the
-  interaction messages for **both** MACE (conv_tp output) and CHGNet
-  (bond_weights), integrated-gradients attribution with a numerical completeness
-  residual, leave-one-out ablation cross-check, top-k faithfulness curves
-  against random/bottom controls (`atomlens gating`, `atomlens faithfulness`).
-- **Differential gating**: vacancy minus perfect, aligned by canonical bond keys;
-  the interventional check gates the same bonds in both structures and scores
-  |dE_vac - dE_perf| (`atomlens diff-gating`).
-- **Formation energy**: iodine vacancy formation energy with an explicit I2
-  chemical potential, compared at two unrelaxed supercell sizes (2x2x2 vs 4x4x4)
-  (`atomlens formation`, `scripts/analyze_vacancy.py`).
-- **Method D — irreducible-channel diagnostics**: per-edge l=0..3 message channel
-  norms and per-layer node-feature norms along the tilt series (`atomlens channels`).
-- **Internal vs interventional correlation**: recorded MACE message-norm and
-  channel statistics against edge attribution. Angular-channel slicing and
-  interpretation remain under review; see the experiment report.
-- **Evaluation**: translation/rotation/permutation/supercell invariance
-  (`atomlens invariance`), rotation consistency of the edge attribution
-  (machine-precision), stability under thermal noise via Spearman/Jaccard
-  (`atomlens stability`).
+## 本地运行
 
-Reproduce on one GPU:
-
-```bash
-bash scripts/run_case1.sh   # phase 1+2: baselines, gating, faithfulness, stability, channels
-bash scripts/run_case2.sh   # phase 3: differential gating, formation energy, correlations
-```
-
-The first executable milestone is deliberately narrow:
-
-- load reproducible structures through ASE;
-- run pretrained MACE-MP or CHGNet calculators when available;
-- compute coordinate-path integrated force attribution for fixed-composition comparisons;
-- test completeness, translation, rotation, and atom-order sanity before interpreting model internals;
-- keep every training or experiment process to at most two GPUs on the Volcengine server.
-
-This repository does not claim that a neural-network message norm is a physical bond energy. The first target is model attribution: how much a node or local coordinate change affects a chosen model output under a stated path.
-
-## Quick Start
+建议使用独立虚拟环境。在项目根目录执行：
 
 ```powershell
-python -m pip install -e ".[dev]"
-python -m pytest
-atomlens smoke --calculator harmonic
-atomlens manifest --out results/manifest.json
-atomlens plot-attribution --input results/phase1_attribute_harmonic.json --out results/phase1_attribute_harmonic.png
-atomlens plot-convergence --input results/phase1_convergence_harmonic.json --out results/phase1_convergence_harmonic.png
-atomlens validate-results --attribution results/phase1_attribute_harmonic.json --convergence results/phase1_convergence_harmonic.json --out results/phase1_validation_harmonic.json
-atomlens export-structure --attribution results/phase1_attribute_harmonic.json --structure-pair cspbi3_iodine_displacement --which end --out results/phase1_attribute_harmonic.extxyz
-atomlens report --attribution results/phase1_attribute_harmonic.json --convergence results/phase1_convergence_harmonic.json --attribution-figure results/phase1_attribute_harmonic.png --convergence-figure results/phase1_convergence_harmonic.png --structure-file results/phase1_attribute_harmonic.extxyz --out results/phase1_report.md
-atomlens compare-attributions --left results/phase1_attribute_harmonic.json --right results/phase1_attribute_harmonic.json --out results/phase1_compare_self.json
-atomlens plot-comparison --input results/phase1_compare_self.json --out results/phase1_compare_self.png
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev,viz]"
+atomlens smoke --calculator harmonic --steps 65 --out results/local_smoke.json
+python -m pytest -q tests tools/structure_attribution/test_attribute_structure.py
 ```
 
-Optional model installs:
+上述谐振子检查不需要 GPU 或模型权重，只验证工具链。实际 MACE/CHGNet 推理需要相应依赖和已有权重，详见[环境说明](docs/environment.md)和[结构文件工具](tools/structure_attribution/README.md)。远端工作目录及每进程最多两张 GPU 的约束见[远端运行说明](docs/remote_runbook.md)。
 
-```powershell
-python -m pip install ".[models,viz]"
-```
+## 结果与边界
 
-The project pins `torch<2.14` because the current Volcengine server reports a CUDA 12.9 driver; PyTorch wheels using CUDA 13 fail CUDA initialization there.
+历史实验已保存真实微调、同预算对照、三随机种子评估、周期边干预及数值复算记录。归因相对距离基线的表现依赖材料；磁性辅助与融合输入尚未显示稳定的跨种子收益。独立 DFT 物理参照和有限温度的时长、尺寸收敛在归档时仍未完成。
 
-MACE/CHGNet runs should pin exact package versions and model checkpoints in `results/manifest.json` before comparing results.
+积分完整性、重复性和接口检查通过，不等于模型物理准确，也不等于归因排序最优。历史状态以各证据的时间和适用范围为准；本次目录整理没有重新运行远端实验。
 
-GPU model smoke examples:
+## 项目结构
 
-```bash
-CUDA_VISIBLE_DEVICES=0 atomlens model-smoke --calculator mace-mp --structure diamond_si --device cuda --out results/mace_mp_diamond_si.json
-CUDA_VISIBLE_DEVICES=1 atomlens model-smoke --calculator chgnet --structure cubic_cspbi3 --device cuda --out results/chgnet_cspbi3.json
-CUDA_VISIBLE_DEVICES=0 atomlens attribute --calculator mace-mp --structure-pair cspbi3_iodine_displacement --steps 65 --device cuda --out results/mace_mp_cspbi3_path.json
-CUDA_VISIBLE_DEVICES=0 atomlens convergence --calculator mace-mp --structure-pair cspbi3_iodine_displacement --steps 17 33 65 129 --device cuda --out results/mace_mp_cspbi3_convergence.json
-CUDA_VISIBLE_DEVICES=0 atomlens validate-results --attribution results/mace_mp_cspbi3_path.json --convergence results/mace_mp_cspbi3_convergence.json --out results/mace_mp_cspbi3_validation.json
-```
+| 路径 | 用途 |
+| --- | --- |
+| `src/atomlens/` | 可安装的核心 Python 包 |
+| `tools/structure_attribution/` | 结构文件推理与周期边归因工具 |
+| `tests/`、`scripts/test_*.py` | 单元与专题验证 |
+| `scripts/`、`configs/` | 计算、分析、绘图脚本与实验配置 |
+| `docs/` | 方法、环境、资产索引与可编辑研究报告 |
+| `results/` | 运行产生的结构化数值结果 |
+| `output/figures/` | 实验图表及绘图数据；报告共用这些资源 |
+| `output/interactive/` | 交互式结果展示 |
+| `output/reports/` | 当前研究报告的唯一 PDF 输出位置 |
+| `output/build/` | 编译辅助文件，可重新生成 |
+| `artifacts/`、`releases/` | 原始归档、冻结实验资产和校验记录 |
+| `dist/`、`tmp/` | 当前导出包、临时工作文件 |
 
-Parallel remote run:
+文件存放与清理规则见[目录约定](docs/repository_layout.md)。
 
-```bash
-bash scripts/bootstrap_remote.sh
-bash scripts/check_remote_gpu.sh
-bash scripts/run_remote_parallel.sh 0 1
-```
+## 研究文档
 
-This starts MACE-MP on GPU 0 and CHGNet on GPU 1. Each child process receives a single visible GPU through `CUDA_VISIBLE_DEVICES`.
+- [方法笔记](docs/project_detailed_notes.md)与[文献基础](docs/literature_support.md)：保留早期设计背景，具体实现以代码和验证记录为准。
+- [研究报告 TeX 源码](docs/research_report/main.tex)与[编译说明](docs/research_report/README.md)：XeLaTeX 编译，正文与公式可编辑。
+- [当前编译结果](output/reports/research_report.pdf)：各部分采用原有证据截止时间。
 
-Package the current phase for upload:
-
-```powershell
-.\scripts\check_phase1_ready.ps1
-.\scripts\package_project.ps1
-.\scripts\upload_phase1_package.ps1 -HostName <server-ip> -User root
-```
-
-## Project Layout
-
-- `src/atomlens/`: reusable attribution and model adapter code.
-- `tests/`: calculator-independent checks.
-- `configs/`: experiment configs.
-- `docs/`: project notes, literature support, and run protocol.
-- `scripts/`: local and Volcengine helper scripts.
-- `results/`: committed experiment data, figures, and phase records.
+在根目录运行 `powershell -ExecutionPolicy Bypass -File docs/research_report/build.ps1` 可重新编译。最终文件固定写入 `output/reports/research_report.pdf`；源码目录不再保存 PDF，不再使用 `output/pdf/`。旧文档构建材料集中保存在 `releases/document_history_20261208.zip`，不作为日常运行入口。

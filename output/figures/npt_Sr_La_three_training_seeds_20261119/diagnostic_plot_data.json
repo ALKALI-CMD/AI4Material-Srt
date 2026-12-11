@@ -1,0 +1,925 @@
+{
+  "source_sha256": "f728c63d41ada963586a3df9530b4435e56c92589ae571575f22689957d1f425",
+  "archive_sha256": "164c4244ac3d9e26d4d20070e7f8f14be728a79956b36ea22181f8fac63854c0",
+  "capture": {
+    "at_utc": "2026-11-19T06:16:24.669460+00:00",
+    "expected_groups": 63,
+    "completed_groups": 15,
+    "pending_groups": [
+      "velocity_replicates__CsPbI3_black__auxiliary_seed17",
+      "velocity_replicates__CsPbI3_black__auxiliary_seed29",
+      "velocity_replicates__CsPbI3_black__auxiliary_seed43",
+      "velocity_replicates__CsPbI3_black__efs_seed17",
+      "velocity_replicates__CsPbI3_black__efs_seed29",
+      "velocity_replicates__CsPbI3_black__efs_seed43",
+      "velocity_replicates__CsPbI3_black__frozen_chgnet",
+      "velocity_replicates__CsPbI3_black__frozen_mace",
+      "velocity_replicates__CsPbI3_black__fusion_seed17",
+      "velocity_replicates__CsPbI3_black__fusion_seed29",
+      "velocity_replicates__CsPbI3_black__fusion_seed43",
+      "velocity_replicates__LaMnO3__auxiliary_seed17",
+      "velocity_replicates__LaMnO3__auxiliary_seed29",
+      "velocity_replicates__LaMnO3__auxiliary_seed43",
+      "velocity_replicates__LaMnO3__fusion_seed17",
+      "velocity_replicates__LaMnO3__fusion_seed29",
+      "velocity_replicates__LaMnO3__fusion_seed43",
+      "velocity_replicates__SrMnO3__auxiliary_seed17",
+      "velocity_replicates__SrMnO3__auxiliary_seed29",
+      "velocity_replicates__SrMnO3__auxiliary_seed43",
+      "velocity_replicates__SrMnO3__fusion_seed17",
+      "velocity_replicates__SrMnO3__fusion_seed29",
+      "velocity_replicates__SrMnO3__fusion_seed43",
+      "dwell_check__LaMnO3__auxiliary_seed17",
+      "dwell_check__LaMnO3__efs_seed17",
+      "dwell_check__LaMnO3__frozen_chgnet",
+      "dwell_check__LaMnO3__frozen_mace",
+      "dwell_check__LaMnO3__fusion_seed17",
+      "dwell_check__SrMnO3__auxiliary_seed17",
+      "dwell_check__SrMnO3__efs_seed17",
+      "dwell_check__SrMnO3__frozen_chgnet",
+      "dwell_check__SrMnO3__frozen_mace",
+      "dwell_check__SrMnO3__fusion_seed17",
+      "size_check__CsPbI3_black__auxiliary_seed17",
+      "size_check__CsPbI3_black__efs_seed17",
+      "size_check__CsPbI3_black__frozen_chgnet",
+      "size_check__CsPbI3_black__frozen_mace",
+      "size_check__CsPbI3_black__fusion_seed17",
+      "size_check__LaMnO3__auxiliary_seed17",
+      "size_check__LaMnO3__efs_seed17",
+      "size_check__LaMnO3__frozen_chgnet",
+      "size_check__LaMnO3__frozen_mace",
+      "size_check__LaMnO3__fusion_seed17",
+      "size_check__SrMnO3__auxiliary_seed17",
+      "size_check__SrMnO3__efs_seed17",
+      "size_check__SrMnO3__frozen_chgnet",
+      "size_check__SrMnO3__frozen_mace",
+      "size_check__SrMnO3__fusion_seed17"
+    ],
+    "completed_by_kind": {
+      "velocity_replicates": 10,
+      "dwell_check": 5
+    },
+    "source_audited_stages": 602,
+    "unique_compared_stages": 280,
+    "comparison_rows": 280,
+    "comparison_protocol_sha256": "67e34251a5e2f0fcb252180e9b59b19c2ded19301733bda3ed3d5ca04875910a",
+    "SCFs_launched": 0,
+    "MD_launched": 0,
+    "scope": "All currently complete groups, with every remaining group explicitly pending. Derived comparison statistics and audited rows only; raw trajectories remain in the existing per-cycle evidence archives. No equilibrium, transition-temperature, duration/size convergence or independent DFT accuracy claim."
+  },
+  "field_counts": [
+    {
+      "system": "SrMnO3",
+      "model": "frozen_mace",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 6,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 4,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 6,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 5,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 11,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 10,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 12,
+          "available": 17,
+          "unavailable": 4
+        }
+      ]
+    },
+    {
+      "system": "SrMnO3",
+      "model": "frozen_chgnet",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 16,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 5,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 18,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 2,
+          "available": 14,
+          "unavailable": 7
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 1,
+          "available": 14,
+          "unavailable": 7
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 1,
+          "available": 14,
+          "unavailable": 7
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 7,
+          "available": 14,
+          "unavailable": 7
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 8,
+          "available": 14,
+          "unavailable": 7
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 7,
+          "available": 14,
+          "unavailable": 7
+        }
+      ]
+    },
+    {
+      "system": "SrMnO3",
+      "model": "efs_seed17",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 6,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 3,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 1,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 3,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 7,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 8,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 9,
+          "available": 15,
+          "unavailable": 6
+        }
+      ]
+    },
+    {
+      "system": "SrMnO3",
+      "model": "efs_seed29",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 6,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 3,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 3,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 1,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 10,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 9,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 11,
+          "available": 17,
+          "unavailable": 4
+        }
+      ]
+    },
+    {
+      "system": "SrMnO3",
+      "model": "efs_seed43",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 5,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 1,
+          "available": 11,
+          "unavailable": 10
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 1,
+          "available": 11,
+          "unavailable": 10
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 1,
+          "available": 11,
+          "unavailable": 10
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 5,
+          "available": 11,
+          "unavailable": 10
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 5,
+          "available": 11,
+          "unavailable": 10
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 6,
+          "available": 11,
+          "unavailable": 10
+        }
+      ]
+    },
+    {
+      "system": "LaMnO3",
+      "model": "frozen_mace",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 6,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 17,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 17,
+          "available": 17,
+          "unavailable": 4
+        }
+      ]
+    },
+    {
+      "system": "LaMnO3",
+      "model": "frozen_chgnet",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 18,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 3,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 18,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 13,
+          "available": 15,
+          "unavailable": 6
+        }
+      ]
+    },
+    {
+      "system": "LaMnO3",
+      "model": "efs_seed17",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 2,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 16,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 13,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 13,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 14,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 10,
+          "available": 15,
+          "unavailable": 6
+        }
+      ]
+    },
+    {
+      "system": "LaMnO3",
+      "model": "efs_seed29",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 16,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 19,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 7,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 14,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 12,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 12,
+          "available": 15,
+          "unavailable": 6
+        }
+      ]
+    },
+    {
+      "system": "LaMnO3",
+      "model": "efs_seed43",
+      "values": [
+        {
+          "field": "mean_JT_amplitude_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_rotation_magnitude_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_BXB_angle_degrees",
+          "passed": 20,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_A",
+          "passed": 6,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "mean_Q2_staggered_xy_A",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "temperature_K_dof3N",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "volume_A3_per_atom",
+          "passed": 21,
+          "available": 21,
+          "unavailable": 0
+        },
+        {
+          "field": "R_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "R_2_degrees",
+          "passed": 14,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_0_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_1_degrees",
+          "passed": 15,
+          "available": 15,
+          "unavailable": 6
+        },
+        {
+          "field": "M_2_degrees",
+          "passed": 14,
+          "available": 15,
+          "unavailable": 6
+        }
+      ]
+    }
+  ],
+  "mode_partitions": {
+    "SrMnO3": {
+      "all_passed": 6,
+      "available_but_failed": 68,
+      "one_or_more_unavailable": 31
+    },
+    "LaMnO3": {
+      "all_passed": 66,
+      "available_but_failed": 11,
+      "one_or_more_unavailable": 28
+    }
+  },
+  "scope": "Descriptive decomposition of stored audited sampling checks, with every selected stage retained. Unavailable statistics are separate from available series failing Neff/CI checks. All original 63 comparison groups remain in the underlying snapshot. Stages and models share trajectories/initialization and are not independent material samples. No autocorrelation re-estimation, causal training effect, physical instability or equilibrium claim."
+}

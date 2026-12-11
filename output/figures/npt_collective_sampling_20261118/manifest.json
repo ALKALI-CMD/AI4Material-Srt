@@ -1,0 +1,13 @@
+{
+  "at_utc": "2026-11-18T03:48:10.542718+00:00",
+  "files": {
+    "audit.json": "5fb0ed15269e1f2d5a7c6c3e840125513bb75d86d9ae82731c3d74ebcb71acf9",
+    "caption_zh.txt": "3982ebfde0733ea1990f9fbec14ac100eb91e1c1788b0e213dc43b95f36ed05e",
+    "local_vs_collective_sampling.pdf": "e8b38b8c0684e8a879857f5d3b79937fc82d9a295b365c9b4f24d0264bbf931f",
+    "local_vs_collective_sampling.png": "d4a5f913b492ed8cccca0d9e04805834a30d12673fe7a24589cfba7f8cb35206",
+    "plot_source.py": "375bca726bd83736707e19b50a480a8b466205b5fa3f63c0d207ec7d5fd9fa89",
+    "provenance.json": "973ff235be70eadc51a472e7e011d1092e321684e682087e6fc42c0e370327b5",
+    "series.npz": "7ff2c1b6b145886188dc9e92b935074f2479c53488a87ea2882f54c77fb6c89b"
+  },
+  "visual_review": "Full-resolution PNG reviewed: readable labels, no clipping, explicit sampling interval, equilibration exclusion and scope."
+}

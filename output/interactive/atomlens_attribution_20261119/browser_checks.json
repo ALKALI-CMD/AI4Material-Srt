@@ -1,0 +1,30 @@
+{
+  "at_utc": "2026-11-18T21:26:26.048047+00:00",
+  "checked_cases": 672,
+  "periodic_endpoint_checks": 9508,
+  "models": 16,
+  "structures": 42,
+  "offline_file_reload": true,
+  "network_requests": [],
+  "errors": [],
+  "selection_filter_sort_pagination_rotation_downloads_passed": true,
+  "mobile_viewport": {
+    "viewport": 390,
+    "document": 390
+  },
+  "full_matrix_test_html_sha256": "85965ecde8764f6826fd925a3fefa26e867ad801b58f101749dc694b8ee55085",
+  "delivered_html_sha256": "7661b8b7eff2a077decde5238a1472720dfaabb2340288764ed56c615acb5ecf",
+  "post_test_change": "Only header clarifies MACE-series scope; all executable scripts and scientific payload byte-identical.",
+  "test_script_sha256": "143e78325a7e878b8635eebe781cef936d03da9a297dd374fe1a126ab300b66d",
+  "downloaded_case_original_arrays_exact": true,
+  "downloaded_case_edges": 1498,
+  "geometry_unit_tests_passed": 7,
+  "visual_review_complete": true,
+  "visual_review": "Desktop viewport, full mobile page and actual exported structure PNG inspected; readable controls and legends, intentional horizontally scrollable ranking table on mobile, no page overflow.",
+  "screenshots_sha256": {
+    "desktop_viewport.png": "55a981cc8a5a872f0256304f944727f30a7b080cfe2efb87fa4ae48fbebe1ed4",
+    "mobile_final.png": "9f8357602baae55d54cf0c392294ab8f4c8cd024f2a9ccbdd7b182a68f3bc299",
+    "structure_export.png": "0024ba8a4c171e556e73f6a5e5a899e89d984c4ca534303511932260c1b118d6"
+  },
+  "tested_browser": "Microsoft Edge 157.0.0.0, headless Chromium, Windows"
+}

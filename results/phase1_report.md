@@ -36,11 +36,11 @@
 
 ## Environment
 
-- `ase`: `3.29.0`
+- `ase`: `3.28.0`
 - `atomlens`: `0.1.0`
 - `chgnet`: `None`
 - `mace-torch`: `None`
-- `numpy`: `2.4.2`
+- `numpy`: `2.2.5`
 - `plotly`: `None`
-- `scipy`: `1.18.1`
-- `torch`: `2.13.0`
+- `scipy`: `1.15.3`
+- `torch`: `2.12.0`

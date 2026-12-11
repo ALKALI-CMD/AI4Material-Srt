@@ -1,0 +1,7 @@
+{
+  "pages": 1,
+  "pdf_sha256": "27d9a215e0f295c141addd8dbe74a4ddb345b3f2890015965117ace46f7f60b8",
+  "out_of_bounds_text": [],
+  "renderer": "pdftoppm 120 dpi",
+  "visual_review": "Final rendered page inspected. All nine matrices, cell values, counts, color bar and footnotes are legible with no overlap or clipping."
+}

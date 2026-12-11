@@ -1,88 +1,24 @@
-# Remote Runbook
+# 远端运行说明
 
-Use this after Volcengine CLI login succeeds and a GPU server has been selected.
+项目远端工作目录为 `/GenSIvePFS/users/yzhding/srt`。代码、数据、模型缓存和输出都应放在该用户目录下。每个训练过程最多使用两张 GPU；可并行的任务仍须分别检查设备占用。
 
-## 1. Upload and Unpack
+本地目录整理不会同步到远端，也不会重启任务。重新运行计算前应核验实际登录状态、解释器、驱动和可用设备。
 
-Upload the latest `dist/atomlens_phase1_*.zip` to a working directory on the GPU server, then unpack it.
+## 已有模型环境
 
-From Windows, once the server IP and SSH user are known:
-
-```powershell
-.\scripts\upload_phase1_package.ps1 -HostName <server-ip> -User root
-```
-
-Manual upload:
+历史环境及依赖锁见 `releases/training_inputs_20261118/environment/`。结构文件工具的调用方式见 `tools/structure_attribution/README.md`；该说明区分本地入口与历史服务器部署路径。
 
 ```bash
-unzip atomlens_phase1_*.zip -d atomlens_phase1
-cd atomlens_phase1
-```
-
-## 2. Preflight
-
-Run the bootstrap first. It installs the local package, runs tests, regenerates harmonic smoke outputs, and performs GPU preflight when `nvidia-smi` exists.
-
-```bash
-bash scripts/bootstrap_remote.sh
-```
-
-You can also run the GPU preflight by itself before installing model packages.
-
-```bash
+cd /GenSIvePFS/users/yzhding/srt
 bash scripts/check_remote_gpu.sh
 ```
 
-Expected signals:
+确认工作目录和环境后，再按具体实验协议运行。不要把安装模型依赖、运行训练和归因推理混为一个步骤。
 
-- `nvidia-smi` is available.
-- PyTorch imports successfully after environment setup.
-- `CUDA_VISIBLE_DEVICES` exposes at most two GPUs per process.
+## 初始工具链
 
-## 3. Local Smoke on Server
+`scripts/bootstrap_remote.sh`、`run_remote_model_smoke.sh` 与 `run_remote_parallel.sh` 保留早期工具链入口。它们不代表完整训练与物理验证流程。初始包通过 `scripts/package_project.ps1` 或 `.sh` 导出，上传时显式指定 `/GenSIvePFS/users/yzhding/srt` 作为目标，不使用上传脚本的历史默认目录。
 
-The bootstrap already runs this block. Use these commands manually only when debugging.
+## 数据与证据
 
-```bash
-python -m pip install -e ".[dev]"
-python -m pytest -q
-atomlens smoke --calculator harmonic --steps 65
-```
-
-## 4. Model Dependencies
-
-```bash
-python -m pip install -e ".[dev,models,viz]"
-```
-
-This project currently pins `torch<2.14` to avoid CUDA 13 wheels on the known Volcengine server, whose driver reports CUDA 12.9.
-
-If dependency resolution fails, capture the full log in `logs/install.log` and retry in a clean virtual environment.
-
-## 5. Parallel Phase 1 Run
-
-Use one GPU per child process by default.
-
-```bash
-bash scripts/run_remote_parallel.sh 0 1
-```
-
-Outputs are written to `results/` and logs to `logs/`.
-
-## 6. Completion Check
-
-Important outputs:
-
-- `results/mace-mp_cspbi3_validation.json`
-- `results/chgnet_cspbi3_validation.json`
-- `results/mace-mp_vs_chgnet_cspbi3_comparison.json`
-- `results/mace-mp_cspbi3_report.md`
-- `results/chgnet_cspbi3_report.md`
-
-Validation files should contain `"passed": true` before interpreting the attribution patterns.
-
-Archive results for download:
-
-```bash
-bash scripts/archive_remote_results.sh
-```
+模型调用日志及数值结果写入 `results/`；原始证据按实验协议归档。需要复现特定历史结果时，先按 `docs/artifact_index.md` 找到对应源码、权重、输入和环境记录，再执行该实验入口。

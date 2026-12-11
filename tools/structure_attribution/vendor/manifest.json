@@ -1,0 +1,10 @@
+{
+  "gating.py": {
+    "source": "releases/training_sources_20261117/src/atomlens/gating.py",
+    "sha256": "118b367e4b23b25172168a7cc83300a4e52d287cfe1171235793d64d5422c4b3"
+  },
+  "chgnet_gating.py": {
+    "source": "releases/training_sources_20261117/src/atomlens/chgnet_gating.py",
+    "sha256": "b59b64e41c872c44d4eb5dd42fafceeb0add75ed226e80a560a1ddfc1575a320"
+  }
+}

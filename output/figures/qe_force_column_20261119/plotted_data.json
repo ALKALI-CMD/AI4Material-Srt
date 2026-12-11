@@ -1,0 +1,353 @@
+{
+  "at_utc": "2026-11-18T18:58:18.706626+00:00",
+  "archive_sha256": "2fd41dfcf082d169762ff4d3c26443d6e83f010c97acff20c5619b95ecb046bc",
+  "archive_members": 53,
+  "audit_protocol_sha256": "56fcae2c60c43b8949b1fbd910ee28590b3a554b3b42f1f4ec01d8fb82c7ba22",
+  "completed_audit_utc": "2026-11-18T18:52:59.064658+00:00",
+  "independently_decoded_outputs": 10,
+  "comparisons": [
+    {
+      "left": "CPU_zero",
+      "right": "GPU_zero",
+      "differences": {
+        "energy_total_eV": 8.731149137020111e-11,
+        "forces_eV_per_A": 6.132846655862445e-09,
+        "stress_tension_positive_GPa": 5.853225027996345e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false,
+      "failed_components": [
+        "stress_tension_positive_GPa"
+      ]
+    },
+    {
+      "h_A": 0.01,
+      "sign": 1,
+      "left": "CPU_h0.010_plus",
+      "right": "GPU_h0.010_plus",
+      "differences": {
+        "energy_total_eV": 3.8562575355172157e-10,
+        "forces_eV_per_A": 1.478412295363718e-09,
+        "stress_tension_positive_GPa": 3.219403732490633e-08,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true,
+      "failed_components": []
+    },
+    {
+      "h_A": 0.01,
+      "sign": -1,
+      "left": "CPU_h0.010_minus",
+      "right": "GPU_h0.010_minus",
+      "differences": {
+        "energy_total_eV": 2.1827872842550278e-11,
+        "forces_eV_per_A": 1.0721249406493716e-08,
+        "stress_tension_positive_GPa": 5.822140367595097e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false,
+      "failed_components": [
+        "stress_tension_positive_GPa"
+      ]
+    },
+    {
+      "h_A": 0.005,
+      "sign": 1,
+      "left": "CPU_h0.005_plus",
+      "right": "GPU_h0.005_plus",
+      "differences": {
+        "energy_total_eV": 1.6189005691558123e-10,
+        "forces_eV_per_A": 9.033127898461224e-09,
+        "stress_tension_positive_GPa": 8.745915278662864e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false,
+      "failed_components": [
+        "stress_tension_positive_GPa"
+      ]
+    },
+    {
+      "h_A": 0.005,
+      "sign": -1,
+      "left": "CPU_h0.005_minus",
+      "right": "GPU_h0.005_minus",
+      "differences": {
+        "energy_total_eV": 2.837623469531536e-10,
+        "forces_eV_per_A": 4.095140566928723e-09,
+        "stress_tension_positive_GPa": 1.2788025294252492e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false,
+      "failed_components": [
+        "stress_tension_positive_GPa"
+      ]
+    }
+  ],
+  "columns": {
+    "CPU_0.01": {
+      "device": "CPU",
+      "h_A": 0.01,
+      "force_constant_column_eV_per_A2": [
+        [
+          -0.4019747105209491,
+          -4.943624756521131e-07,
+          -1.0971120334679484e-07
+        ],
+        [
+          2.4339625227687502,
+          -0.0950387210174321,
+          8.487689205319222e-10
+        ],
+        [
+          15.539313218406363,
+          1.278596686860034e-07,
+          1.3842509190425128e-10
+        ],
+        [
+          -2.580288573313152,
+          2.9267266470111135,
+          -1.3469239192908716e-11
+        ],
+        [
+          -2.576357763580725,
+          1.4710888080610163e-07,
+          2.926355757743139
+        ],
+        [
+          -0.4019747105995502,
+          -4.937559180094586e-07,
+          1.0953386146557111e-07
+        ],
+        [
+          2.4339615480420798,
+          0.09504006024367677,
+          -3.137615497664816e-10
+        ],
+        [
+          -9.289994562075664,
+          -7.036601246124263e-07,
+          -2.4147634576536146e-10
+        ],
+        [
+          -2.5802892055567113,
+          -2.9267267164214625,
+          -2.5010852480709363e-11
+        ],
+        [
+          -2.5763577635704396,
+          1.4699407229618044e-07,
+          -2.9263557579592723
+        ]
+      ],
+      "diagonal_force_curvature_eV_per_A2": 15.539313218406363,
+      "diagonal_energy_curvature_eV_per_A2": 15.532944817095995,
+      "energy_force_curvature_difference_eV_per_A2": -0.006368401310368199
+    },
+    "GPU_0.01": {
+      "device": "GPU",
+      "h_A": 0.01,
+      "force_constant_column_eV_per_A2": [
+        [
+          -0.40197469469001446,
+          3.9360361627979734e-08,
+          -8.537563282403322e-08
+        ],
+        [
+          2.4339626315457803,
+          -0.09503867734723652,
+          6.113637354014372e-10
+        ],
+        [
+          15.539313089215115,
+          -2.0250411139621782e-07,
+          1.9836995464000396e-10
+        ],
+        [
+          -2.5802885820676362,
+          2.9267263981027365,
+          -1.0197127264183674e-10
+        ],
+        [
+          -2.576357773071764,
+          -9.040222910539075e-09,
+          2.926355715510917
+        ],
+        [
+          -0.4019746946300973,
+          3.8568619782283764e-08,
+          8.534126553657497e-08
+        ],
+        [
+          2.433961457089355,
+          0.09504031358450546,
+          -2.964357360593216e-10
+        ],
+        [
+          -9.289994443674223,
+          -1.0187759372226601e-06,
+          -2.7845637706302037e-10
+        ],
+        [
+          -2.580289216553265,
+          -2.926726872903397,
+          2.099205544868729e-11
+        ],
+        [
+          -2.5763577731632488,
+          -9.045324038392533e-09,
+          -2.9263557156304123
+        ]
+      ],
+      "diagonal_force_curvature_eV_per_A2": 15.539313089215115,
+      "diagonal_energy_curvature_eV_per_A2": 15.532942925347015,
+      "energy_force_curvature_difference_eV_per_A2": -0.006370163868099965
+    },
+    "CPU_0.005": {
+      "device": "CPU",
+      "h_A": 0.005,
+      "force_constant_column_eV_per_A2": [
+        [
+          -0.40200106501515204,
+          4.2052717957180574e-07,
+          -5.7254604534747925e-08
+        ],
+        [
+          2.4422403877130052,
+          -0.09506951769819375,
+          -5.6510818189512753e-11
+        ],
+        [
+          15.530002937146387,
+          -4.593917857231844e-07,
+          1.2668002410622088e-10
+        ],
+        [
+          -2.5809028835703836,
+          2.9272809146135588,
+          -4.0858644414396026e-11
+        ],
+        [
+          -2.5769741829028736,
+          -9.758965337225423e-08,
+          2.9269143686551473
+        ],
+        [
+          -0.40200106521416074,
+          4.206636228590299e-07,
+          5.712563588390109e-08
+        ],
+        [
+          2.4422393386356305,
+          0.09507143734466504,
+          4.224896582647976e-10
+        ],
+        [
+          -9.294725762462624,
+          -1.272501232163492e-06,
+          -2.644647096891492e-10
+        ],
+        [
+          -2.580903521369703,
+          -2.9272817483618665,
+          -1.789413976401539e-10
+        ],
+        [
+          -2.576974182960126,
+          -9.760629006427823e-08,
+          -2.9269143685345727
+        ]
+      ],
+      "diagonal_force_curvature_eV_per_A2": 15.530002937146387,
+      "diagonal_energy_curvature_eV_per_A2": 15.528235308011062,
+      "energy_force_curvature_difference_eV_per_A2": -0.0017676291353243556
+    },
+    "GPU_0.005": {
+      "device": "GPU",
+      "h_A": 0.005,
+      "force_constant_column_eV_per_A2": [
+        [
+          -0.4020010766904166,
+          1.1131639860752218e-06,
+          -6.927851399720151e-08
+        ],
+        [
+          2.442240371442888,
+          -0.09506977431860998,
+          1.6100065858299154e-09
+        ],
+        [
+          15.530003136284344,
+          -8.723457206594176e-07,
+          6.490250873796425e-11
+        ],
+        [
+          -2.5809028823244295,
+          2.927280621513871,
+          3.2171472258238265e-12
+        ],
+        [
+          -2.576974180326328,
+          -2.7602331358067556e-07,
+          2.9269143297686058
+        ],
+        [
+          -0.40200107636144955,
+          1.1129181218087758e-06,
+          6.918629512863641e-08
+        ],
+        [
+          2.442239316773609,
+          0.0950719360942525,
+          -1.2604728408811092e-09
+        ],
+        [
+          -9.294725914879756,
+          -1.6799283700241752e-06,
+          -2.5843021243165174e-10
+        ],
+        [
+          -2.5809035134398,
+          -2.9272819050619123,
+          2.2472358300498633e-10
+        ],
+        [
+          -2.576974180478659,
+          -2.760123039846629e-07,
+          -2.9269143300603333
+        ]
+      ],
+      "diagonal_force_curvature_eV_per_A2": 15.530003136284344,
+      "diagonal_energy_curvature_eV_per_A2": 15.528260119026527,
+      "energy_force_curvature_difference_eV_per_A2": -0.0017430172578176695
+    }
+  },
+  "cross_device_bounds": [
+    {
+      "h_A": 0.01,
+      "cross_device_column_max_difference_eV_per_A2": 5.337228372800928e-07,
+      "actual_force_difference_bound_eV_per_A2": 6.099830850928717e-07
+    },
+    {
+      "h_A": 0.005,
+      "cross_device_column_max_difference_eV_per_A2": 6.926368065034161e-07,
+      "actual_force_difference_bound_eV_per_A2": 1.3128268465389947e-06
+    }
+  ],
+  "displacement_refinement": [
+    {
+      "device": "CPU",
+      "max_column_change_eV_per_A2": 0.00931028125997635
+    },
+    {
+      "device": "GPU",
+      "max_column_change_eV_per_A2": 0.009309952930770748
+    }
+  ],
+  "script_sha256": "64bcf483b6a4366cca472f70d9190432a480ec01a8d86a9504eff949a1b01258",
+  "scope": "Full registered single-column numerical diagnostic. All five E/F/S pairs shown. No new curvature acceptance rule, full-Hessian claim, independent physical agreement or production approval."
+}

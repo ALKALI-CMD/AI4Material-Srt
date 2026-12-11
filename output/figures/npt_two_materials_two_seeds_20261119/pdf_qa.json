@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-19T04:10:39.304499+00:00",
+  "pages": 2,
+  "out_of_bounds_text": [],
+  "pdf_sha256": "fc16d34a22031eb500c3f6cc8be16e4f8679feac89f102d20130a5741d677d26",
+  "renderer": "pdftoppm 120 dpi",
+  "visual_review": "Both final rendered pages inspected: readable labels, complete tables and footnotes, no clipping or missing glyphs observed."
+}

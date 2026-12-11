@@ -1,0 +1,17 @@
+{
+  "SrMnO3": {
+    "reference": "results/qe_Sr_relaxed_references_k5_20261119",
+    "grid": "results/qe_Sr_distortion_grid_k5_20261119",
+    "convergence": "results/qe_Sr_kmesh_extension_20261119"
+  },
+  "LaMnO3": {
+    "reference": "results/qe_relaxed_references_20261117",
+    "grid": "results/qe_distortion_grid_20261117",
+    "convergence": "results/qe_distortion_convergence_continuation_20261117"
+  },
+  "CsPbI3_black": {
+    "reference": "results/qe_Cs_relaxed_references_continuation_20261119",
+    "grid": "results/qe_Cs_distortion_grid_continuation_20261119",
+    "convergence": "results/qe_Cs_convergence_restart_20261119"
+  }
+}

@@ -4,7 +4,7 @@ param(
 
   [string]$User = "root",
 
-  [string]$RemoteDir = "~/atomlens_phase1",
+  [string]$RemoteDir = "/GenSIvePFS/users/yzhding/srt",
 
   [string]$Package = "dist/atomlens_phase1_latest.zip",
 

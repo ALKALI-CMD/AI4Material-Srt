@@ -1,0 +1,5 @@
+{
+  "script_sha256": "d916051f1dfb8c7fc3e4fb3f7ff5f72d2c6638ae419f92b8c660076fe94c67be",
+  "error": "locator.selectOption: Timeout 30000ms exceeded; waiting for getByLabel('显示', { exact: true })",
+  "scope": "Browser test locator failure after the complete-case loop. Full UI suite not accepted."
+}

@@ -1,0 +1,20 @@
+{
+  "source_sha256": "dfac423e6020dab677ca4049ab3e73ebe4d24933f8ea5dc7688d83f1f5ddc8db",
+  "pairs": [
+    {
+      "energy_total_eV": 4.838511813431978e-09,
+      "forces_eV_per_A": 1.1476210252717427e-05,
+      "stress_tension_positive_GPa": 0.00013711845482511364
+    },
+    {
+      "energy_total_eV": 2.7721398510038853e-09,
+      "forces_eV_per_A": 3.7461892586090027e-07,
+      "stress_tension_positive_GPa": 9.198262531207035e-06
+    }
+  ],
+  "force_reduction_factor": 30.634357904754278,
+  "stress_reduction_factor": 14.906995137387145,
+  "absolute_EFS_limits": 1e-07,
+  "snapshot_utc": "2026-11-19T03:44:59.891102+00:00",
+  "scope": "First matched (1,1) versus (2,1) comparison only; not the complete threshold study or physical accuracy."
+}

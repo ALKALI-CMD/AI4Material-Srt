@@ -1,0 +1,22 @@
+{
+  "pages": 3,
+  "pdf_sha256": "f05eee9602f69362e7c22203db30ad1dc07abdb1f36cf32d73f29fdf8d88c0ab",
+  "checks": [
+    {
+      "page": 1,
+      "no_out_of_bounds_text": true,
+      "extracted_characters": 999
+    },
+    {
+      "page": 2,
+      "no_out_of_bounds_text": true,
+      "extracted_characters": 2031
+    },
+    {
+      "page": 3,
+      "no_out_of_bounds_text": true,
+      "extracted_characters": 895
+    }
+  ],
+  "visual_review_complete": true
+}

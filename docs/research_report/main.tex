@@ -1,0 +1,56 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+% Compile with XeLaTeX. Embed Windows TrueType CJK fonts.
+\setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi]
+\setCJKsansfont{SimHei}
+\setCJKmonofont{FangSong}
+\usepackage[margin=20mm]{geometry}
+\usepackage{pdfpages}
+\usepackage{amsmath,amssymb,bm,booktabs,array,graphicx,float,tikz,hyperref,xurl,fancyhdr}
+\usetikzlibrary{positioning,arrows.meta}
+\hypersetup{colorlinks=true,urlcolor=blue!50!black,linkcolor=black,pdftitle={AtomLens 研究报告：方法、实验与推导},pdfauthor={SRT / AtomLens}}
+% Figure paths refer to the shared output/figures assets.
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{AtomLens｜模型归因与物理验证}\fancyhead[R]{2026年11月19日}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parskip}{4pt}
+\newcommand{\page}[1]{\clearpage\normalsize\section{#1}}
+\newcommand{\pic}[2]{\begin{figure}[H]\centering\includegraphics[width=.96\linewidth]{#1}\caption{#2}\end{figure}}
+\tikzset{box/.style={draw=black!45,rounded corners=2pt,align=center,minimum height=12mm,text width=34mm,font=\small},arr/.style={-{Stealth},thick}}
+\title{机器学习力场的原子级归因与磁性辅助训练\\\large 阶段进展报告}
+\author{SRT / AtomLens 项目}\date{2026年11月19日}
+
+% Main text and appendices are editable TeX, not an imported report PDF.
+\newcommand{\heading}[1]{{\Large\bfseries #1}\par\vspace{2mm}}
+\newcommand{\eV}{\mathrm{eV}}
+\begin{document}
+\input{sections/main}
+\clearpage
+\setlength{\paperwidth}{297mm}
+\setlength{\paperheight}{210mm}
+\newgeometry{layoutwidth=297mm,layoutheight=210mm,left=12mm,right=12mm,top=15mm,bottom=14mm}
+\AddToHook{shipout/background}[report-landscape]{\special{papersize=297mm,210mm}}
+\setlength{\headwidth}{\textwidth}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\normalsize
+\fancyhead[L]{AtomLens｜研究报告补充}
+\setcounter{equation}{0}
+\renewcommand{\theHequation}{A.\arabic{equation}}
+\pdfbookmark[0]{补充 A：结构差异与数值误差}{appendix-a}
+\input{sections/structure}
+\clearpage\normalsize
+\setlength{\parskip}{3pt}
+\renewcommand{\heading}[1]{{\Large\bfseries #1}\par\vspace{1mm}}
+\fancyhead[L]{AtomLens｜归因路径的计算与检查}
+\setcounter{equation}{0}
+\renewcommand{\theHequation}{B.\arabic{equation}}
+\pdfbookmark[0]{补充 B：归因路径的实验检查}{appendix-b}
+\input{sections/paths}
+\clearpage
+\RemoveFromHook{shipout/background}[report-landscape]
+% The original final four pages are vector charts generated from experiment data.
+% They remain figure assets; no old report PDF is required for compilation.
+\includepdf[pages=-,fitpaper=true,addtotoc={1,section,1,{补充 C：Sr/La：两种训练种子、三组初速度},progress-c}]{../../output/figures/npt_two_materials_two_seeds_20261119/Sr_La_two_training_seeds.pdf}
+\includepdf[pages=-,fitpaper=true,addtotoc={1,section,1,{补充 D：La：三种训练种子、三组初速度},progress-d}]{../../output/figures/npt_La_three_training_seeds_20261119/velocity_groups.pdf}
+\includepdf[pages=-,fitpaper=true,addtotoc={1,section,1,{补充 E：Cs：三档 SCF 阈值、四种并行配置},progress-e}]{../../output/figures/mpi_scf_all_levels_20261119/all_thresholds_four_layouts.pdf}
+\end{document}

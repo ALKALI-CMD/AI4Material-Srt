@@ -1,0 +1,1213 @@
+{
+  "at_utc": "2026-11-18T12:56:08.700780+00:00",
+  "protocol_sha256": "f228e41da17c48f8c9c113c488f171f65086bcc6cbf9ee8456ee05305cdcbc57",
+  "results": {
+    "SrMnO3": {
+      "profile": {
+        "functional": "PBEsol",
+        "U_eV": 3.0,
+        "order": "G-AFM",
+        "initial_Mn_muB": 3.0,
+        "cutoffs_Ry": [
+          [
+            65,
+            780
+          ],
+          [
+            80,
+            960
+          ],
+          [
+            95,
+            1140
+          ]
+        ]
+      },
+      "DFT": {
+        "cut0_k2": {
+          "level": {
+            "name": "cut0_k2",
+            "ecutwfc_Ry": 65,
+            "ecutrho_Ry": 780,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": 10.363339636933233,
+          "directional_derivative_meV_per_atom_per_degree": 11.378773922307726
+        },
+        "cut1_k2": {
+          "level": {
+            "name": "cut1_k2",
+            "ecutwfc_Ry": 80,
+            "ecutrho_Ry": 960,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": 10.345579863314924,
+          "directional_derivative_meV_per_atom_per_degree": 11.378182130435787
+        },
+        "cut2_k2": {
+          "level": {
+            "name": "cut2_k2",
+            "ecutwfc_Ry": 95,
+            "ecutrho_Ry": 1140,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": 10.346954887791071,
+          "directional_derivative_meV_per_atom_per_degree": 11.378497429169446
+        },
+        "cut2_k3": {
+          "level": {
+            "name": "cut2_k3",
+            "ecutwfc_Ry": 95,
+            "ecutrho_Ry": 1140,
+            "kmesh": [
+              3,
+              3,
+              3
+            ]
+          },
+          "relative_energy_meV_per_atom": 15.921405983135628,
+          "directional_derivative_meV_per_atom_per_degree": 12.583021387305129
+        }
+      },
+      "models": [
+        {
+          "key": "SrMnO3__frozen_mace",
+          "variant": "frozen_mace",
+          "seed": null,
+          "relative_energy_meV_per_atom": 10.429807070570973,
+          "directional_derivative_meV_per_atom_per_degree": 10.43816561733896,
+          "source_prediction_sha256": "9d09f2f4d087265da5f523bb54f2e117a3c25cf88d6e5870a892863bc460eb75",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 0.06646743363774021,
+              "directional_derivative_meV_per_atom_per_degree": -0.9406083049687659
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 0.08422720725604904,
+              "directional_derivative_meV_per_atom_per_degree": -0.9400165130968272
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 0.08285218277990225,
+              "directional_derivative_meV_per_atom_per_degree": -0.940331811830486
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -5.491598912564655,
+              "directional_derivative_meV_per_atom_per_degree": -2.144855769966169
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__frozen_chgnet",
+          "variant": "frozen_chgnet",
+          "seed": null,
+          "relative_energy_meV_per_atom": 10.317230224609375,
+          "directional_derivative_meV_per_atom_per_degree": 9.299513349074989,
+          "source_prediction_sha256": "2557e3aa9066ff70cb81f585e8ec1faac76d2d66105f93526fe62d92536d75ee",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -0.04610941232385812,
+              "directional_derivative_meV_per_atom_per_degree": -2.0792605732327374
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -0.028349638705549296,
+              "directional_derivative_meV_per_atom_per_degree": -2.0786687813607987
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -0.029724663181696087,
+              "directional_derivative_meV_per_atom_per_degree": -2.0789840800944575
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -5.604175758526253,
+              "directional_derivative_meV_per_atom_per_degree": -3.2835080382301403
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__efs_seed17",
+          "variant": "efs",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 6.6526653410136305,
+          "directional_derivative_meV_per_atom_per_degree": 9.305892401298676,
+          "source_prediction_sha256": "24dbbc384a7b6cfdaba878151f13f11df1bb028de3f4b6f7a70d9194e3d35b6c",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.7106742959196026,
+              "directional_derivative_meV_per_atom_per_degree": -2.07288152100905
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.692914522301294,
+              "directional_derivative_meV_per_atom_per_degree": -2.072289729137111
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.6942895467774406,
+              "directional_derivative_meV_per_atom_per_degree": -2.07260502787077
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -9.268740642121998,
+              "directional_derivative_meV_per_atom_per_degree": -3.2771289860064527
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__efs_seed29",
+          "variant": "efs",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 8.724867982884632,
+          "directional_derivative_meV_per_atom_per_degree": 10.352711646188009,
+          "source_prediction_sha256": "e9f5b9d6e30cf2f463e32082238ce96447f1b8aa384d9f5776e41fe40bade43e",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -1.638471654048601,
+              "directional_derivative_meV_per_atom_per_degree": -1.026062276119717
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -1.6207118804302922,
+              "directional_derivative_meV_per_atom_per_degree": -1.0254704842477782
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -1.622086904906439,
+              "directional_derivative_meV_per_atom_per_degree": -1.025785782981437
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -7.196538000250996,
+              "directional_derivative_meV_per_atom_per_degree": -2.2303097411171198
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__efs_seed43",
+          "variant": "efs",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 7.01550081504223,
+          "directional_derivative_meV_per_atom_per_degree": 9.694554017636923,
+          "source_prediction_sha256": "03b017fa2ffc14358185e17e10b958dc11f769c4cbdc88701efba97a5b3a9d31",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.3478388218910027,
+              "directional_derivative_meV_per_atom_per_degree": -1.6842199046708028
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.330079048272694,
+              "directional_derivative_meV_per_atom_per_degree": -1.6836281127988642
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.3314540727488406,
+              "directional_derivative_meV_per_atom_per_degree": -1.683943411532523
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.905905168093398,
+              "directional_derivative_meV_per_atom_per_degree": -2.8884673696682057
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__magnetic_seed17",
+          "variant": "magnetic",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 6.656174801172199,
+          "directional_derivative_meV_per_atom_per_degree": 9.30702843901918,
+          "source_prediction_sha256": "7369b01be608c9fd7efe728d8abd02138a8370b0ef77e632943e899cf02ca9f3",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.7071648357610343,
+              "directional_derivative_meV_per_atom_per_degree": -2.071745483288545
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.6894050621427255,
+              "directional_derivative_meV_per_atom_per_degree": -2.0711536914166064
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.6907800866188722,
+              "directional_derivative_meV_per_atom_per_degree": -2.071468990150265
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -9.26523118196343,
+              "directional_derivative_meV_per_atom_per_degree": -3.275992948285948
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__magnetic_seed29",
+          "variant": "magnetic",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 8.717131448914017,
+          "directional_derivative_meV_per_atom_per_degree": 10.353006181059238,
+          "source_prediction_sha256": "0c459c3754c2d0047267b79d1931e6a5fb7645688088bd00661478fd854419b2",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -1.6462081880192159,
+              "directional_derivative_meV_per_atom_per_degree": -1.0257677412484885
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -1.628448414400907,
+              "directional_derivative_meV_per_atom_per_degree": -1.0251759493765498
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -1.6298234388770538,
+              "directional_derivative_meV_per_atom_per_degree": -1.0254912481102085
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -7.204274534221611,
+              "directional_derivative_meV_per_atom_per_degree": -2.2300152062458913
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__magnetic_seed43",
+          "variant": "magnetic",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 7.016867990657261,
+          "directional_derivative_meV_per_atom_per_degree": 9.695940730924573,
+          "source_prediction_sha256": "fba01b0dcbd0052e1bb475061d58ed775ac9e1f364c6d72ee110bd4292d713d5",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.3464716462759725,
+              "directional_derivative_meV_per_atom_per_degree": -1.6828331913831533
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.3287118726576637,
+              "directional_derivative_meV_per_atom_per_degree": -1.6822413995112147
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.3300868971338105,
+              "directional_derivative_meV_per_atom_per_degree": -1.6825566982448734
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.904537992478367,
+              "directional_derivative_meV_per_atom_per_degree": -2.887080656380556
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__auxiliary_seed17",
+          "variant": "auxiliary",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 8.464304374646758,
+          "directional_derivative_meV_per_atom_per_degree": 10.07784017398892,
+          "source_prediction_sha256": "76418e160acbe811389f245f7a46a89177cf034127b1f9af7824be0465b07d8b",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -1.8990352622864748,
+              "directional_derivative_meV_per_atom_per_degree": -1.3009337483188066
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -1.881275488668166,
+              "directional_derivative_meV_per_atom_per_degree": -1.300341956446868
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -1.8826505131443128,
+              "directional_derivative_meV_per_atom_per_degree": -1.3006572551805267
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -7.45710160848887,
+              "directional_derivative_meV_per_atom_per_degree": -2.5051812133162095
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__auxiliary_seed29",
+          "variant": "auxiliary",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 5.9563928134352295,
+          "directional_derivative_meV_per_atom_per_degree": 9.28769585052375,
+          "source_prediction_sha256": "aee95753b3ab72eca3c62d485fd5efc268138363de4d6b7d4c3bacde168fe0fd",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -4.406946823498004,
+              "directional_derivative_meV_per_atom_per_degree": -2.0910780717839756
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -4.389187049879695,
+              "directional_derivative_meV_per_atom_per_degree": -2.090486279912037
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -4.390562074355842,
+              "directional_derivative_meV_per_atom_per_degree": -2.0908015786456957
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -9.965013169700399,
+              "directional_derivative_meV_per_atom_per_degree": -3.2953255367813785
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__auxiliary_seed43",
+          "variant": "auxiliary",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 7.268094542637016,
+          "directional_derivative_meV_per_atom_per_degree": 9.757188750280296,
+          "source_prediction_sha256": "29d5895c2ad635e419c7c7d1c4190556b7d495bc05f4dc9573e5f82d475613a1",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.0952450942962173,
+              "directional_derivative_meV_per_atom_per_degree": -1.6215851720274301
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.0774853206779085,
+              "directional_derivative_meV_per_atom_per_degree": -1.6209933801554914
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.0788603451540553,
+              "directional_derivative_meV_per_atom_per_degree": -1.6213086788891502
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.653311440498612,
+              "directional_derivative_meV_per_atom_per_degree": -2.825832637024833
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__fusion_seed17",
+          "variant": "fusion",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 8.442922729035729,
+          "directional_derivative_meV_per_atom_per_degree": 10.077876178741839,
+          "source_prediction_sha256": "5ae503a9ea8dae257f73607aa60faac8382552e815abdfa9b65e0b5c8987cb35",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -1.9204169078975042,
+              "directional_derivative_meV_per_atom_per_degree": -1.300897743565887
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -1.9026571342791954,
+              "directional_derivative_meV_per_atom_per_degree": -1.3003059516939484
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -1.9040321587553422,
+              "directional_derivative_meV_per_atom_per_degree": -1.3006212504276071
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -7.478483254099899,
+              "directional_derivative_meV_per_atom_per_degree": -2.50514520856329
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__fusion_seed29",
+          "variant": "fusion",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 5.93200630098778,
+          "directional_derivative_meV_per_atom_per_degree": 9.287433245959708,
+          "source_prediction_sha256": "59e6ecc13265a4a0d3deac6767bb882b5b3bcf4d1f52f9a5b9fc1ab6de141d27",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -4.431333335945453,
+              "directional_derivative_meV_per_atom_per_degree": -2.0913406763480182
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -4.413573562327144,
+              "directional_derivative_meV_per_atom_per_degree": -2.0907488844760795
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -4.414948586803291,
+              "directional_derivative_meV_per_atom_per_degree": -2.0910641832097383
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -9.989399682147848,
+              "directional_derivative_meV_per_atom_per_degree": -3.295588141345421
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__fusion_seed43",
+          "variant": "fusion",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 7.260460208402719,
+          "directional_derivative_meV_per_atom_per_degree": 9.760558963672334,
+          "source_prediction_sha256": "d766da0500168ea447d8be7ae473dc8cde3a8489125766651d29ec48f24abe6a",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.102879428530514,
+              "directional_derivative_meV_per_atom_per_degree": -1.6182149586353916
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.085119654912205,
+              "directional_derivative_meV_per_atom_per_degree": -1.6176231667634529
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.086494679388352,
+              "directional_derivative_meV_per_atom_per_degree": -1.6179384654971116
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.660945774732909,
+              "directional_derivative_meV_per_atom_per_degree": -2.8224624236327944
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__capacity_seed17",
+          "variant": "capacity",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 7.736849768301113,
+          "directional_derivative_meV_per_atom_per_degree": 9.901929449886344,
+          "source_prediction_sha256": "67e5e449b8c734d2d26410f584611894125f897224737da061a45d18e8f1b2f2",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -2.6264898686321203,
+              "directional_derivative_meV_per_atom_per_degree": -1.4768444724213818
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -2.6087300950138115,
+              "directional_derivative_meV_per_atom_per_degree": -1.4762526805494431
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -2.6101051194899583,
+              "directional_derivative_meV_per_atom_per_degree": -1.476567979283102
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.184556214834515,
+              "directional_derivative_meV_per_atom_per_degree": -2.6810919374187847
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__capacity_seed29",
+          "variant": "capacity",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 8.816079351130668,
+          "directional_derivative_meV_per_atom_per_degree": 10.375078174401983,
+          "source_prediction_sha256": "1de235fb43f24d339dc008e29d1655eebcbc68f9c29e440bebf86763ce6da79f",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -1.5472602858025652,
+              "directional_derivative_meV_per_atom_per_degree": -1.0036957479057431
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -1.5295005121842564,
+              "directional_derivative_meV_per_atom_per_degree": -1.0031039560338044
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -1.5308755366604032,
+              "directional_derivative_meV_per_atom_per_degree": -1.0034192547674632
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -7.10532663200496,
+              "directional_derivative_meV_per_atom_per_degree": -2.207943212903146
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__capacity_seed43",
+          "variant": "capacity",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 7.033023198633259,
+          "directional_derivative_meV_per_atom_per_degree": 9.688188136137773,
+          "source_prediction_sha256": "39836474bad6e75f57883027e5db79e5f584b5fdfea17fd6e8bb1ae477e61595",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -3.330316438299974,
+              "directional_derivative_meV_per_atom_per_degree": -1.6905857861699527
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -3.312556664681665,
+              "directional_derivative_meV_per_atom_per_degree": -1.689993994298014
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -3.313931689157812,
+              "directional_derivative_meV_per_atom_per_degree": -1.6903092930316728
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -8.888382784502369,
+              "directional_derivative_meV_per_atom_per_degree": -2.8948332511673556
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__chgnet_efsm_seed17",
+          "variant": "chgnet_efsm",
+          "seed": 17,
+          "relative_energy_meV_per_atom": 10.317230224609375,
+          "directional_derivative_meV_per_atom_per_degree": 9.299534745670401,
+          "source_prediction_sha256": "185aa4cfae97e5fdd5e920f4f71199a302a4f3bbe4c8b123a5e3d8ad201a09e1",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -0.04610941232385812,
+              "directional_derivative_meV_per_atom_per_degree": -2.0792391766373246
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -0.028349638705549296,
+              "directional_derivative_meV_per_atom_per_degree": -2.078647384765386
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -0.029724663181696087,
+              "directional_derivative_meV_per_atom_per_degree": -2.0789626834990447
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -5.604175758526253,
+              "directional_derivative_meV_per_atom_per_degree": -3.2834866416347275
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__chgnet_efsm_seed29",
+          "variant": "chgnet_efsm",
+          "seed": 29,
+          "relative_energy_meV_per_atom": 10.317230224609375,
+          "directional_derivative_meV_per_atom_per_degree": 9.2995198321448,
+          "source_prediction_sha256": "9804ae78f677539411463b4e30204128a5f12cdc86c8aa8a9d075b65c4b92cb6",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -0.04610941232385812,
+              "directional_derivative_meV_per_atom_per_degree": -2.0792540901629266
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -0.028349638705549296,
+              "directional_derivative_meV_per_atom_per_degree": -2.078662298290988
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -0.029724663181696087,
+              "directional_derivative_meV_per_atom_per_degree": -2.0789775970246467
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -5.604175758526253,
+              "directional_derivative_meV_per_atom_per_degree": -3.2835015551603295
+            }
+          }
+        },
+        {
+          "key": "SrMnO3__chgnet_efsm_seed43",
+          "variant": "chgnet_efsm",
+          "seed": 43,
+          "relative_energy_meV_per_atom": 10.317230224609375,
+          "directional_derivative_meV_per_atom_per_degree": 9.29952838585287,
+          "source_prediction_sha256": "471ac1e4b815907ce02975bc32390684dbe39c84f6ad5f8efb3f15e55505467d",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -0.04610941232385812,
+              "directional_derivative_meV_per_atom_per_degree": -2.079245536454856
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -0.028349638705549296,
+              "directional_derivative_meV_per_atom_per_degree": -2.078653744582917
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -0.029724663181696087,
+              "directional_derivative_meV_per_atom_per_degree": -2.078969043316576
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -5.604175758526253,
+              "directional_derivative_meV_per_atom_per_degree": -3.2834930014522588
+            }
+          }
+        }
+      ],
+      "energy_sign_agreement_at_k3": 20
+    },
+    "CsPbI3_black": {
+      "profile": {
+        "functional": "PBE",
+        "U_eV": 0.0,
+        "order": "nonspin",
+        "initial_Mn_muB": 0.0,
+        "cutoffs_Ry": [
+          [
+            40,
+            320
+          ],
+          [
+            60,
+            480
+          ],
+          [
+            80,
+            640
+          ]
+        ]
+      },
+      "DFT": {
+        "cut0_k2": {
+          "level": {
+            "name": "cut0_k2",
+            "ecutwfc_Ry": 40,
+            "ecutrho_Ry": 320,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": -17.343019457621267,
+          "directional_derivative_meV_per_atom_per_degree": -3.5379218933960956
+        },
+        "cut1_k2": {
+          "level": {
+            "name": "cut1_k2",
+            "ecutwfc_Ry": 60,
+            "ecutrho_Ry": 480,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": -17.278411342704203,
+          "directional_derivative_meV_per_atom_per_degree": -3.5147608039539113
+        },
+        "cut2_k2": {
+          "level": {
+            "name": "cut2_k2",
+            "ecutwfc_Ry": 80,
+            "ecutrho_Ry": 640,
+            "kmesh": [
+              2,
+              2,
+              2
+            ]
+          },
+          "relative_energy_meV_per_atom": -17.277099854982225,
+          "directional_derivative_meV_per_atom_per_degree": -3.5148652804075247
+        },
+        "cut2_k3": {
+          "level": {
+            "name": "cut2_k3",
+            "ecutwfc_Ry": 80,
+            "ecutrho_Ry": 640,
+            "kmesh": [
+              3,
+              3,
+              3
+            ]
+          },
+          "relative_energy_meV_per_atom": -15.00715694783139,
+          "directional_derivative_meV_per_atom_per_degree": -2.8797722420476872
+        }
+      },
+      "models": [
+        {
+          "key": "CsPbI3_black__frozen_mace",
+          "variant": "frozen_mace",
+          "seed": null,
+          "relative_energy_meV_per_atom": -15.62292631065425,
+          "directional_derivative_meV_per_atom_per_degree": -3.6219319033246293,
+          "source_prediction_sha256": "38101a5f8aed90e2b5b580501715354bfe1c68832023676ce604d47f5ea36842",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.7200931469670167,
+              "directional_derivative_meV_per_atom_per_degree": -0.08401000992853369
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.6554850320499526,
+              "directional_derivative_meV_per_atom_per_degree": -0.107171099370718
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.6541735443279748,
+              "directional_derivative_meV_per_atom_per_degree": -0.10706662291710467
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.61576936282286,
+              "directional_derivative_meV_per_atom_per_degree": -0.7421596612769421
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__frozen_chgnet",
+          "variant": "frozen_chgnet",
+          "seed": null,
+          "relative_energy_meV_per_atom": -19.938087463378906,
+          "directional_derivative_meV_per_atom_per_degree": -4.589760516234221,
+          "source_prediction_sha256": "4f2fc371b33fded4e5e35dafa03e4252c573e677d183deb8128a4c2a137e1883",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -2.595068005757639,
+              "directional_derivative_meV_per_atom_per_degree": -1.0518386228381251
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -2.6596761206747033,
+              "directional_derivative_meV_per_atom_per_degree": -1.0749997122803094
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -2.660987608396681,
+              "directional_derivative_meV_per_atom_per_degree": -1.074895235826696
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -4.930930515547516,
+              "directional_derivative_meV_per_atom_per_degree": -1.7099882741865335
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__efs_seed17",
+          "variant": "efs",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -15.596791152205824,
+          "directional_derivative_meV_per_atom_per_degree": -3.6105510965197,
+          "source_prediction_sha256": "088f47d50d01ac2e0d6b643d4ac7ebb6826b0d3bfc50b84830d75c44a37daaf3",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.7462283054154426,
+              "directional_derivative_meV_per_atom_per_degree": -0.07262920312360421
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.6816201904983785,
+              "directional_derivative_meV_per_atom_per_degree": -0.09579029256578853
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.6803087027764008,
+              "directional_derivative_meV_per_atom_per_degree": -0.09568581611217519
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.589634204374434,
+              "directional_derivative_meV_per_atom_per_degree": -0.7307788544720126
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__efs_seed29",
+          "variant": "efs",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -15.748696975069976,
+          "directional_derivative_meV_per_atom_per_degree": -3.855325696759484,
+          "source_prediction_sha256": "7fd5c00bf48583d52c4bec6d86596144edcfc984e045b3b09c24ce6c666cc944",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.5943224825512914,
+              "directional_derivative_meV_per_atom_per_degree": -0.31740380336338836
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.5297143676342273,
+              "directional_derivative_meV_per_atom_per_degree": -0.34056489280557267
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.5284028799122495,
+              "directional_derivative_meV_per_atom_per_degree": -0.34046041635195934
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.7415400272385853,
+              "directional_derivative_meV_per_atom_per_degree": -0.9755534547117968
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__efs_seed43",
+          "variant": "efs",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -15.874392935079841,
+          "directional_derivative_meV_per_atom_per_degree": -3.7542750059502943,
+          "source_prediction_sha256": "32751d99b8a9a88698a1743d2e816fbcfa7959cdcbf84aef5f04eade1727803c",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.4686265225414257,
+              "directional_derivative_meV_per_atom_per_degree": -0.21635311255419865
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.4040184076243616,
+              "directional_derivative_meV_per_atom_per_degree": -0.23951420199638296
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.4027069199023838,
+              "directional_derivative_meV_per_atom_per_degree": -0.23940972554276962
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.867235987248451,
+              "directional_derivative_meV_per_atom_per_degree": -0.8745027639026071
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__magnetic_seed17",
+          "variant": "magnetic",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -15.610382755707164,
+          "directional_derivative_meV_per_atom_per_degree": -3.6130956880838587,
+          "source_prediction_sha256": "7ccb9a3bc29743d69b3c01dfd29d7384595edbc021093b9641f13f151c197cdd",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.7326367019141031,
+              "directional_derivative_meV_per_atom_per_degree": -0.07517379468776308
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.668028586997039,
+              "directional_derivative_meV_per_atom_per_degree": -0.0983348841299474
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.6667170992750613,
+              "directional_derivative_meV_per_atom_per_degree": -0.09823040767633406
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.6032258078757735,
+              "directional_derivative_meV_per_atom_per_degree": -0.7333234460361715
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__magnetic_seed29",
+          "variant": "magnetic",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -15.778107621187587,
+          "directional_derivative_meV_per_atom_per_degree": -3.861494168790739,
+          "source_prediction_sha256": "6a9eeeeeab882a8dd9624465fddaf34742bb8137e5528764b921169183fe9cad",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.56491183643368,
+              "directional_derivative_meV_per_atom_per_degree": -0.3235722753946435
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.500303721516616,
+              "directional_derivative_meV_per_atom_per_degree": -0.3467333648368278
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.4989922337946382,
+              "directional_derivative_meV_per_atom_per_degree": -0.3466288883832145
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.7709506733561966,
+              "directional_derivative_meV_per_atom_per_degree": -0.9817219267430519
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__magnetic_seed43",
+          "variant": "magnetic",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -15.89670328495636,
+          "directional_derivative_meV_per_atom_per_degree": -3.7592404055620676,
+          "source_prediction_sha256": "0600268769c00d02376dc669be6bc4f17ee45dfeed478581cff9ce9d619f7846",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.4463161726649076,
+              "directional_derivative_meV_per_atom_per_degree": -0.22131851216597198
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.3817080577478436,
+              "directional_derivative_meV_per_atom_per_degree": -0.2444796016081563
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.3803965700258658,
+              "directional_derivative_meV_per_atom_per_degree": -0.24437512515454296
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.889546337124969,
+              "directional_derivative_meV_per_atom_per_degree": -0.8794681635143804
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__auxiliary_seed17",
+          "variant": "auxiliary",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -16.059622235530213,
+          "directional_derivative_meV_per_atom_per_degree": -3.8637096652168337,
+          "source_prediction_sha256": "b0082d58e7b8315634933f1c180f4ad8471b7cc6a19feb59b39d8b28e6bb264f",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.283397222091054,
+              "directional_derivative_meV_per_atom_per_degree": -0.32578777182073804
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.2187891071739898,
+              "directional_derivative_meV_per_atom_per_degree": -0.34894886126292235
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.217477619452012,
+              "directional_derivative_meV_per_atom_per_degree": -0.348844384809309
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.0524652876988227,
+              "directional_derivative_meV_per_atom_per_degree": -0.9839374231691465
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__auxiliary_seed29",
+          "variant": "auxiliary",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -16.282623202490853,
+          "directional_derivative_meV_per_atom_per_degree": -4.02962478997453,
+          "source_prediction_sha256": "bf86e658bfbf3fedcb7e794e3bdf5051934e0db4fc2eff0931b547f96040f0a2",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.0603962551304136,
+              "directional_derivative_meV_per_atom_per_degree": -0.4917028965784347
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 0.9957881402133495,
+              "directional_derivative_meV_per_atom_per_degree": -0.514863986020619
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 0.9944766524913717,
+              "directional_derivative_meV_per_atom_per_degree": -0.5147595095670057
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.275466254659463,
+              "directional_derivative_meV_per_atom_per_degree": -1.149852547926843
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__auxiliary_seed43",
+          "variant": "auxiliary",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -16.131339660097055,
+          "directional_derivative_meV_per_atom_per_degree": -3.8721312579490075,
+          "source_prediction_sha256": "f232f7c911c2dc9f6496afc20f161ea90a36d437ecaf8b0333967e654c0e0054",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.2116797975242122,
+              "directional_derivative_meV_per_atom_per_degree": -0.33420936455291184
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.147071682607148,
+              "directional_derivative_meV_per_atom_per_degree": -0.35737045399509615
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.1457601948851703,
+              "directional_derivative_meV_per_atom_per_degree": -0.3572659775414828
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.1241827122656645,
+              "directional_derivative_meV_per_atom_per_degree": -0.9923590159013203
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__fusion_seed17",
+          "variant": "fusion",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -16.10030470892667,
+          "directional_derivative_meV_per_atom_per_degree": -3.8735990502518773,
+          "source_prediction_sha256": "40ccb2a91cde5cf9f4f2ba8cdcaa26b2b55be4c148462d30dd9306584c7bb758",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.2427147486945955,
+              "directional_derivative_meV_per_atom_per_degree": -0.3356771568557817
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.1781066337775314,
+              "directional_derivative_meV_per_atom_per_degree": -0.358838246297966
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.1767951460555537,
+              "directional_derivative_meV_per_atom_per_degree": -0.3587337698443527
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.0931477610952811,
+              "directional_derivative_meV_per_atom_per_degree": -0.9938268082041901
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__fusion_seed29",
+          "variant": "fusion",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -16.328899579120204,
+          "directional_derivative_meV_per_atom_per_degree": -4.042102551938962,
+          "source_prediction_sha256": "da383c21c31e6e71b1a00f94d4d5abf60111e04047a11f3ee4187ca5347305fb",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.014119878501063,
+              "directional_derivative_meV_per_atom_per_degree": -0.5041806585428663
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 0.9495117635839989,
+              "directional_derivative_meV_per_atom_per_degree": -0.5273417479850506
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 0.9482002758620212,
+              "directional_derivative_meV_per_atom_per_degree": -0.5272372715314373
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.3217426312888136,
+              "directional_derivative_meV_per_atom_per_degree": -1.1623303098912747
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__fusion_seed43",
+          "variant": "fusion",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -16.173078692381537,
+          "directional_derivative_meV_per_atom_per_degree": -3.883160444626346,
+          "source_prediction_sha256": "b9bd275d14fe004558af8fbd95f5738a925cde403f8235ee989e3b1b5d0e6fc2",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.1699407652397298,
+              "directional_derivative_meV_per_atom_per_degree": -0.3452385512302505
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.1053326503226657,
+              "directional_derivative_meV_per_atom_per_degree": -0.3683996406724348
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.104021162600688,
+              "directional_derivative_meV_per_atom_per_degree": -0.36829516421882147
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.1659217445501469,
+              "directional_derivative_meV_per_atom_per_degree": -1.003388202578659
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__capacity_seed17",
+          "variant": "capacity",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -16.015270107066115,
+          "directional_derivative_meV_per_atom_per_degree": -3.869311080047498,
+          "source_prediction_sha256": "50164525174abdf4b0fb74b4bcd8da136b15b3e679f3659b32e05182049db018",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.3277493505551519,
+              "directional_derivative_meV_per_atom_per_degree": -0.3313891866514025
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.2631412356380878,
+              "directional_derivative_meV_per_atom_per_degree": -0.3545502760935868
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.26182974791611,
+              "directional_derivative_meV_per_atom_per_degree": -0.35444579963997347
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -1.0081131592347248,
+              "directional_derivative_meV_per_atom_per_degree": -0.9895388379998109
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__capacity_seed29",
+          "variant": "capacity",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -15.831992153109198,
+          "directional_derivative_meV_per_atom_per_degree": -3.8867406846094577,
+          "source_prediction_sha256": "e04ac59d7707a3eeeae7d8a9d2aae74895b6f64c29c0e718d8403d53243a6c99",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.5110273045120692,
+              "directional_derivative_meV_per_atom_per_degree": -0.348818791213362
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.4464191895950052,
+              "directional_derivative_meV_per_atom_per_degree": -0.3719798806555463
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.4451077018730274,
+              "directional_derivative_meV_per_atom_per_degree": -0.371875404201933
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.8248352052778074,
+              "directional_derivative_meV_per_atom_per_degree": -1.0069684425617704
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__capacity_seed43",
+          "variant": "capacity",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -15.94064488735967,
+          "directional_derivative_meV_per_atom_per_degree": -3.776437691473872,
+          "source_prediction_sha256": "21d267c9d55cf2dc086ac8cb823bef0c3fb174d2920f85b9cb38bf4fab97a431",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": 1.402374570261598,
+              "directional_derivative_meV_per_atom_per_degree": -0.23851579807777634
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": 1.3377664553445339,
+              "directional_derivative_meV_per_atom_per_degree": -0.26167688751996065
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": 1.3364549676225561,
+              "directional_derivative_meV_per_atom_per_degree": -0.2615724110663473
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -0.9334879395282787,
+              "directional_derivative_meV_per_atom_per_degree": -0.8966654494261848
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__chgnet_efsm_seed17",
+          "variant": "chgnet_efsm",
+          "seed": 17,
+          "relative_energy_meV_per_atom": -19.938087463378906,
+          "directional_derivative_meV_per_atom_per_degree": -4.589760823123215,
+          "source_prediction_sha256": "1da68b3f9bfc7a23e45841dfec0918e9c9031f35b7fe545c4fc9e2e374ffceb6",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -2.595068005757639,
+              "directional_derivative_meV_per_atom_per_degree": -1.0518389297271193
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -2.6596761206747033,
+              "directional_derivative_meV_per_atom_per_degree": -1.0750000191693037
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -2.660987608396681,
+              "directional_derivative_meV_per_atom_per_degree": -1.0748955427156903
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -4.930930515547516,
+              "directional_derivative_meV_per_atom_per_degree": -1.7099885810755278
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__chgnet_efsm_seed29",
+          "variant": "chgnet_efsm",
+          "seed": 29,
+          "relative_energy_meV_per_atom": -19.938087463378906,
+          "directional_derivative_meV_per_atom_per_degree": -4.589761211849274,
+          "source_prediction_sha256": "13dfbff4f9d47ebdb95c5f78d58cfa4fcb88a4e97156a0689b4835e56eaf43be",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -2.595068005757639,
+              "directional_derivative_meV_per_atom_per_degree": -1.0518393184531787
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -2.6596761206747033,
+              "directional_derivative_meV_per_atom_per_degree": -1.075000407895363
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -2.660987608396681,
+              "directional_derivative_meV_per_atom_per_degree": -1.0748959314417497
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -4.930930515547516,
+              "directional_derivative_meV_per_atom_per_degree": -1.709988969801587
+            }
+          }
+        },
+        {
+          "key": "CsPbI3_black__chgnet_efsm_seed43",
+          "variant": "chgnet_efsm",
+          "seed": 43,
+          "relative_energy_meV_per_atom": -19.938087463378906,
+          "directional_derivative_meV_per_atom_per_degree": -4.589761201619641,
+          "source_prediction_sha256": "984641cff33d78dc42621fadd2f63b8bcc226c609dcbf394894a262f6fe71aff",
+          "differences_by_DFT_level": {
+            "cut0_k2": {
+              "relative_energy_meV_per_atom": -2.595068005757639,
+              "directional_derivative_meV_per_atom_per_degree": -1.0518393082235455
+            },
+            "cut1_k2": {
+              "relative_energy_meV_per_atom": -2.6596761206747033,
+              "directional_derivative_meV_per_atom_per_degree": -1.0750003976657299
+            },
+            "cut2_k2": {
+              "relative_energy_meV_per_atom": -2.660987608396681,
+              "directional_derivative_meV_per_atom_per_degree": -1.0748959212121165
+            },
+            "cut2_k3": {
+              "relative_energy_meV_per_atom": -4.930930515547516,
+              "directional_derivative_meV_per_atom_per_degree": -1.709988959571954
+            }
+          }
+        }
+      ],
+      "energy_sign_agreement_at_k3": 20
+    }
+  },
+  "scope": "Two fixed structures per material, not an independent large test set. Differences across four DFT settings are sensitivity diagnostics, not confidence intervals or rigorous errors against exact DFT. No accepted DFT accuracy, full curves, minima, curvatures, phonon, phase or Tc claim. Native CHGNet repeatability limitations remain."
+}

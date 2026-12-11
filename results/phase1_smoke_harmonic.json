@@ -1,9 +1,12 @@
 {
-  "attribution_total": 0.00960000000000001,
   "calculator": "harmonic",
-  "energy_delta": 0.009600000000000011,
-  "energy_end": 0.009600000000000011,
+  "structure_pair": "cspbi3_iodine_displacement",
+  "steps": 65,
   "energy_start": 0.0,
+  "energy_end": 0.009600000000000011,
+  "energy_delta": 0.009600000000000011,
+  "attribution_total": 0.00960000000000001,
+  "residual": -1.734723475976807e-18,
   "ranking": [
     {
       "index": 3,
@@ -30,8 +33,5 @@
       "symbol": "Pb",
       "value": -0.0
     }
-  ],
-  "residual": -1.734723475976807e-18,
-  "steps": 65,
-  "structure_pair": "cspbi3_iodine_displacement"
+  ]
 }

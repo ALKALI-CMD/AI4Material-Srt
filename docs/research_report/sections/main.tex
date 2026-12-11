@@ -1,0 +1,411 @@
+\maketitle\vspace{-7mm}
+\noindent\textbf{研究对象：}SrMnO$_3$、LaMnO$_3$、CsPbI$_3$；主模型为 MACE 与 CHGNet。本阶段已完成实际微调、相同计算预算下的消融实验、三种随机种子的评估和原子级干预分析。独立 DFT 与有限温度收敛尚未完成；哈密顿模型仍属后续扩展。
+\section{研究问题与目前的结论}
+\begin{figure}[H]\centering\begin{tikzpicture}[node distance=10mm]
+\node[box](a){能量与保守力\\预测是否准确？};
+\node[box,right=of a](b){周期边与通道归因\\解释是否忠实？};
+\node[box,right=of b](c){独立 DFT 与采样\\物理是否可靠？};
+\draw[arr](a)--(b);\draw[arr](b)--(c);
+\end{tikzpicture}\caption{三类检查分别回答不同问题。前一类通过，不代表后一类也通过。}\end{figure}
+\begin{center}\begin{tabular}{p{.20\linewidth}p{.72\linewidth}}\toprule
+研究问题 & 已有实验结果与结论\\\midrule
+训练是否改善 & 24次主实验、18次学习曲线训练；磁矩辅助及融合输入在不同随机种子的测试中尚未稳定提高预测精度。\\
+解释是否有效 & 42结构$\times$16权重的672组合通过数值检查；与按距离选边相比，干预效果是否更好取决于材料。\\
+软模是否可信 & 20权重$\times$4结构的80组模型声子通过登记的位移与尺寸检查；模型偏差仍待独立DFT验证。\\
+有限温度结果 & 已归档的结果覆盖469/1092段；时间与空间条件仍有不足，不能报告相变温度。\\\bottomrule
+\end{tabular}\end{center}
+\textbf{数据截止时间与统计方法。}采用截至2026-11-19 00:40 JST（11-18 15:40 UTC）的归档结果。正文按这一时间说明完成情况；引用此前未通过的结果时，会注明其用途。455段是首批固定子集，另14段为新增速度重复，合计469段；不能再把它们重复计入总数。各项分析分别注明所用结构和样本数量。
+
+\textbf{数据限制。}固定划分为260/51/30帧，训练磁矩标签43帧。基础模型的预训练数据可能与评估数据重叠，几何结构也可能相近，因此这些结果不能充分说明模型对新体系的预测能力。672组合、840次复算输出及轨迹帧均不等于相应数量的独立样本。
+
+\textbf{阅读路线。}第2--3节讲模型；第4--7节讲归因定义、推导与干预结果；第8--11节讲声子及误差；第12--15节讲DFT和采样；第16--17节给出可复现性、结论和来源。新增解析算例只服务于推导，均与真实模型实验区分。
+
+\page{如何加入辅助输入，并由能量计算力}
+
+\begin{figure}[H]\centering\begin{tikzpicture}[node distance=11mm]
+\node[box](x){元素与周期几何\\$Z_i,\bm R,\bm H$};
+\node[box,right=of x](h){MACE 等变表征\\$h_i^{(t,\ell)}$};
+\node[box,right=of h](e){标量能量读出\\$E_\theta$};
+\node[box,below=of x](u){形式价态与掩码\\$u_i=(q_i^{\rm nom},k_i)$};
+\node[box,below=of h](m){标量磁矩辅助头\\$\widehat{|m_i|}$};
+\node[box,below=of e](f){坐标与应变导数\\$\bm F,\bm\sigma$};
+\draw[arr](x)--(h);\draw[arr](h)--(e);\draw[arr](u)--(h);\draw[arr](h)--(m);\draw[arr](e)--(f);
+\end{tikzpicture}\caption{实际融合位置示意。辅助输入来自推理时已知的价态方案，不使用待预测的 DFT 磁矩。}\end{figure}
+在初始偶宇称标量通道加入条件投影，其余角动量通道保持原变换规律：
+\begin{equation}h_i^{(0,0e)}=e_{Z_i}+W_u u_i,\qquad
+\widehat{|m_i|}=g_\phi\!\left(\bigoplus_t h_i^{(t,0e)}\right).
+\end{equation}
+这里 $k_i$ 表示该形式价态是否已知；$\oplus$ 表示拼接。磁矩头学习共线磁矩绝对值，不输出矢量自旋。等变消息结构可概括为
+\begin{equation}
+m_i^{(t,\ell)}=\sum_{j,\bm n}\sum_{\ell_1,\ell_2}
+W_{\ell_1\ell_2\ell}^{(t)}(r_{ij\bm n})
+\left[h_j^{(t,\ell_1)}\otimes Y_{\ell_2}(\widehat{\bm r}_{ij\bm n})\right]_{\ell},
+\quad \bm r_{ij\bm n}=\bm R_j+\bm H\bm n-\bm R_i .
+\end{equation}
+该式概括张量耦合和周期消息的计算关系，没有逐步展开 MACE 高阶相关模块的全部运算。能量标量读出后，力与应力从同一能量函数求导：
+\begin{equation}
+F_{i\alpha}=-\frac{\partial E_\theta}{\partial R_{i\alpha}},\qquad
+\sigma_{\alpha\beta}=\frac1V\left.\frac{\partial E_\theta((I+\epsilon)\bm R,(I+\epsilon)\bm H)}{\partial\epsilon_{\alpha\beta}}\right|_{\epsilon=0}.
+\end{equation}
+本文晶格矩阵 $\bm H$ 以晶格矢量为列，$\bm R_i$、$\bm n$ 为列向量；应变时分数坐标不变，拉伸应力为正。由同一能量函数求导可以保证力是保守力；旋转和平移性质需要另行检查。导数算对了，也不代表预测接近 DFT。
+
+
+
+\page{训练目标与输入信息的限制}
+
+代码分别计算每个结构的每原子能量、力分量、应力分量和有效磁矩标签的均方误差，再按训练集确定的尺度归一化：
+\begin{align}
+\mathcal L_s={}&\frac{w_E}{s_E^2}(E_\theta/N-E^{\rm ref}/N)^2
++\frac{w_F}{3Ns_F^2}\sum_{i\alpha}(F_{i\alpha}-F^{\rm ref}_{i\alpha})^2\nonumber\\
+&+\mathbf1_S\frac{w_S}{9s_S^2}\sum_{\alpha\beta}(\sigma_{\alpha\beta}-\sigma^{\rm ref}_{\alpha\beta})^2
++\mathbf1_{\sum M_i>0}\frac{w_m}{s_m^2}\frac{\sum_i M_i(\widehat{|m_i|}-|m_i^{\rm ref}|)^2}{\sum_i M_i}.
+\end{align}
+缺失标签的项置零；$s_T$ 只由训练集确定。原实验 $w_E=w_F=1,w_S=0.1,w_m=0.1$。辅助权重后续搜索为 $\{0,10^{-3},10^{-2},0.1,1\}$，学习率为 $10^{-5},10^{-4}$。所有候选 20 轮、5200 次更新，允许验证集选回初始化。
+\pic{../../output/figures/research_report_assets/main/auxiliary_weight_grid.png}{随机种子 17 下各组超参数的验证结果。星号表示选中的设置；图中验证分数不等于训练 MSE。}
+验证评估采用训练尺度归一化的 E/F/S MAE 汇总，按验证分数选择权重。磁矩辅助头在种子 17 相对零磁矩权重改善约 3.05\%，跨三种子测试为 $0.06374\pm0.00829$，普通 E/F/S 为 $0.06297\pm0.00868$；测试结果未显示稳定改善。完整融合测试为 $0.06457\pm0.01389$。
+\begin{equation}
+\text{若 }x_a=x_b,\ y_a\ne y_b,\quad f_\theta(x_a)=f_\theta(x_b)
+\quad\Longrightarrow\quad\text{无法同时精确表示两条参考标签。}
+\end{equation}
+当前输入不含显式 $U$、磁序和矢量自旋。同一几何对应的不同参考能面无法仅靠加入磁矩辅助损失来区分。后续不同 $U$ 与磁序结果分别评估，不合并为单一泛化分数。新权重搜索发生在原测试结果已观察之后，属于探索性补充实验。
+
+
+
+\page{如何计算周期边和等变通道的归因}
+
+周期边采用无向配对 $p=\{(i,j,\bm n),(j,i,-\bm n)\}$，两个方向共用标量门 $g_p$。沿共同门路径 $g_p(\alpha)=\alpha$：
+\begin{align}
+A_p&=\int_0^1\frac{\partial E(\bm R,\bm g(\alpha))}{\partial g_p}\,d\alpha,\\
+\sum_p A_p&=\int_0^1\frac{dE(\bm R,\bm g(\alpha))}{d\alpha}\,d\alpha
+=E(\bm R,\bm1)-E(\bm R,\bm0).
+\end{align}
+根据链式法则，各项归因之和等于两端的能量差。关闭所有消息只是人为设置的计算起点，不代表真实的孤立原子。归因的定义也取决于门控放在哪里、沿什么路径积分。
+\begin{figure}[H]\centering\begin{tikzpicture}[node distance=13mm]
+\node[box](a){全关消息\\$\bm g=\bm0$};\node[box,right=of a](b){共同路径积分\\$\bm g=\alpha\bm1$};\node[box,right=of b](c){完整模型\\$\bm g=\bm1$};
+\draw[arr](a)--(b);\draw[arr](b)--(c);\end{tikzpicture}\caption{归因所用的积分路径。检查的是归因之和是否等于这条路径两端的能量差。}\end{figure}
+对于角动量为 $\ell$、重数 $\mu_\ell$ 的通道块，门必须覆盖 $\mu_\ell(2\ell+1)$ 个分量。记整块旋转表示 $\mathcal D_\ell(Q)=I_{\mu_\ell}\otimes D^{(\ell)}(Q)$，则
+\begin{equation}
+G_\ell=g_\ell I_{\mu_\ell}\otimes I_{2\ell+1},\qquad
+G_\ell\mathcal D_\ell(Q)=\mathcal D_\ell(Q)G_\ell .
+\end{equation}
+在重数空间，更一般的 $G_\ell=B_\ell\otimes I_{2\ell+1}$ 也可对易；实际使用上式共享标量门。任意独立屏蔽不同磁量子数分量一般会破坏等变性。同一积分路径上按层和通道拆分偏导，并验证它们与整边积分加和一致。
+\begin{equation}
+\eta_{\rm comp}=\frac{|\sum_pA_p-\Delta E|}{\max(|\Delta E|,\varepsilon)},\qquad
+A_i^{R}=-\Delta\bm R_i\cdot\int_0^1\bm F_i(\bm R_0+\alpha\Delta\bm R)\,d\alpha.
+\end{equation}
+坐标路径须固定组成和晶胞；未移动原子的 $A_i^R=0$ 不代表物理作用为零。加和正确也不保证归因唯一：若 $E(g_1,g_2)=g_1g_2$，从 $(0,0)$ 到 $(1,1)$ 的直线路径给出 $(A_1,A_2)=(1/2,1/2)$，先开 $g_1$ 再开 $g_2$ 则得到 $(0,1)$，两者总和均为 1。因此解释必须连同路径与基线一起报告。
+
+
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth]{../../output/figures/research_report_assets/main/atomic_attribution_example.png}
+\caption{实际原子级示例：冻结 MACE，CsPbI$_3$ 正交相弛豫结构（来源记录 3）。显示编号 16 的 Pb 周围全部 12 条图边；右侧括号为邻居相对周期像。线宽/颜色表示归因绝对值，条形保留符号。完整图有 160 条边，本图只截取一个中心；负值表示这条门路径上的负能量归因，不是键能。}
+\end{figure}
+
+
+\page{推导一：积分路径和边之间的相互影响}
+
+固定结构，记带门控的模型能量为$F(\bm g)$，假设$F\in C^1$。取分段光滑路径$\gamma:[0,1]\to[0,1]^P$，满足$\gamma(0)=\bm0$、$\gamma(1)=\bm1$，定义
+\begin{equation}
+A_p^\gamma=\int_0^1\partial_pF(\gamma(t))\,\dot\gamma_p(t)\,dt,
+\qquad\sum_pA_p^\gamma=F(\bm1)-F(\bm0).
+\end{equation}
+后一式由链式法则逐项相加、再应用微积分基本定理得到。\textbf{总和是势函数差，但每个坐标分量的分配可随路径改变}。以$F=g_1g_2$为例，共同开启时$A_1=\int_0^1t\,dt=1/2$；先开$g_1$时$g_2=0$，故$A_1=0$，随后$A_2=1$。
+
+再用\emph{多线性解析算例}单独考察边之间的相互影响：$F(\bm g)=c_\varnothing+\sum_{\varnothing\ne T\subseteq[P]}c_T\prod_{q\in T}g_q$。共同路径上逐项积分，得到
+\begin{equation}
+A_p=\sum_{T\ni p}c_T\int_0^1\alpha^{|T|-1}\,d\alpha
+=\sum_{T\ni p}\frac{c_T}{|T|},\qquad
+F(\bm1)-F(\bm1-\bm e_p)=\sum_{T\ni p}c_T.
+\end{equation}
+归因将一个$|T|$条边共同参与的项均分给参与边；单边删除会在每个参与边上重复包含整个协同项。因此删除响应之和通常不等于总能量差。真实门控网络未必多线性，此处是精确可解的解释算例。
+\pic{../../output/figures/research_report_assets/main/path_and_synergy.pdf}{解析示意，非模型测量。右图使用$F=g_1+0.5g_2+2g_1g_2+g_1g_3$：归因之和为4.5，三个单边删除响应之和为7.5。}
+对一般二阶光滑模型，令$\bm s$为待屏蔽集合指示向量，积分型泰勒余项给出精确关系
+\begin{equation}
+\underbrace{F(\bm1)-F(\bm1-\bm s)}_{\text{有符号联合干预}}
+=\nabla F(\bm1)^T\bm s-
+\int_0^1(1-t)\bm s^T H_F(\bm1-t\bm s)\bm s\,dt.
+\end{equation}
+Hessian 的非对角项描述这条计算路径上不同边之间的相互影响。共同开门归因与联合删边沿不同路径，因此，同时屏蔽归因排名前十的边，不一定产生最大的能量变化。因此，第7节还需要与按距离选边、随机选边进行实验比较；这些比较不能由加和恒等式代替。
+
+
+\page{推导二：怎样设置通道门控才能保持等变性}
+
+把节点表征分解为旋转与反演群的不可约块：
+\begin{equation}
+\mathcal H=\bigoplus_{\ell,\pi}\big(\mathbb R^{\mu_{\ell\pi}}\otimes V_{\ell\pi}\big),
+\qquad \rho(Q)=\bigoplus_{\ell,\pi}I_{\mu_{\ell\pi}}\otimes D^{(\ell,\pi)}(Q).
+\end{equation}
+$\ell$是角动量，$\pi$是宇称，$\mu$是同类表示的重数。线性门$G$保持等变性，要求先旋转后门控与先门控后旋转相同：$G\rho(Q)=\rho(Q)G$，对所有$Q\in O(3)$成立。
+
+\textbf{逐块推导。}将$G$写成不同不可约表示之间的子块。每个子块都是满足$G_{ab}D_b(Q)=D_a(Q)G_{ab}$的交织映射。对本项目使用的标准整数角动量表示，非等价表示间的映射为零；同一不可约表示内的自交织映射为标量恒等。将重数指标重新组合，得到
+\begin{equation}
+G=\bigoplus_{\ell,\pi}B_{\ell\pi}\otimes I_{2\ell+1}.
+\end{equation}
+因此重数之间可以混合，但同一不可约表示的$m=-\ell,\ldots,\ell$分量必须按相同规则处理。当前代码采用更受限的$B_{\ell\pi}=g_{\ell\pi}I$；同一$\ell$但不同宇称也不能任意混合。
+\begin{figure}[H]\centering\begin{tikzpicture}[node distance=18mm]
+\node[box](h){输入通道\\$h$};\node[box,right=of h](gh){门控后\\$Gh$};
+\node[box,below=of h](rh){旋转后\\$\rho(Q)h$};\node[box,right=of rh](rgh){同一结果\\$\rho(Q)Gh=G\rho(Q)h$};
+\draw[arr](h)--node[above]{$G$}(gh);\draw[arr](h)--node[left]{$\rho(Q)$}(rh);
+\draw[arr](gh)--node[right]{$\rho(Q)$}(rgh);\draw[arr](rh)--node[below]{$G$}(rgh);
+\end{tikzpicture}\caption{等变性要求图中两条计算路线得到相同结果。每个门值都满足这一要求，沿门控路径计算时就能保持同样的变换规律。}\end{figure}
+\textbf{反例。}$\ell=1$的向量表示中，$G=\operatorname{diag}(1,0,0)$仅保留$x$分量。若$Q$把$x$轴旋转到$y$轴，则$QG\bm e_x=\bm e_y$，而$GQ\bm e_x=0$，等变性立即被破坏。
+
+\textbf{为什么不能只看张量范数。}即使$\|h\|$旋转不变，换一种等价的参数表示，仍可改变它的大小。若局部读出$y=Wh$，取任意$c>0$，则
+\begin{equation}
+h'=ch,\quad W'=W/c\quad\Longrightarrow\quad W'h'=Wh,
+\qquad\|h'\|=c\|h\|.
+\end{equation}
+预测结果不变，范数却可以任意缩放，因此不能把“通道幅度大”直接理解为“贡献大”。在相同门控位置及相应重参数化下，$W'(gh')=W(gh)$，基于输出响应的门控归因不受上述缩放的影响，但仍须说明门控位置和积分路径。
+
+
+\page{屏蔽关键边后的变化与模型预测误差}
+
+选取归因绝对值最高的边集合 $S_A$，与最短距离集合 $S_d$、随机集合 $S_r$ 比较：
+\begin{equation}
+I(S)=\left|E(\bm1)-E(\bm1-\bm1_S)\right|,\qquad
+D_{A,d}=I(S_A)-I(S_d),\quad |S_A|=|S_d|=10.
+\end{equation}
+每例随机对照重复 30 次；持平容差为 $10^{-8}\max(I(S_A),I(S_d),1\,\mathrm{eV})$。$D_{A,d}>0$ 表示该联合屏蔽试验中归因排序产生更大能量响应；它不意味着找到了真实最强的十条化学键。边之间的非线性作用，也可能使单边归因的排名与同时屏蔽多条边的效果不同。
+\pic{../../output/figures/research_report_assets/main/attribution_nearest_control.png}{最终 672 组合的距离基线比较，图表来自同一份逐项复核记录。柱内为组合数，各组合并非统计独立样本。}
+\begin{center}\begin{tabular}{lrrrr}\toprule
+材料 & 不同结构 & 归因更大 & 持平 & 距离更大\\\midrule
+CsPbI$_3$&18&139&128&21\\LaMnO$_3$&12&33&0&159\\SrMnO$_3$&12&0&176&16\\\bottomrule\end{tabular}\end{center}
+全部 672 组合通过协议指定的积分、通道加和、导数及对称性检查；归因前十边响应均超过随机平均值。几何结构仅 42 个，跨权重结果相关，不能以 672 作为独立样本量进行显著性解释。
+\pic{../../output/figures/research_report_assets/main/prediction_comparison.png}{原固定权重实验的测试和外部误差，误差条为三个训练种子的样本标准差。验证集上的改善没有稳定出现在外部数据的预测中。}
+
+
+
+\page{声子力常数计算与80组数值检查}
+
+利用正负笛卡尔位移构造有限差分力常数；相同的基线力在两项相减时抵消：
+\begin{equation}
+\Phi_{i\alpha,j\beta}(\bm L)=-\frac{F_{i\alpha}(u_{j\beta,\bm L}=+\delta)-F_{i\alpha}(u_{j\beta,\bm L}=-\delta)}{2\delta}+O(\delta^2).
+\end{equation}
+质量加权动力学矩阵及本征问题为
+\begin{equation}
+D_{i\alpha,j\beta}(\bm q)=\frac1{\sqrt{M_iM_j}}\sum_{\bm L}\Phi_{i\alpha,j\beta}(\bm L)
+e^{2\pi i\bm q\cdot(\bm L+\bm\tau_j-\bm\tau_i)},\qquad
+D(\bm q)e_\nu=\omega_\nu^2 e_\nu .
+\end{equation}
+式中 $\bm q,\bm L,\bm\tau$ 使用相互配对的分数坐标约定。$\omega^2<0$ 对应负曲率，图上常记为带负号的虚频。声学求和规则 $\sum_{j\bm L}\Phi_{i\alpha,j\beta}(\bm L)=0$ 的投影与修正量单独记录。
+\begin{equation}
+\Delta_{\max}=\max_{q\nu}|f_{q\nu}^{(a)}-f_{q\nu}^{(b)}|,\qquad
+\Delta_{\rm RMS}=\sqrt{\frac1{N_qN_\nu}\sum_{q\nu}(f_{q\nu}^{(a)}-f_{q\nu}^{(b)})^2}.
+\end{equation}
+尺寸最大/RMS 门槛为 0.05/0.01 THz；位移门槛为 0.02/0.005 THz。两项检查必须分别通过；位移更小并不一定更准确。
+
+\pic{../../output/figures/research_report_assets/main/phonon_convergence80.pdf}{最终登记比较：20权重$\times$4结构，共80组。69组原方案通过、3组标准细化通过、4组Sr/CHGNet双精度细化通过、4组La/CHGNet进一步减半位移通过。历史失败保留。}
+\noindent 图中每点取最大差和RMS各自除以对应限值后的最大值。全部80组通过数值检查；在所检验的64个$q$点中，一组LaMnO$_3$融合seed17仍有低于$-0.1$ THz的模式，最低约$-0.727087$ THz。其余79组未见该阈值下的模式，不能据此判断整个布里渊区或真实材料是否稳定。
+\begin{equation}
+O_{ab}=|e_a^\dagger e_b|^2,\qquad
+\{s_k\}=\operatorname{svd}(U_{\rm ref}^\dagger U_{\rm model}).
+\end{equation}
+频率排序相同，不代表简并模式能够逐一对应。应比较共同原子/质量/相位约定下的本征子空间；第11节给出主角度与谱间隙的关系。
+
+
+\page{用能量扫描检查模型预测的虚频}
+
+负频率图只能提示负曲率；进一步沿对应本征位移直接计算能量和投影力，才能检查力常数结果是否与同一模型的势能面一致。这里检验 LaMnO$_3$ 融合 seed17 的 $\bm q=(0,-1/2,-1/2)$ 模式，用与波矢相容的 $1\times2\times2$ 周期胞（160 原子）。
+\begin{align}
+\widetilde{\bm d}_{jl}&=\frac1{\sqrt{M_j}}\operatorname{Re}\!\left[\bm e_j(\bm q)e^{2\pi i\bm q\cdot(\bm l+\bm\tau_j)}\right],\qquad
+\bm d=\widetilde{\bm d}/\max_{jl}\|\widetilde{\bm d}_{jl}\|,\\
+\bm R(Q)&=\bm R_0+Q\bm d,\quad
+\kappa=\left.\frac{d^2E}{dQ^2}\right|_0=\bm d^{\mathsf T}\Phi_{\rm sc}\bm d
+=\lambda\underbrace{\sum_{jl}M_j\|\bm d_{jl}\|^2}_{M_{\rm eff}}.
+\end{align}
+$Q$ 是最大原子位移（\AA）；$\lambda$ 使用 eV/(\AA$^2$ amu) 单位，避免将 THz 频率直接代入。相位、原子映射、质量和位移归一化均已复核。软模 $\lambda=-0.00216308$、$M_{\rm eff}=375.2501$ amu，故 $\kappa=-0.8116945$ eV/\AA$^2$。
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{../../output/figures/research_report_assets/main/mode_energy_scan.png}
+\caption{同一模型的直接能量扫描。左：完整软模区间；中：局部能量下降；右：同波矢正频模式对照。纵轴为每原子能量差；虚线为已存力常数及基线投影力给出的局部预测。}\end{figure}
+\begin{equation}
+\kappa_E(h)=\frac{E(h)+E(-h)-2E(0)}{h^2},\qquad
+\kappa_F(h)=-\frac{[\bm F(h)-\bm F(-h)]\cdot\bm d}{2h}.
+\end{equation}
+\begin{center}\small\begin{tabular}{lrrr}\toprule
+$h$/\AA & $\kappa_E$ & $\kappa_F$ & 两项均在原 1\% 阈值内\\\midrule
+0.0005 & $-0.811793$ & $-0.811519$ & 是\\
+0.0010 & $-0.810966$ & $-0.809861$ & 是\\
+0.0020 & $-0.807652$ & $-0.803233$ & 否：力曲率偏差 1.0425\%\\\bottomrule
+\end{tabular}\end{center}
+\noindent 原验收要求三个幅度全部通过，因此\textbf{整项检验仍记为未通过}。正频对照 $\kappa=10.98324$ eV/\AA$^2$ 的三个幅度均通过。最小采样能量位于 $Q=-0.02$ \AA，总能量降 $7.44\times10^{-5}$ eV；它只是选定模型中的离散采样点，并非弛豫极小值、真实能垒或 DFT 证据。
+
+
+
+\page{位移大小、计算精度和非谐项如何影响误差}
+
+有限位移的两个误差来源方向相反。若单次力误差上界为 $\epsilon_F$，位移区间内 $|\partial_b^3F_a|\le M_{ab}$，中心差分的泰勒余项与舍入误差给出
+\begin{equation}
+|\widehat\Phi_{ab}(h)-\Phi_{ab}|\le \frac{M_{ab}}6h^2+\frac{\epsilon_F}{h},
+\qquad h_{\rm balance}=\left(\frac{3\epsilon_F}{M_{ab}}\right)^{1/3}.
+\end{equation}
+该式说明两类误差如何随位移变化。本项目尚未测量 $M_{ab}$ 和 $\epsilon_F$，因此不能据此确定最优位移。对厄米动力学矩阵，$|\Delta\lambda_\nu|\le\|\Delta D\|_2$；近零频处开平方会进一步放大频率误差。
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth]{../../output/figures/research_report_assets/main/precision_full_panel.png}
+\caption{CHGNet 完整双精度诊断：8 个实例、40 个条件、9,640 份力数组已核验。显示 $5^3$ 超胞上 $h=0.0003125\to0.00015625$ \AA\ 的比较；虚线为原阈值，柱低于 1 才通过。}\end{figure}
+SrMnO$_3$ 四项同时通过尺寸与位移检验；LaMnO$_3$ 四项的位移 RMS 为 $0.00538\sim0.00543$ THz，仍高于 0.005 THz 门槛。随后进一步减半位移的8个条件已经完成，La四项最终也通过原阈值（见第8节）。本图保留减小位移前未通过的结果，用来说明步长和计算精度如何共同影响误差。CHGNet 各种子的最佳权重均保留初始化，不能据此声称得到四个独立训练收益。
+
+对上一页软模，令 $E(Q)=E_0+aQ+\kappa Q^2/2+cQ^3/6+bQ^4/24+O(Q^5)$。对称取样消去奇次项，若能量足够光滑，则
+\begin{equation}
+\kappa_E(h)=\kappa+\frac b{12}h^2+O(h^4),\quad
+\kappa_F(h)=\kappa+\frac b6h^2+O(h^4),\quad
+\kappa_{\rm R}(h)=\frac{4\kappa(h/2)-\kappa(h)}3.
+\end{equation}
+\begin{figure}[H]\centering\includegraphics[width=.65\linewidth]{../../output/figures/research_report_assets/main/curvature_scaling.png}
+\caption{事后分析：软模与正频对照的能量/力曲率随 $h^2$ 的变化。两种估计对四阶项的系数不同，可以解释部分有限幅度偏差。}\end{figure}
+软模的 Richardson 外推约为 $-0.81207$ eV/\AA$^2$，与力常数预测相差约 0.0464\%。这使用同一组观测作事后诊断，\textbf{不替代原验收，也不算新的独立验证}。
+
+
+
+\page{推导三：数值误差如何影响软模和本征子空间}
+
+在固定晶胞相位约定下，先计算各个实空间力常数块的误差如何影响后续结果。用单位模的傅里叶因子、矩阵范数的三角不等式与次乘性可得
+\begin{align}
+\Delta D(q)&=M^{-1/2}\sum_L\Delta\Phi(L)e^{2\pi iq\cdot L}M^{-1/2},\\
+\|\Delta D(q)\|_2&\le\frac1{m_{\min}}\sum_L\|\Delta\Phi(L)\|_2=:B_D.
+\end{align}
+原子相位规范不同只引入相应幺正变换，必须在比较时统一。对厄米矩阵，任意单位向量的Rayleigh商变化至多$B_D$；应用本征值的极小极大表征，得到
+\begin{equation}
+|\widehat\lambda_\nu-\lambda_\nu|\le B_D,
+\qquad\widehat\lambda_\nu+B_D<0\Rightarrow\lambda_\nu<0.
+\end{equation}
+此处真实量指\emph{同一模型的精确二阶导数}，不指真实材料。$B_D$须由独立误差界控制；两档位移结果接近本身不提供严格误差上界。若$\lambda>0$，$\delta\omega\simeq\delta\lambda/(2\sqrt\lambda)$，软模附近频率比本征值更敏感。
+
+\textbf{本征矢为什么会更不稳定？}设$D$的目标子空间为$U$，正交补为$U_\perp$；计算本征对为$(\widehat\lambda,\widehat u)$，$\|\widehat u\|=1$。由$\widehat D=D+\Delta D$可得残差
+\begin{equation}
+r=(D-\widehat\lambda I)\widehat u=-\Delta D\widehat u.
+\end{equation}
+把它投影到$U_\perp$并在$D$的精确本征基中逐分量求解：若$\gamma=\min_{j\in U_\perp}|\lambda_j-\widehat\lambda|>0$，则
+\begin{equation}
+\|U_\perp^\dagger\widehat u\|_2\le\frac{\|r\|_2}{\gamma}\le\frac{B_D}{\gamma}.
+\end{equation}
+谱间隙很小时，即使频率变化不大，本征矢的方向也可能明显改变。对同维$r$维子空间，采用不依赖基底的比较：
+\begin{equation}
+\cos\theta_k=\operatorname{svd}_k(U^\dagger\widehat U),\qquad
+\|UU^\dagger-\widehat U\widehat U^\dagger\|_F^2
+=2\sum_{k=1}^r\sin^2\theta_k.
+\end{equation}
+\begin{figure}[H]\centering\begin{tikzpicture}[node distance=9mm]
+\node[box](a){力误差与位移\\$\epsilon_F/h+C h^2$};\node[box,right=of a](b){动力学矩阵误差\\$\|\Delta D\|\le B_D$};\node[box,right=of b](c){模式判别\\符号：$B_D$\\方向：$B_D/\gamma$};
+\draw[arr](a)--(b);\draw[arr](b)--(c);
+\end{tikzpicture}\caption{在所列条件下，误差如何影响后续计算。目前已通过不同计算设置比较结果，但尚未测得严格$B_D$或独立DFT的完整匹配谱。}\end{figure}
+还须区分求解器误差与模型偏差：$D_{\rm model}-D_{\rm DFT}=(D_{\rm model}-D_{\rm model}^{\rm exact})+(D_{\rm model}^{\rm exact}-D_{\rm DFT}^{\rm exact})+(D_{\rm DFT}^{\rm exact}-D_{\rm DFT})$。细化差分控制前后两项，不自动消除中间的物理近似与学习偏差。
+
+
+\page{独立DFT计算：已有结果和待完成的比较}
+
+独立DFT首先需要匹配泛函、赝势、$U$、磁序与自旋轨道耦合约定。本阶段Sr用PBEsol+$U=3$ eV、G型反铁磁；La用PBE+$U=3.5$ eV、沿$z$堆叠的A型反铁磁；Cs用非自旋极化PBE，未含SOC。不同参考条件下的结果分别报告。
+\begin{equation}
+\Delta e^{(k)}=\frac{E_{\rm distorted}^{(k)}-E_{\rm cubic}^{(k)}}{N},\qquad
+\delta_{k,k'}=|\Delta e^{(k)}-\Delta e^{(k')}|.
+\end{equation}
+\textbf{已完成的比较。}Sr在$2^3$网格下80$\to$95 Ry截断能检查通过，但95 Ry下$2^3\to3^3$使畸变相对能变化约5.574 meV/原子，超过登记的0.5 meV/原子限值。Cs的60$\to$80 Ry比较通过，但$2^3\to3^3$相对能变化约2.270 meV/原子，力和应力检查也未通过。最终$3^3\to4^3$两结构比较尚未完成。
+\pic{../../output/figures/partial_dft_sentinels_20261118/partial_dft_comparison.pdf}{已完成参数组下的部分对照。Sr/Cs各自20份模型权重与DFT畸变相对能符号一致，但尚不足以据此给出精度排名或磁性机制结论。图中参数组保留各自标记。}
+\textbf{严格重复性。}非平衡十原子Sr诊断中，$10^{-18}$ Ry下CPU与GPU的零位移应力差仍超过原$10^{-7}$ GPa限值；单个O沿$x$位移$+0.010$ \AA{}的新对照则通过，最大力差$1.48\times10^{-9}$ eV/\AA{}、应力差$3.22\times10^{-8}$ GPa。单个通过案例不覆盖全部位移、磁态与材料。
+
+该$10^{-7}$阈值是本项目输出一致性标准，并非普适DFT精度要求。固定FFTW算法选择的Cs测试通过；磁性体系尚未完成。SCF残差也不等同于能量或力误差上界，故严格诊断与物理收敛检查分别保留。
+
+\textbf{待完成。}参数收敛、匹配弛豫、完整畸变路径和DFT声子/本征子空间对照。当前模型软模与归因响应尚未通过上述独立物理检查。
+
+
+\page{轨迹有多长，实际能提供多少独立样本}
+
+在固定B格点标签上从周期BX$_6$环境提取转角$\theta_{b\alpha}$，例如
+\begin{equation}
+Q_{R,\alpha}=\frac1{N_B}\sum_b(-1)^{n_x+n_y+n_z}\theta_{b\alpha},\qquad
+Q_{M_z}=\frac1{N_B}\sum_b(-1)^{n_x+n_y}\theta_{bz}.
+\end{equation}
+\textbf{方差推导。}设长度$N$的观测序列弱平稳，方差为$\sigma_A^2$，滞后相关系数为$\rho(k)$。展开$\operatorname{Var}(N^{-1}\sum_t A_t)$，相同滞后共有$N-k$对样本，因此
+\begin{equation}
+\operatorname{Var}(\bar A)=\frac{\sigma_A^2}{N}
+\left[1+2\sum_{k=1}^{N-1}\left(1-\frac{k}{N}\right)\rho(k)\right].
+\end{equation}
+若相关可求和且轨迹远长于相关尺度，可近似为
+\begin{equation}
+\tau_{\rm int}=\Delta t\left[\frac12+\sum_{k\ge1}\rho(k)\right],\qquad
+N_{\rm eff}\simeq\frac{N\Delta t}{2\tau_{\rm int}},\qquad
+\operatorname{SE}(\bar A)\simeq\frac{\sigma_A}{\sqrt{N_{\rm eff}}}.
+\end{equation}
+实际计算按初始正值和单调配对规则截断相关序列，并同时检查半窗均值、块数与几何有效性。该估计仍依赖平稳性；输出帧多不代表独立样本多，单一体积均值稳定也不能保证倾斜序参量充分采样。
+\pic{../../output/figures/research_report_assets/main/time_space_455.pdf}{首批455段的固定子集分析。左图为各材料140段pilot；额外35段Cs延长采样也未通过联合条件。右图的25段均来自La的300 K，相关长度只是条件性诊断。}
+\textbf{已检查的轨迹数量。}已核验469/1092段（67/156循环），其中首批455段、Sr新增7段、La新增7段。核验说明这些数值和统计量能够复算，不代表每段轨迹都满足采样条件。首批455段的1820个空间观测量及每段首/中/末共1365个周期邻居抽样帧已核验；并非所有轨迹帧都做了独立邻居重算。
+
+
+\page{模拟盒大小和配位变化为何会影响相变判断}
+
+时间采样充分仍可能受到周期盒限制。对局域场$q_b$，在固定规范下定义结构因子
+\begin{equation}
+S(\bm k)=\frac1{N_B}\left\langle\left|\sum_b\delta q_b\,e^{-i\bm k\cdot\bm r_b}\right|^2\right\rangle.
+\end{equation}
+若小波矢区间近似服从Ornstein--Zernike形式$S(k)\simeq S(0)/(1+\xi^2k^2)$，代入最小非零波矢$k_{\min}=2\pi/L$并解出
+\begin{equation}
+\xi_{\rm cont}\simeq\frac1{k_{\min}}\sqrt{\frac{S(0)}{S(k_{\min})}-1}.
+\end{equation}
+晶格版本可把$k_{\min}$换为$2\sin(k_{\min}a/2)/a$。这些公式需要明确波矢、去均值方式、平均晶胞及近似适用区间；$S(k_{\min})\le0$或比值小于1不能强行截为“零相关长度”。有序场的平均项处理也会改变$S(0)$，必须与原分析定义一致。
+
+\textbf{空间相关长度的检查结果。}La中满足初步与六个R/M时间条件的78段，再加$Q_2$自身时间条件后剩25段；25段均有至少一方向出现$\xi\ge L/4$提示，4段缺少全部三个方向的有限估计。此提示不能自动判相，更不能替代扩大超胞后的重复计算。
+\pic{../../output/figures/research_report_assets/main/geometry_diagnostic.png}{此前对128帧结构的检查：两个模型、两种温度、两种停留时间，各抽16帧。左图原因可重叠计数；右图为位点比例。这些帧不能视为独立的平衡样本。}
+八面体序参量还要求六配位几何可辨识。原先的检查规则同时考察第七/第六近邻距离比、对向夹角、转动拟合残差和共角拓扑；高温部分轨迹不满足这些要求。
+
+若仅保留有效帧$V=1$，估计对象变为$\mathbb E[Q\mid V=1]$，通常不是$\mathbb E[Q]$；且无效帧中$Q$可能根本没有可靠定义。因此需同时报告有效率和失效原因，不能把筛选后的均值当作整个相的序参量。配位识别失效也不等于真实断键或热力学相变。
+
+
+\page{初速度不同，体积接近是否就说明采样充分}
+
+Sr冻结MACE、320原子，速度种子37与73使用相同初始坐标和晶胞、不同初始动量；均完成7个温度段（每段5 ps，分析末3 ps）。按相同升降温阶段比较：
+\begin{figure}[H]\centering\includegraphics[width=.98\linewidth]{../../output/figures/npt_first_velocity_pair_20261118/Sr_first_velocity_pair.pdf}
+\caption{两个完整温程序列的逐段均值。折线仅连接对应阶段，不作平衡状态曲线或置信区间解释。最大体积相对差约0.11684\%。}\end{figure}
+\clearpage\noindent{\large\bfseries 15（续）\quad 分别检查同一轨迹中各个物理量的采样}\par
+两个速度种子的体积均值接近后，还需检查各个倾斜序参量的相关时间。下图按完全相同的温程逐项列出原判据：
+\begin{figure}[H]\centering\includegraphics[width=.90\linewidth]{../../output/figures/npt_first_velocity_pair_20261118/Sr_first_velocity_sampling.pdf}
+\caption{对同一14段轨迹按原规则检查采样。颜色表示检查是否通过，不表示材料属于哪个相。联合通过初步与六个R/M时间条件的分别为1/7、0/7段。}\end{figure}
+\textbf{已复核的结果。}14段数值、182条时间序列、56个空间观测量及42个邻居抽样帧均已复核。La冻结MACE的同种子对照也已完成，联合采样条件均为5/7。两个速度种子的接近不足以证明种子收敛；必须分别检查各个物理量。
+
+
+\page{复算结果与目前能得出的结论}
+
+\textbf{复算所需文件。}完整主实验包包含18份验证集选定权重、2份冻结基线、24次训练记录、固定数据划分及依赖锁。已在同一服务器的隔离环境中恢复20个模型，复算固定30帧测试集；不是独立硬件验证，也不是从头重新训练。
+\begin{center}\begin{tabular}{p{.43\linewidth}p{.45\linewidth}}\toprule
+复算项目 & 结果与范围\\\midrule
+MACE默认计算 vs 历史 & 480/480次通过原标准\\
+CHGNet默认计算 vs 历史 & 45/120通过；75次失败保留\\
+CHGNet确定性重复 & 120对逐分量、逐比特一致\\
+确定性结果 vs 历史默认 & 92/240通过；148次失败保留\\\bottomrule\end{tabular}\end{center}
+确定性复算解决的是重复执行的一致性，不会使历史失败自动转为通过。840次输出均来自相同30帧，并没有增加测试样本。
+
+\subsection*{目前可以得出的三点结论}
+\textbf{一，归因工具已通过相应的数值检查。}周期边配对、共同门路径、等变通道限制、加和与干预对照已能逐项执行并检查。在Cs的部分结构中，按归因选边的干预效果优于按距离选边；Sr和La未观察到稳定优势，不能宣称归因普遍识别了真实强键。
+
+\textbf{二，磁性辅助训练尚未稳定提高预测精度。}验证集改善未稳定延续到跨种子测试；外部La六种$U$/磁序条件下的力预测均未优于冻结MACE。当前标量辅助任务不等于显式自旋动力学或多磁态哈密顿模型。
+
+\textbf{三，物理验证中仍有未通过的检查。}模型声子数值收敛不保证势能面物理正确；软模直接扫描在原三个幅度全部通过的规则下仍有失败。DFT参数收敛、有限温度时间与尺寸检查尚未完成，因此不报告已验证的相变机制或温度。
+
+\subsection*{下一步依次检查什么}
+先完成独立DFT的截断/$k$点、磁态及重复性验证，再进行匹配结构弛豫、畸变能和声子本征子空间对照。NPT继续原定时长、速度种子及尺寸任务，逐观测量检查统计量及几何有效性。保留冻结基线、失败结果与原阈值，最终用独立数据判断归因方法和辅助模型能否用于其他体系。
+
+\vfill\noindent{\small 远端项目根目录：\texttt{/GenSIvePFS/users/yzhding/srt}。每个训练过程最多使用两张GPU；本报告仅整理冻结材料，没有追加训练、修改实验协议或调整验收阈值。}
+
+
+\page{方法来源、数据位置与复现说明}
+
+\textbf{方法与实现来源（官方/原始资料）。}
+\begin{enumerate}\setlength\itemsep{2pt}
+\item Batatia et al. MACE, NeurIPS 2022；\href{https://github.com/ACEsuit/mace}{MACE官方实现（ACEsuit/mace）}。
+\item Deng et al. CHGNet, Nature Machine Intelligence 2023；\href{https://github.com/CederGroupHub/chgnet}{CHGNet官方实现（CederGroupHub/chgnet）}。
+\item Sundararajan et al. \href{https://proceedings.mlr.press/v70/sundararajan17a.html}{Axiomatic Attribution for Deep Networks}, ICML 2017。本报告将路径积分应用于明确插入的内部门控；不据此自动继承针对原输入的全部实现不变性结论。
+\item \href{https://phonopy.github.io/phonopy/formulation.html}{Phonopy官方力常数与动力学矩阵约定}。本文明确自己的周期相位与质量约定。
+\item \href{https://www.quantum-espresso.org/Doc/INPUT_PW.html}{Quantum ESPRESSO输入文档}。实验版本与单位转换由冻结证据记录。
+\item 外部结构：\href{https://zenodo.org/records/8014365}{CsPbI$_3$（Zenodo 8014365）}；\href{https://doi.org/10.4121/428049a0-cb40-43d4-bf58-4276ede13402.v3}{LaMnO$_3$（4TU，v3）}；\\
+\href{https://archive.materialscloud.org/record/2019.0054/v1}{SrMnO$_3$（Materials Cloud，2019.0054/v1）}。
+\end{enumerate}
+第5、6、11、13节展开的是针对本项目问题的数学推导，并非声称新发现的定理；第5节图为解析算例，不计入实验样本。第14节相关长度是条件性方法说明，实际数值仍以已冻结实现和定义为准。
+
+\textbf{数据与核验文件的位置。}输入清单\texttt{input\_manifest.json}记录原路径与SHA-256。证据目录\texttt{evidence/}保存摘要、局部对照与核验收据。模型训练、672组归因及80组声子全量证据仍在既有主实验包和报告证据包中。本包不包含全部轨迹、训练数据或计算环境，仅解压本包还不能重新运行全部实验。
+
+\begin{center}\small\begin{tabular}{p{.36\linewidth}p{.52\linewidth}}\toprule
+专题 & 对应冻结材料（项目相对位置）\\\midrule
+归因与训练图 & docs/research\_report；output/figures\\
+80组模型声子 & output/figures/research\_report\_assets\\
+455段时空核验 & releases/npt\_initial455\_spatial\_20261118\\
+469段统一快照 & releases/npt\_full\_plan\_audit\_20261119\\
+速度种子比较 & releases/npt\_first\_velocity\_pair\_20261118\\
+完整模型复算 & releases/primary\_model\_panel\_20261118\\\bottomrule\end{tabular}\end{center}
+
+\textbf{10--15分钟阅读路线。}先用第1节交代目标与结论；用第4、5、7节解释归因定义、为何需要干预及材料差异；用第8、9、11节讲模型软模和误差边界；最后用第12、13、15、16节说明独立验证中尚未解决的问题和下一步工作。详细通道推导和统计公式可留作深入阅读时展开。
+

@@ -1,0 +1,18 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "channel": "msedge",
+      "headless": true
+    },
+    "contextOptions": {
+      "viewport": {
+        "width": 1440,
+        "height": 1080
+      }
+    }
+  },
+  "allowUnrestrictedFileAccess": true,
+  "outputDir": "D:\\26autumn\\srt\\output\\playwright\\atomlens_attribution_20261119",
+  "outputMode": "file"
+}

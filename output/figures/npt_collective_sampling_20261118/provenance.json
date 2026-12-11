@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "bcf41a9ebbc8c4329955ed3fc80b2bc64aaa0047f5384303fdc8cc9e85b35226",
+  "source_members": {
+    "results/npt_geometry403_component_checks_20261118_v2/cases/000/series.npz": "7ff2c1b6b145886188dc9e92b935074f2479c53488a87ea2882f54c77fb6c89b",
+    "results/npt_geometry403_component_checks_20261118_v2/cases/000/audit.json": "5fb0ed15269e1f2d5a7c6c3e840125513bb75d86d9ae82731c3d74ebcb71acf9"
+  },
+  "selected_case": {
+    "job": "pilot__SrMnO3__frozen_mace__v37",
+    "system": "SrMnO3",
+    "stage": {
+      "index": 0,
+      "direction": "heating",
+      "temperature_K": 300,
+      "duration_ps": 5.0,
+      "equilibration_ps": 2.0
+    },
+    "relative_folder": "pilot__SrMnO3__frozen_mace__v37/stage_00_heating_300K",
+    "source_completion_sha256": "1ad7c374a1170e7c2af80fc2f7466607140a7e5d01ec8859a7062afbebf56e7f"
+  },
+  "selection": "First Sr trajectory in the fixed numeric population and component audit; illustrative, not a population-level effect estimate.",
+  "production_frames": 150,
+  "preliminary_checks_passed": true,
+  "all_six_mode_checks": false,
+  "effective_samples": {
+    "mean_rotation_magnitude_degrees": 27.252884832174928,
+    "R_0_degrees": 6.552724186810081,
+    "R_1_degrees": 3.327724634581098,
+    "R_2_degrees": 6.8030781793379695,
+    "M_0_degrees": 16.576625857660165,
+    "M_1_degrees": 16.797134905414705,
+    "M_2_degrees": 24.597639476473134
+  },
+  "source_script_sha256": "375bca726bd83736707e19b50a480a8b466205b5fa3f63c0d207ec7d5fd9fa89",
+  "scope": "Statistical distinction between local mean rotation and collective order parameters. No equilibrium, transition temperature, or physical model-accuracy claim."
+}

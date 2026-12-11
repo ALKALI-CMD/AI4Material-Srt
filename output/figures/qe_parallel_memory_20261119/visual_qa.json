@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "at_utc": "2026-11-19T06:56:46.845268+00:00",
+  "pdf_sha256": "f05eee9602f69362e7c22203db30ad1dc07abdb1f36cf32d73f29fdf8d88c0ab",
+  "reviewed_pages": [
+    1,
+    2,
+    3
+  ],
+  "corrected_draft_issues": [
+    "Unsupported Unicode subscripts replaced with math text or plain formula names.",
+    "Page 2 I/O headings separated from MPI-layout tick labels.",
+    "Page 1 summation limits separated from prose."
+  ],
+  "page_png_sha256": {
+    "page_1.png": "b9d7bea2aadaa3911450f6b707e3f94a5e5d3cfea8eb98973d600283d8b02ae7",
+    "page_2.png": "19f8d63fe0ce72fe4ad7023b7f7123e09e51110eee53f2d9f09741e8069b3425",
+    "page_3.png": "8fffdc008679aed94731544faaf0d00c41c2902e27e2e672a273b9fa2b0e6fc5"
+  },
+  "all_pages_rendered_and_visually_inspected": true,
+  "no_clipped_or_overlapping_content_observed": true
+}

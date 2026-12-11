@@ -1,0 +1,56 @@
+{
+  "audit_sha256": "8a727d8e197c0120d69ec765a59a9be7dac5be759381cc7e062c1974e2fb3010",
+  "archive_sha256": "79fb2357a46696778b07d3a1edd3c3a5a7f62f5d2f6170a2b3f1191231dd9da3",
+  "capture_utc": "2026-11-19T04:13:23.585344+00:00",
+  "levels": [
+    "original",
+    "strict14",
+    "strict18"
+  ],
+  "pairs": [
+    {
+      "left": "original__r1_p1_repeat1",
+      "right": "original__r2_p1_repeat1",
+      "same_threshold": true,
+      "same_layout": false,
+      "available": true,
+      "state": "compared",
+      "differences": {
+        "energy_total_eV": 4.838511813431978e-09,
+        "forces_eV_per_A": 1.1476210252717427e-05,
+        "stress_tension_positive_GPa": 0.00013711845482511364
+      },
+      "passed": false
+    },
+    {
+      "left": "strict14__r1_p1_repeat1",
+      "right": "strict14__r2_p1_repeat1",
+      "same_threshold": true,
+      "same_layout": false,
+      "available": true,
+      "state": "compared",
+      "differences": {
+        "energy_total_eV": 2.7721398510038853e-09,
+        "forces_eV_per_A": 3.7461892586090027e-07,
+        "stress_tension_positive_GPa": 9.198262531207035e-06
+      },
+      "passed": false
+    },
+    {
+      "left": "strict18__r1_p1_repeat1",
+      "right": "strict18__r2_p1_repeat1",
+      "same_threshold": true,
+      "same_layout": false,
+      "available": true,
+      "state": "compared",
+      "differences": {
+        "energy_total_eV": 2.914021024480462e-09,
+        "forces_eV_per_A": 4.573291804282897e-09,
+        "stress_tension_positive_GPa": 4.404622666598357e-09
+      },
+      "passed": true
+    }
+  ],
+  "absolute_EFS_limits": 1e-07,
+  "scope": "First repeat only, (1,1) versus (2,1) at three matched thresholds. Full strict18 repeatability and layouts remain pending."
+}

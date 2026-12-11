@@ -1,0 +1,572 @@
+{
+  "plotted": [
+    {
+      "case": "pilot__SrMnO3__frozen_mace__v37/stage_04_cooling_900K",
+      "system": "SrMnO3",
+      "adequate": false,
+      "x": 14.813363475394798,
+      "y": 0.7776653199826573
+    },
+    {
+      "case": "pilot__SrMnO3__magnetic_seed17__v37/stage_02_heating_900K",
+      "system": "SrMnO3",
+      "adequate": false,
+      "x": 13.993598256205647,
+      "y": 0.7252296305053837
+    },
+    {
+      "case": "pilot__SrMnO3__magnetic_seed43__v37/stage_04_cooling_900K",
+      "system": "SrMnO3",
+      "adequate": false,
+      "x": 17.616493971470458,
+      "y": 0.5353000566174746
+    },
+    {
+      "case": "pilot__SrMnO3__chgnet_efsm_seed17__v37/stage_04_cooling_900K",
+      "system": "SrMnO3",
+      "adequate": false,
+      "x": 12.816208520253566,
+      "y": 1.4480530182231053
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_mace__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.786812373955526,
+      "y": 0.5831611435747298
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_mace__v37/stage_02_heating_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 13.323826998062863,
+      "y": 0.4453355866493733
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_mace__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.56298993244932,
+      "y": 0.5737293950951121
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.98992617184157,
+      "y": 0.5326584447498879
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.97203802448917,
+      "y": 0.8062447281991227
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_02_heating_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 12.56687446282954,
+      "y": 0.7773500871835254
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_04_cooling_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 12.223008754942956,
+      "y": 0.8111579351686511
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.231615943665863,
+      "y": 0.6137335889587436
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed17__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.551350805810355,
+      "y": 0.6542170097715279
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.048416692640856,
+      "y": 0.7159152168213879
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed17__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.8269495269953,
+      "y": 0.3603410336671373
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.221133271308975,
+      "y": 0.8766443811266278
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 17.158304945014937,
+      "y": 0.6996463677809572
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed43__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.679322737694479,
+      "y": 0.4925028239853363
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed43__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.478781618914782,
+      "y": 0.6325061835348984
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed17__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.762769312956614,
+      "y": 0.5925128111104029
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.195205120888865,
+      "y": 0.8230259754298238
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed17__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.370864474291157,
+      "y": 0.708720530088385
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.271752260618932,
+      "y": 0.6633607650280642
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed29__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.716704072418008,
+      "y": 0.32336894833957047
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.983889410931223,
+      "y": 0.9686520704273766
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.944215085353076,
+      "y": 0.5417181681851988
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed43__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.890836347045354,
+      "y": 0.3922259535411672
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed43__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.836201709399337,
+      "y": 0.37940581955487124
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.781678140858176,
+      "y": 0.7133349610217706
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed29__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.659761846304843,
+      "y": 0.4137561199323227
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.90033599829316,
+      "y": 0.3372731815524395
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed43__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.50928254444324,
+      "y": 0.5572574642157828
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed43__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.679249243904474,
+      "y": 0.4107313414403128
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed43__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.440380263207313,
+      "y": 0.6176921398564946
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.647129727171766,
+      "y": 0.5545605274067933
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed17__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.18119495448502,
+      "y": 0.31576859667188223
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed29__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.9814947577971,
+      "y": 0.5984288964423101
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 17.627392872214678,
+      "y": 0.5418293650563585
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.245093215674505,
+      "y": 0.9628068291653561
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed43__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.063589257991957,
+      "y": 0.6195516431577155
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed43__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.667651335249843,
+      "y": 0.9071327484070928
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.76778917418955,
+      "y": 0.47419706971632997
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed17__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.38218432768905,
+      "y": 0.4933487708923394
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.674287607594874,
+      "y": 0.556624593350782
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed29__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 16.746000419420763,
+      "y": 0.6244457796188081
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.358562733387714,
+      "y": 0.3568473355590511
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed43__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 19.595017792088687,
+      "y": 0.3188289799945174
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed43__v37/stage_02_heating_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 13.388436290571223,
+      "y": 0.4236581517382315
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed43__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 17.442921711014232,
+      "y": 0.23109616389760743
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed17__v37/stage_01_heating_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 14.913561909418355,
+      "y": 0.4472906790126818
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed17__v37/stage_02_heating_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 12.377048961456344,
+      "y": 0.5833764978813615
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed17__v37/stage_04_cooling_900K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 12.715247808027511,
+      "y": 0.9235781514034953
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.462364199365396,
+      "y": 0.9334440079176651
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.385455753404578,
+      "y": 0.7168077315200176
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed29__v37/stage_05_cooling_600K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 15.223329116937265,
+      "y": 0.4295779891435748
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": false,
+      "x": 18.03937747844899,
+      "y": 0.8400857652762703
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_mace__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 22.203097445484566,
+      "y": 0.49884734958732735
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_mace__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 22.48282883948498,
+      "y": 0.4932862814405303
+    },
+    {
+      "case": "pilot__LaMnO3__frozen_chgnet__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.57782054216798,
+      "y": 0.3803358192679613
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 22.978007034570044,
+      "y": 0.4930315513279337
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.225105639332007,
+      "y": 0.6047085268250977
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.831716688348028,
+      "y": 0.5171763848360678
+    },
+    {
+      "case": "pilot__LaMnO3__efs_seed43__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.672765649025308,
+      "y": 0.460873288612014
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 25.105695737123142,
+      "y": 0.42625746121074043
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 23.44452567648306,
+      "y": 0.5372899063327709
+    },
+    {
+      "case": "pilot__LaMnO3__magnetic_seed43__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.896289109186327,
+      "y": 0.5035871661842646
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed17__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.400783358562233,
+      "y": 0.6427010354393924
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.825953266486426,
+      "y": 0.9737197793726778
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 24.41120852239628,
+      "y": 0.7144013894321133
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.72020370019317,
+      "y": 0.5389535105684178
+    },
+    {
+      "case": "pilot__LaMnO3__auxiliary_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 23.11518598908209,
+      "y": 0.6438144027899069
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed17__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 24.49861632256261,
+      "y": 0.41844944863626404
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed17__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.92655638950387,
+      "y": 1.0723831004407216
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 23.837022439153277,
+      "y": 0.3792709528292571
+    },
+    {
+      "case": "pilot__LaMnO3__fusion_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 22.670148403148218,
+      "y": 0.7804080355068387
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed29__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.879701698466565,
+      "y": 0.5993297158564921
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.78142339573595,
+      "y": 0.6320978116038135
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed43__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 21.15511304859585,
+      "y": 0.5883788083290734
+    },
+    {
+      "case": "pilot__LaMnO3__capacity_seed43__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 24.16257962227932,
+      "y": 0.41384219375677195
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed17__v37/stage_00_heating_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 20.86307730807493,
+      "y": 0.6956324528212317
+    },
+    {
+      "case": "pilot__LaMnO3__chgnet_efsm_seed29__v37/stage_06_cooling_300K",
+      "system": "LaMnO3",
+      "adequate": true,
+      "x": 22.85073154262544,
+      "y": 0.45914525350017443
+    }
+  ],
+  "omitted": []
+}

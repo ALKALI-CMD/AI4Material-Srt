@@ -1,0 +1,84 @@
+{
+  "source_archive": "artifacts\\physical-study-20261117\\qe_gpu_parity_audit_20261118.zip",
+  "archive_sha256": "87eeda7fd2a57dddcad468f9f7e670d561eeed8c9c5f6031bcd5c1edb2e817ad",
+  "member": "results/qe_gpu_parity_audit_20261118/completed.json",
+  "member_sha256": "3720f3252ded164ef84fb988f1aca5a24969de913e84ac611cab9fa1ad6ba558",
+  "selected_comparisons": [
+    {
+      "system": "CsPbI3_black",
+      "left": "CPU",
+      "right": 0,
+      "differences": {
+        "energy_total_eV": 5.675246939063072e-10,
+        "forces_eV_per_A": 1.322358302859733e-05,
+        "stress_tension_positive_GPa": 8.245364910952624e-05
+      },
+      "passed": false
+    },
+    {
+      "system": "SrMnO3",
+      "left": "CPU",
+      "right": 0,
+      "differences": {
+        "energy_total_eV": 1.280568540096283e-08,
+        "forces_eV_per_A": 3.2259657747492516e-05,
+        "stress_tension_positive_GPa": 2.104139010183914e-05,
+        "hubbard_3d_moment_muB": 2.0000000000131024e-05,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    },
+    {
+      "system": "LaMnO3",
+      "left": "CPU",
+      "right": 0,
+      "differences": {
+        "energy_total_eV": 1.2587406672537327e-09,
+        "forces_eV_per_A": 4.694487953341033e-05,
+        "stress_tension_positive_GPa": 0.001092604305457101,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    }
+  ],
+  "omitted_zero_repeat_differences": [
+    {
+      "system": "CsPbI3_black",
+      "left": 0,
+      "right": 1,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "left": 0,
+      "right": 1,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "left": 0,
+      "right": 1,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    }
+  ]
+}

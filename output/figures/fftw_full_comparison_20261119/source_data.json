@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "system": "CsPbI3_black",
+      "pair": "low / low_repeat",
+      "native_stress_difference_Pa": 0.012121526005159922,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": true,
+      "fixed_passed": true
+    },
+    {
+      "system": "CsPbI3_black",
+      "pair": "low / minimal",
+      "native_stress_difference_Pa": 0.005792921697889142,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": true,
+      "fixed_passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "pair": "low / low_repeat",
+      "native_stress_difference_Pa": 274.7669785030382,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": false,
+      "fixed_passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "pair": "low / minimal",
+      "native_stress_difference_Pa": 211.1927928094559,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": false,
+      "fixed_passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "pair": "low / low_repeat",
+      "native_stress_difference_Pa": 274.119881904511,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": false,
+      "fixed_passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "pair": "low / minimal",
+      "native_stress_difference_Pa": 108.7661609666668,
+      "fixed_stress_difference_Pa": 0.0,
+      "native_passed": false,
+      "fixed_passed": true
+    }
+  ],
+  "all_11_pairwise_physical_inputs_match": true,
+  "native_IO_passed": 2,
+  "fixed_IO_passed": 6,
+  "threshold_Pa": 100,
+  "interpretation": "Fixed planning passed the full fixture repeatability gate. No physical or large-cell convergence claim.",
+  "source_sha256": {
+    "native_strict_full_verified.json": "97c11732aa627e6d6e2e2cccaec060e755838e938134ad69a0d3972143c65b15",
+    "FFTW_full_verified.json": "5e0696c1ea143c08b660cf39ed560f912ebad0637a22cfac7fe65daa524384fd"
+  }
+}

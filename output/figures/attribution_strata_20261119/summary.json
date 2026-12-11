@@ -1,0 +1,4616 @@
+{
+  "at_utc": "2026-11-18T19:01:27.060830+00:00",
+  "archive_sha256": "c6511618c841ce13191a63b51c9751638cb125d3850577fbb8f5991f59dd91e4",
+  "archive_members": 680,
+  "protocol_sha256": "5eb58510643f40239f1a56ecc37e3223883d886855a44454fcc9da0e59f709de",
+  "completion_sha256": "83f679c0cb2b005260b46832fc3132c30ceaf552ac6429b38580aa7cd190760a",
+  "original_summary_sha256": "396fe0d62c341592346176bac591e591c9b81bd130f6fddce31c1c5b7fcefc6a",
+  "script_sha256": "e9995c7dff91cd9e353080d1a0174d94e98d5b6bffc75c655adfbd7483205169",
+  "by_material": {
+    "SrMnO3": {
+      "cases": 192,
+      "source_structures": 12,
+      "outcomes": {
+        "wins": 0,
+        "ties": 176,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 176,
+      "ties_with_identical_sets": 176,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 16,
+        "9": 0,
+        "10": 176
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 1920
+        },
+        "nearest_pair_species": {
+          "Mn-O": 1920
+        }
+      },
+      "structures_all_16_same_outcome": 12,
+      "structures_mixed_outcomes": 0
+    },
+    "LaMnO3": {
+      "cases": 192,
+      "source_structures": 12,
+      "outcomes": {
+        "wins": 33,
+        "ties": 0,
+        "losses": 159
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 192,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 1920
+        },
+        "nearest_pair_species": {
+          "Mn-O": 1920
+        }
+      },
+      "structures_all_16_same_outcome": 9,
+      "structures_mixed_outcomes": 3
+    },
+    "CsPbI3": {
+      "cases": 288,
+      "source_structures": 18,
+      "outcomes": {
+        "wins": 139,
+        "ties": 128,
+        "losses": 21
+      },
+      "identical_top_nearest_sets": 109,
+      "ties_with_identical_sets": 109,
+      "ties_with_different_sets": 19,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 17,
+        "4": 66,
+        "5": 13,
+        "6": 48,
+        "7": 0,
+        "8": 29,
+        "9": 6,
+        "10": 109
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Cs-I": 128,
+          "I-Pb": 2752
+        },
+        "nearest_pair_species": {
+          "Cs-I": 128,
+          "I-Pb": 2752
+        }
+      },
+      "structures_all_16_same_outcome": 13,
+      "structures_mixed_outcomes": 5
+    }
+  },
+  "by_structure": {
+    "0": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:5",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.879952392622304
+    },
+    "1": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:6",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.881806184253252
+    },
+    "2": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:2",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.884890960676303
+    },
+    "3": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:7",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.887098993431819
+    },
+    "4": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:8",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.892737994952942
+    },
+    "5": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "AFM_GGA+eU:9",
+      "stratum": "SrMnO3:AFM_GGA+eU:relaxation",
+      "volume_per_atom_A3": 10.89914366274632
+    },
+    "6": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 16,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:-5",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 9.344649789245405
+    },
+    "7": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:-3",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 9.947350409023384
+    },
+    "8": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:-1",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 10.5754242261282
+    },
+    "9": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:1",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 11.229394398430719
+    },
+    "10": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:3",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 11.909784085493062
+    },
+    "11": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "SrMnO3",
+      "source_id": "GGA+eU:5",
+      "stratum": "SrMnO3:GGA+eU:QHA",
+      "volume_per_atom_A3": 12.617116445117095
+    },
+    "12": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:216",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.365555023260125
+    },
+    "13": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:506",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.585651548797292
+    },
+    "14": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:482",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.640331969684244
+    },
+    "15": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:195",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.684516770290582
+    },
+    "16": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:403",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.728310399035179
+    },
+    "17": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 10,
+        "ties": 0,
+        "losses": 6
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:1196",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.778977398088779
+    },
+    "18": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:602",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.825946890755228
+    },
+    "19": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:362",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.87724920369055
+    },
+    "20": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:367",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 12.933493106632412
+    },
+    "21": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 3,
+        "ties": 0,
+        "losses": 13
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:904",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 13.02196375945456
+    },
+    "22": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 4,
+        "ties": 0,
+        "losses": 12
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:1317",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 13.132710376123223
+    },
+    "23": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 16,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 160
+        },
+        "nearest_pair_species": {
+          "Mn-O": 160
+        }
+      },
+      "formula": "LaMnO3",
+      "source_id": "4tu428049a0:U-3p5_AFM:1287",
+      "stratum": "LaMnO3:U-3p5_AFM",
+      "volume_per_atom_A3": 13.690784561336184
+    },
+    "24": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:436",
+      "stratum": "CsPbI3:cubic-Pm-3m:generation_sample",
+      "volume_per_atom_A3": 51.824944496047294
+    },
+    "25": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 16,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:229",
+      "stratum": "CsPbI3:cubic-Pm-3m:rattled",
+      "volume_per_atom_A3": 51.902948731248124
+    },
+    "26": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 2,
+        "ties": 12,
+        "losses": 2
+      },
+      "identical_top_nearest_sets": 12,
+      "ties_with_identical_sets": 12,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 3,
+        "9": 1,
+        "10": 12
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        },
+        "nearest_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:1",
+      "stratum": "CsPbI3:cubic-Pm-3m:relaxed",
+      "volume_per_atom_A3": 51.902948731248124
+    },
+    "27": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 6,
+        "ties": 10,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 10,
+      "ties_with_identical_sets": 10,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 6,
+        "9": 0,
+        "10": 10
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        },
+        "nearest_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:27",
+      "stratum": "CsPbI3:cubic-Pm-3m:volume_scan",
+      "volume_per_atom_A3": 47.23168334613104
+    },
+    "28": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:487",
+      "stratum": "CsPbI3:delta-Pnma:generation_sample",
+      "volume_per_atom_A3": 38.81790911585909
+    },
+    "29": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 13,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:254",
+      "stratum": "CsPbI3:delta-Pnma:rattled",
+      "volume_per_atom_A3": 46.03838623664758
+    },
+    "30": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 15,
+        "losses": 1
+      },
+      "identical_top_nearest_sets": 11,
+      "ties_with_identical_sets": 11,
+      "ties_with_different_sets": 4,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 4,
+        "9": 1,
+        "10": 11
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:2",
+      "stratum": "CsPbI3:delta-Pnma:relaxed",
+      "volume_per_atom_A3": 48.46145922096224
+    },
+    "31": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 14,
+        "losses": 2
+      },
+      "identical_top_nearest_sets": 3,
+      "ties_with_identical_sets": 3,
+      "ties_with_different_sets": 11,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 12,
+        "9": 1,
+        "10": 3
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:69",
+      "stratum": "CsPbI3:delta-Pnma:volume_scan",
+      "volume_per_atom_A3": 44.09992787349886
+    },
+    "32": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:427",
+      "stratum": "CsPbI3:orthorhombic-Pnma:generation_sample",
+      "volume_per_atom_A3": 38.733346633134325
+    },
+    "33": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 15,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:277",
+      "stratum": "CsPbI3:orthorhombic-Pnma:rattled",
+      "volume_per_atom_A3": 47.35886494950603
+    },
+    "34": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:3",
+      "stratum": "CsPbI3:orthorhombic-Pnma:relaxed",
+      "volume_per_atom_A3": 49.85143677962072
+    },
+    "35": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:111",
+      "stratum": "CsPbI3:orthorhombic-Pnma:volume_scan",
+      "volume_per_atom_A3": 45.36480745116263
+    },
+    "36": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:301",
+      "stratum": "CsPbI3:tetragonal-I4mcm:rattled",
+      "volume_per_atom_A3": 50.57175047952284
+    },
+    "37": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:4",
+      "stratum": "CsPbI3:tetragonal-I4mcm:relaxed",
+      "volume_per_atom_A3": 50.57175047952278
+    },
+    "38": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 3,
+        "ties": 13,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 13,
+      "ties_with_identical_sets": 13,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 3,
+        "10": 13
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:153",
+      "stratum": "CsPbI3:tetragonal-I4mcm:volume_scan",
+      "volume_per_atom_A3": 46.02029300369246
+    },
+    "39": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:327",
+      "stratum": "CsPbI3:tetragonal-P4mbm:rattled",
+      "volume_per_atom_A3": 48.03799217672428
+    },
+    "40": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:5",
+      "stratum": "CsPbI3:tetragonal-P4mbm:relaxed",
+      "volume_per_atom_A3": 50.56630754993661
+    },
+    "41": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 12,
+      "ties_with_identical_sets": 12,
+      "ties_with_different_sets": 4,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 4,
+        "9": 0,
+        "10": 12
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      },
+      "formula": "CsPbI3",
+      "source_id": "zenodo8014365:195",
+      "stratum": "CsPbI3:tetragonal-P4mbm:volume_scan",
+      "volume_per_atom_A3": 46.01533990711589
+    }
+  },
+  "by_material_variant": {
+    "SrMnO3": {
+      "frozen_mace": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 33,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 33,
+        "ties_with_identical_sets": 33,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 33
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "magnetic": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 33,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 33,
+        "ties_with_identical_sets": 33,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 33
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "auxiliary": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 33,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 33,
+        "ties_with_identical_sets": 33,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 33
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "fusion": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 33,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 33,
+        "ties_with_identical_sets": 33,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 33
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "capacity": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 33,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 33,
+        "ties_with_identical_sets": 33,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 33
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      }
+    },
+    "LaMnO3": {
+      "frozen_mace": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 30
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 36,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "magnetic": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 30
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 36,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "auxiliary": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 30
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 36,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "fusion": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 6,
+          "ties": 0,
+          "losses": 30
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 36,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      },
+      "capacity": {
+        "cases": 36,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 28
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 36,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 360
+          },
+          "nearest_pair_species": {
+            "Mn-O": 360
+          }
+        }
+      }
+    },
+    "CsPbI3": {
+      "frozen_mace": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 8,
+        "ties_with_identical_sets": 8,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 2,
+          "4": 4,
+          "5": 0,
+          "6": 3,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 8
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "efs": {
+        "cases": 54,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 25,
+          "ties": 24,
+          "losses": 5
+        },
+        "identical_top_nearest_sets": 19,
+        "ties_with_identical_sets": 19,
+        "ties_with_different_sets": 5,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 3,
+          "4": 13,
+          "5": 2,
+          "6": 9,
+          "7": 0,
+          "8": 7,
+          "9": 1,
+          "10": 19
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          },
+          "nearest_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          }
+        }
+      },
+      "magnetic": {
+        "cases": 54,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 26,
+          "ties": 25,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 22,
+        "ties_with_identical_sets": 22,
+        "ties_with_different_sets": 3,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 3,
+          "4": 13,
+          "5": 2,
+          "6": 9,
+          "7": 0,
+          "8": 4,
+          "9": 1,
+          "10": 22
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          },
+          "nearest_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          }
+        }
+      },
+      "auxiliary": {
+        "cases": 54,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 26,
+          "ties": 24,
+          "losses": 4
+        },
+        "identical_top_nearest_sets": 21,
+        "ties_with_identical_sets": 21,
+        "ties_with_different_sets": 3,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 3,
+          "4": 12,
+          "5": 3,
+          "6": 9,
+          "7": 0,
+          "8": 5,
+          "9": 1,
+          "10": 21
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          },
+          "nearest_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          }
+        }
+      },
+      "fusion": {
+        "cases": 54,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 26,
+          "ties": 24,
+          "losses": 4
+        },
+        "identical_top_nearest_sets": 20,
+        "ties_with_identical_sets": 20,
+        "ties_with_different_sets": 4,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 3,
+          "4": 12,
+          "5": 3,
+          "6": 9,
+          "7": 0,
+          "8": 6,
+          "9": 1,
+          "10": 20
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          },
+          "nearest_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          }
+        }
+      },
+      "capacity": {
+        "cases": 54,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 28,
+          "ties": 22,
+          "losses": 4
+        },
+        "identical_top_nearest_sets": 19,
+        "ties_with_identical_sets": 19,
+        "ties_with_different_sets": 3,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 3,
+          "4": 12,
+          "5": 3,
+          "6": 9,
+          "7": 0,
+          "8": 6,
+          "9": 2,
+          "10": 19
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          },
+          "nearest_pair_species": {
+            "Cs-I": 24,
+            "I-Pb": 516
+          }
+        }
+      }
+    }
+  },
+  "by_material_model": {
+    "SrMnO3": {
+      "auxiliary_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "auxiliary_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "auxiliary_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "frozen_mace": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 0,
+          "ties": 11,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 11,
+        "ties_with_identical_sets": 11,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 11
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Mn-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      }
+    },
+    "LaMnO3": {
+      "auxiliary_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "auxiliary_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "auxiliary_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 9
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 8
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "capacity_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 8
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "efs_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "frozen_mace": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "fusion_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 2,
+          "ties": 0,
+          "losses": 10
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed17": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed29": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 8
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      },
+      "magnetic_seed43": {
+        "cases": 12,
+        "source_structures": 12,
+        "outcomes": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "identical_top_nearest_sets": 0,
+        "ties_with_identical_sets": 0,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "La-O": 120
+          },
+          "nearest_pair_species": {
+            "Mn-O": 120
+          }
+        }
+      }
+    },
+    "CsPbI3": {
+      "auxiliary_seed17": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 10,
+          "ties": 6,
+          "losses": 2
+        },
+        "identical_top_nearest_sets": 4,
+        "ties_with_identical_sets": 4,
+        "ties_with_different_sets": 2,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 4,
+          "9": 1,
+          "10": 4
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "auxiliary_seed29": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 8,
+        "ties_with_identical_sets": 8,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 8
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "auxiliary_seed43": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 9,
+        "ties_with_identical_sets": 9,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 9
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "capacity_seed17": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 9,
+          "ties": 8,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 7,
+        "ties_with_identical_sets": 7,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 7
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "capacity_seed29": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 9,
+          "ties": 7,
+          "losses": 2
+        },
+        "identical_top_nearest_sets": 6,
+        "ties_with_identical_sets": 6,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 1,
+          "9": 2,
+          "10": 6
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "capacity_seed43": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 10,
+          "ties": 7,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 6,
+        "ties_with_identical_sets": 6,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 3,
+          "9": 0,
+          "10": 6
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "efs_seed17": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 9,
+          "ties": 8,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 7,
+        "ties_with_identical_sets": 7,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 7
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "efs_seed29": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 7,
+        "ties_with_identical_sets": 7,
+        "ties_with_different_sets": 2,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 5,
+          "5": 0,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 7
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "efs_seed43": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 7,
+          "losses": 3
+        },
+        "identical_top_nearest_sets": 5,
+        "ties_with_identical_sets": 5,
+        "ties_with_different_sets": 2,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 3,
+          "9": 1,
+          "10": 5
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "frozen_mace": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 8,
+        "ties_with_identical_sets": 8,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 2,
+          "4": 4,
+          "5": 0,
+          "6": 3,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 8
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "fusion_seed17": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 8,
+          "losses": 2
+        },
+        "identical_top_nearest_sets": 7,
+        "ties_with_identical_sets": 7,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 7
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "fusion_seed29": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 8,
+        "ties_with_identical_sets": 8,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 8
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "fusion_seed43": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 10,
+          "ties": 7,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 5,
+        "ties_with_identical_sets": 5,
+        "ties_with_different_sets": 2,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 3,
+          "9": 1,
+          "10": 5
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "magnetic_seed17": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 10,
+          "ties": 7,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 6,
+        "ties_with_identical_sets": 6,
+        "ties_with_different_sets": 1,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 1,
+          "10": 6
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "magnetic_seed29": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 7,
+        "ties_with_identical_sets": 7,
+        "ties_with_different_sets": 2,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 5,
+          "5": 0,
+          "6": 3,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 7
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      },
+      "magnetic_seed43": {
+        "cases": 18,
+        "source_structures": 18,
+        "outcomes": {
+          "wins": 8,
+          "ties": 9,
+          "losses": 1
+        },
+        "identical_top_nearest_sets": 9,
+        "ties_with_identical_sets": 9,
+        "ties_with_different_sets": 0,
+        "overlap_histogram": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 3,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 9
+        },
+        "selected_edge_occurrences_by_species": {
+          "top_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          },
+          "nearest_pair_species": {
+            "Cs-I": 8,
+            "I-Pb": 172
+          }
+        }
+      }
+    }
+  },
+  "by_stratum": {
+    "SrMnO3:AFM_GGA+eU:relaxation": {
+      "cases": 96,
+      "source_structures": 6,
+      "outcomes": {
+        "wins": 0,
+        "ties": 96,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 96,
+      "ties_with_identical_sets": 96,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 96
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 960
+        },
+        "nearest_pair_species": {
+          "Mn-O": 960
+        }
+      }
+    },
+    "SrMnO3:GGA+eU:QHA": {
+      "cases": 96,
+      "source_structures": 6,
+      "outcomes": {
+        "wins": 0,
+        "ties": 80,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 80,
+      "ties_with_identical_sets": 80,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 16,
+        "9": 0,
+        "10": 80
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Mn-O": 960
+        },
+        "nearest_pair_species": {
+          "Mn-O": 960
+        }
+      }
+    },
+    "LaMnO3:U-3p5_AFM": {
+      "cases": 192,
+      "source_structures": 12,
+      "outcomes": {
+        "wins": 33,
+        "ties": 0,
+        "losses": 159
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 192,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "La-O": 1920
+        },
+        "nearest_pair_species": {
+          "Mn-O": 1920
+        }
+      }
+    },
+    "CsPbI3:cubic-Pm-3m:generation_sample": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:cubic-Pm-3m:rattled": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 16,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:cubic-Pm-3m:relaxed": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 2,
+        "ties": 12,
+        "losses": 2
+      },
+      "identical_top_nearest_sets": 12,
+      "ties_with_identical_sets": 12,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 3,
+        "9": 1,
+        "10": 12
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        },
+        "nearest_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        }
+      }
+    },
+    "CsPbI3:cubic-Pm-3m:volume_scan": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 6,
+        "ties": 10,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 10,
+      "ties_with_identical_sets": 10,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 6,
+        "9": 0,
+        "10": 10
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        },
+        "nearest_pair_species": {
+          "Cs-I": 64,
+          "I-Pb": 96
+        }
+      }
+    },
+    "CsPbI3:delta-Pnma:generation_sample": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:delta-Pnma:rattled": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 13,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:delta-Pnma:relaxed": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 15,
+        "losses": 1
+      },
+      "identical_top_nearest_sets": 11,
+      "ties_with_identical_sets": 11,
+      "ties_with_different_sets": 4,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 4,
+        "9": 1,
+        "10": 11
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:delta-Pnma:volume_scan": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 14,
+        "losses": 2
+      },
+      "identical_top_nearest_sets": 3,
+      "ties_with_identical_sets": 3,
+      "ties_with_different_sets": 11,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 12,
+        "9": 1,
+        "10": 3
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:orthorhombic-Pnma:generation_sample": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:orthorhombic-Pnma:rattled": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 15,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:orthorhombic-Pnma:relaxed": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:orthorhombic-Pnma:volume_scan": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 16
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-I4mcm:rattled": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-I4mcm:relaxed": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-I4mcm:volume_scan": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 3,
+        "ties": 13,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 13,
+      "ties_with_identical_sets": 13,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 3,
+        "10": 13
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-P4mbm:rattled": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 0,
+      "ties_with_identical_sets": 0,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 16,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-P4mbm:relaxed": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 16,
+      "ties_with_identical_sets": 16,
+      "ties_with_different_sets": 0,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 16
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    },
+    "CsPbI3:tetragonal-P4mbm:volume_scan": {
+      "cases": 16,
+      "source_structures": 1,
+      "outcomes": {
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "identical_top_nearest_sets": 12,
+      "ties_with_identical_sets": 12,
+      "ties_with_different_sets": 4,
+      "overlap_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 4,
+        "9": 0,
+        "10": 12
+      },
+      "selected_edge_occurrences_by_species": {
+        "top_pair_species": {
+          "I-Pb": 160
+        },
+        "nearest_pair_species": {
+          "I-Pb": 160
+        }
+      }
+    }
+  },
+  "scope": "Post hoc descriptive stratification of all original 672 combinations. No new inference, training, cutoff, independent-sample significance or DFT causal claim."
+}

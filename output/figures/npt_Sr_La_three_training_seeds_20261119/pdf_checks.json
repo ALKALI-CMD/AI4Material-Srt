@@ -1,0 +1,37 @@
+{
+  "pdf_sha256": "3cf025fd89a4fc014978cb8f51345f4346b5067754924a32fab41f98bd5fe90e",
+  "pages": 3,
+  "parts": [
+    {
+      "title": "Sr / La \u4e09\u8bad\u7ec3\u79cd\u5b50\u4e0e\u4e09\u521d\u901f\u5ea6",
+      "path": "output/figures/npt_Sr_La_three_training_seeds_20261119/velocity_groups.pdf",
+      "first": 0,
+      "pages": 2,
+      "sha256": "c8b52442873523fefa0228fc4f769a603c1edbf049601482f27ba2c778e4204e"
+    },
+    {
+      "title": "\u91c7\u6837\u5931\u8d25\u7684\u9010\u9879\u5206\u89e3",
+      "path": "output/figures/npt_Sr_La_three_training_seeds_20261119/sampling_diagnosis.pdf",
+      "first": 2,
+      "pages": 1,
+      "sha256": "c61a4d922b19baf85f243247b1053a54419e7c1de4882b6c20bcac8d6e369b0b"
+    }
+  ],
+  "page_checks": [
+    {
+      "page": 1,
+      "text_and_pixels_identical": true,
+      "no_out_of_bounds_text": true
+    },
+    {
+      "page": 2,
+      "text_and_pixels_identical": true,
+      "no_out_of_bounds_text": true
+    },
+    {
+      "page": 3,
+      "text_and_pixels_identical": true,
+      "no_out_of_bounds_text": true
+    }
+  ]
+}

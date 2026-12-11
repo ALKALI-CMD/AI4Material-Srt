@@ -1,0 +1,11 @@
+{
+  "at_utc": "2026-11-18T21:29:27.235244+00:00",
+  "zip_sha256": "9b9b1daf94750974117e72ad508a9487c1890660135b1235120d35d3a6f9848f",
+  "zip_bytes": 8569794,
+  "members": 16,
+  "html_sha256": "7661b8b7eff2a077decde5238a1472720dfaabb2340288764ed56c615acb5ecf",
+  "complete_cases": 672,
+  "source_archive_included": false,
+  "source_archive_sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+  "raw_archive_available_at": "artifacts/physical-study-20261117/attribution_path_full_audit_completed_20261119.zip"
+}

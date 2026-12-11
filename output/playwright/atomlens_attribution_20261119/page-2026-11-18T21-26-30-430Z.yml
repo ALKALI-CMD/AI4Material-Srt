@@ -1,0 +1,360 @@
+- main [ref=f5e2]:
+  - generic [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - generic [ref=f5e5]: ATOMLENS / INTERACTION ATTRIBUTION
+      - heading "原子级归因浏览器" [level=1] [ref=f5e6]
+      - paragraph [ref=f5e7]: 在真实周期结构上查看模型边、归因排序与删边响应。完整保留 16 份 MACE 系列权重 × 42 个结构，数据来自已核验的 672 组实验。
+    - generic [ref=f5e8]:
+      - button "导出结构图" [ref=f5e9] [cursor=pointer]
+      - button "导出当前数据" [ref=f5e10] [cursor=pointer]
+  - region "案例选择" [ref=f5e11]:
+    - generic [ref=f5e12]:
+      - generic [ref=f5e13]: 材料
+      - combobox "材料" [ref=f5e14]:
+        - option "SrMnO3"
+        - option "LaMnO3" [selected]
+        - option "CsPbI3"
+    - generic [ref=f5e15]:
+      - generic [ref=f5e16]: 结构与来源
+      - combobox "结构与来源" [ref=f5e17]:
+        - option "S12 · 4tu428049a0:U-3p5_AFM:216 · 40 原子" [selected]
+        - option "S13 · 4tu428049a0:U-3p5_AFM:506 · 40 原子"
+        - option "S14 · 4tu428049a0:U-3p5_AFM:482 · 40 原子"
+        - option "S15 · 4tu428049a0:U-3p5_AFM:195 · 40 原子"
+        - option "S16 · 4tu428049a0:U-3p5_AFM:403 · 40 原子"
+        - option "S17 · 4tu428049a0:U-3p5_AFM:1196 · 40 原子"
+        - option "S18 · 4tu428049a0:U-3p5_AFM:602 · 40 原子"
+        - option "S19 · 4tu428049a0:U-3p5_AFM:362 · 40 原子"
+        - option "S20 · 4tu428049a0:U-3p5_AFM:367 · 40 原子"
+        - option "S21 · 4tu428049a0:U-3p5_AFM:904 · 40 原子"
+        - option "S22 · 4tu428049a0:U-3p5_AFM:1317 · 40 原子"
+        - option "S23 · 4tu428049a0:U-3p5_AFM:1287 · 40 原子"
+    - generic [ref=f5e18]:
+      - generic [ref=f5e19]: 原模型权重
+      - combobox "原模型权重" [ref=f5e20]:
+        - option "frozen_mace" [selected]
+        - option "efs_seed17"
+        - option "efs_seed29"
+        - option "efs_seed43"
+        - option "magnetic_seed17"
+        - option "magnetic_seed29"
+        - option "magnetic_seed43"
+        - option "auxiliary_seed17"
+        - option "auxiliary_seed29"
+        - option "auxiliary_seed43"
+        - option "fusion_seed17"
+        - option "fusion_seed29"
+        - option "fusion_seed43"
+        - option "capacity_seed17"
+        - option "capacity_seed29"
+        - option "capacity_seed43"
+  - generic [ref=f5e21]:
+    - generic [ref=f5e22]:
+      - generic [ref=f5e23]:
+        - heading "LaMnO3 · S12" [level=2] [ref=f5e24]
+        - paragraph [ref=f5e25]: 40 个原子 · 1498 条周期模型边 · LaMnO3:U-3p5_AFM
+      - generic [ref=f5e26]:
+        - generic [ref=f5e27]:
+          - text: 显示
+          - combobox "显示边集合" [ref=f5e28]:
+            - option "两套前十边的并集" [selected]
+            - option "归因前十边"
+            - option "最短距离十边"
+        - generic [ref=f5e29]:
+          - checkbox "原子编号" [ref=f5e30]
+          - text: 原子编号
+        - button "重置视角" [ref=f5e31] [cursor=pointer]
+      - generic [ref=f5e32]:
+        - img "可旋转的周期原子结构。方向键旋转，加减键缩放。" [ref=f5e33]
+        - generic: 拖动旋转 · 滚轮缩放 · 方向键也可操作
+      - generic [ref=f5e34]:
+        - generic [ref=f5e35]: 仅归因前十
+        - generic [ref=f5e37]: 仅距离前十
+        - generic [ref=f5e39]: 共同选边
+      - generic [ref=f5e41]: 点击下方表中的原子对定位一条边。选择跨胞边时，同时显示其端点周期像。
+      - generic [ref=f5e42]:
+        - generic [ref=f5e43]: La
+        - generic [ref=f5e45]: Mn
+        - generic [ref=f5e47]: O
+    - generic [ref=f5e49]:
+      - generic [ref=f5e50]:
+        - heading "同一结构，两种选边" [level=2] [ref=f5e51]
+        - paragraph [ref=f5e52]:
+          - text: 前十边沿用原结果，不随积分加密重新排序。下表均为
+          - strong [ref=f5e53]: 129 点
+          - text: 细化后的集合统计，单位 eV。
+        - table [ref=f5e54]:
+          - rowgroup [ref=f5e55]:
+            - row [ref=f5e56]:
+              - columnheader "计算量" [ref=f5e57]
+              - columnheader "归因前十" [ref=f5e58]
+              - columnheader "距离前十" [ref=f5e59]
+          - rowgroup [ref=f5e60]:
+            - row [ref=f5e61]:
+              - cell "全图路径归因和 B" [ref=f5e62]
+              - cell "-25.51779" [ref=f5e63]
+              - cell "-20.37732" [ref=f5e64]
+            - row [ref=f5e65]:
+              - cell "有符号删边响应 D" [ref=f5e66]
+              - cell "-14.13670" [ref=f5e67]
+              - cell "-15.54351" [ref=f5e68]
+            - row [ref=f5e69]:
+              - cell "差值 |B − D|" [ref=f5e70]
+              - cell "11.38108" [ref=f5e71]
+              - cell "4.83381" [ref=f5e72]
+            - row [ref=f5e73]:
+              - cell "65→129 点加密变化" [ref=f5e74]
+              - cell "0.00046" [ref=f5e75]
+              - cell "0.00168" [ref=f5e76]
+            - row [ref=f5e77]:
+              - cell "删边路径闭合残差" [ref=f5e78]
+              - cell "7.060e-6" [ref=f5e79]
+              - cell "5.678e-5" [ref=f5e80]
+        - paragraph [ref=f5e81]: 两套前十边共有 0 条，交集 / 并集 = 0 / 20。
+        - paragraph [ref=f5e82]: 原结果复现：通过；129 点路径闭合：通过。这是数值核验。
+      - generic [ref=f5e83]:
+        - heading "路径差随积分点数的变化" [level=2] [ref=f5e84]
+        - paragraph [ref=f5e85]: 实线：全图路径所选边归因和；虚线：有符号删边响应。
+        - img "33、65、129 点的归因和与删边响应" [ref=f5e86]:
+          - generic [ref=f5e87]: "-27.23"
+          - generic [ref=f5e88]: "-22.29"
+          - generic [ref=f5e89]: "-17.36"
+          - generic [ref=f5e90]: "-12.43"
+          - generic [ref=f5e91]: eV
+          - generic [ref=f5e92]: "33"
+          - generic [ref=f5e93]: "65"
+          - generic [ref=f5e94]: "129"
+        - generic [ref=f5e103]:
+          - generic [ref=f5e104]: 归因前十
+          - generic [ref=f5e106]: 距离前十
+      - generic [ref=f5e108]: 较小的加密变化与闭合残差不构成严格积分误差界。这里的边是模型计算图中的周期原子对，归因值不是化学键能；本页未测量真实相互作用或网络 Hessian。
+  - generic [ref=f5e109]:
+    - generic [ref=f5e110]:
+      - generic [ref=f5e111]:
+        - heading "逐边归因与周期像" [level=2] [ref=f5e112]
+        - paragraph [ref=f5e113]: 下表保留原 33 点逐边归因；右侧集合统计来自后续 129 点细化。
+      - generic [ref=f5e114]:
+        - generic [ref=f5e115]: 筛选
+        - textbox "筛选元素或原子编号" [ref=f5e116]:
+          - /placeholder: 元素或原子编号，如 Mn、#0
+        - combobox "边排序" [ref=f5e117]:
+          - option "按 |归因| 排序" [selected]
+          - option "按距离排序"
+    - table [ref=f5e119]:
+      - rowgroup [ref=f5e120]:
+        - row [ref=f5e121]:
+          - columnheader "排序" [ref=f5e122]
+          - columnheader "原子对（编号从 0 开始）" [ref=f5e123]
+          - columnheader "周期位移 S" [ref=f5e124]
+          - columnheader "距离 / Å" [ref=f5e125]
+          - columnheader "原逐边归因 / eV" [ref=f5e126]
+          - columnheader "原选边集合" [ref=f5e127]
+      - rowgroup [ref=f5e128]:
+        - row [ref=f5e129]:
+          - cell "1" [ref=f5e130]
+          - cell [ref=f5e131]:
+            - 'button "La #4 → O #35" [ref=f5e132] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e133]
+          - cell "2.21370" [ref=f5e134]
+          - cell "-2.8449791" [ref=f5e135]
+          - cell "归因" [ref=f5e137]
+        - row [ref=f5e138]:
+          - cell "2" [ref=f5e139]
+          - cell [ref=f5e140]:
+            - 'button "La #1 → O #16" [ref=f5e141] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e142]
+          - cell "2.29982" [ref=f5e143]
+          - cell "-2.7884715" [ref=f5e144]
+          - cell "归因" [ref=f5e146]
+        - row [ref=f5e147]:
+          - cell "3" [ref=f5e148]
+          - cell [ref=f5e149]:
+            - 'button "La #7 → O #26" [ref=f5e150] [cursor=pointer]'
+          - cell "[0, 0, -1]" [ref=f5e151]
+          - cell "2.29049" [ref=f5e152]
+          - cell "-2.6578820" [ref=f5e153]
+          - cell "归因" [ref=f5e155]
+        - row [ref=f5e156]:
+          - cell "4" [ref=f5e157]
+          - cell [ref=f5e158]:
+            - 'button "La #3 → O #31" [ref=f5e159] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e160]
+          - cell "2.35158" [ref=f5e161]
+          - cell "-2.5772479" [ref=f5e162]
+          - cell "归因" [ref=f5e164]
+        - row [ref=f5e165]:
+          - cell "5" [ref=f5e166]
+          - cell [ref=f5e167]:
+            - 'button "La #3 → O #17" [ref=f5e168] [cursor=pointer]'
+          - cell "[1, 0, -1]" [ref=f5e169]
+          - cell "2.36516" [ref=f5e170]
+          - cell "-2.5247275" [ref=f5e171]
+          - cell "归因" [ref=f5e173]
+        - row [ref=f5e174]:
+          - cell "6" [ref=f5e175]
+          - cell [ref=f5e176]:
+            - 'button "La #7 → O #34" [ref=f5e177] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e178]
+          - cell "2.36113" [ref=f5e179]
+          - cell "-2.5012127" [ref=f5e180]
+          - cell "归因" [ref=f5e182]
+        - row [ref=f5e183]:
+          - cell "7" [ref=f5e184]
+          - cell [ref=f5e185]:
+            - 'button "La #6 → O #28" [ref=f5e186] [cursor=pointer]'
+          - cell "[1, 0, 0]" [ref=f5e187]
+          - cell "2.37912" [ref=f5e188]
+          - cell "-2.4774523" [ref=f5e189]
+          - cell "归因" [ref=f5e191]
+        - row [ref=f5e192]:
+          - cell "8" [ref=f5e193]
+          - cell [ref=f5e194]:
+            - 'button "La #0 → O #32" [ref=f5e195] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e196]
+          - cell "2.43086" [ref=f5e197]
+          - cell "-2.3930595" [ref=f5e198]
+          - cell "归因" [ref=f5e200]
+        - row [ref=f5e201]:
+          - cell "9" [ref=f5e202]
+          - cell [ref=f5e203]:
+            - 'button "La #2 → O #30" [ref=f5e204] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e205]
+          - cell "2.42934" [ref=f5e206]
+          - cell "-2.3781292" [ref=f5e207]
+          - cell "归因" [ref=f5e209]
+        - row [ref=f5e210]:
+          - cell "10" [ref=f5e211]
+          - cell [ref=f5e212]:
+            - 'button "La #2 → O #25" [ref=f5e213] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e214]
+          - cell "2.44977" [ref=f5e215]
+          - cell "-2.3769010" [ref=f5e216]
+          - cell "归因" [ref=f5e218]
+        - row [ref=f5e219]:
+          - cell "11" [ref=f5e220]
+          - cell [ref=f5e221]:
+            - 'button "La #0 → O #16" [ref=f5e222] [cursor=pointer]'
+          - cell "[1, 0, 0]" [ref=f5e223]
+          - cell "2.44280" [ref=f5e224]
+          - cell "-2.3063534" [ref=f5e225]
+          - cell "—" [ref=f5e227]
+        - row [ref=f5e228]:
+          - cell "12" [ref=f5e229]
+          - cell [ref=f5e230]:
+            - 'button "La #4 → O #23" [ref=f5e231] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e232]
+          - cell "2.45426" [ref=f5e233]
+          - cell "-2.2850626" [ref=f5e234]
+          - cell "—" [ref=f5e236]
+        - row [ref=f5e237]:
+          - cell "13" [ref=f5e238]
+          - cell [ref=f5e239]:
+            - 'button "La #0 → O #20" [ref=f5e240] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e241]
+          - cell "2.47169" [ref=f5e242]
+          - cell "-2.2668219" [ref=f5e243]
+          - cell "—" [ref=f5e245]
+        - row [ref=f5e246]:
+          - cell "14" [ref=f5e247]
+          - cell [ref=f5e248]:
+            - 'button "La #2 → O #18" [ref=f5e249] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e250]
+          - cell "2.47983" [ref=f5e251]
+          - cell "-2.2555975" [ref=f5e252]
+          - cell "—" [ref=f5e254]
+        - row [ref=f5e255]:
+          - cell "15" [ref=f5e256]
+          - cell [ref=f5e257]:
+            - 'button "La #5 → O #33" [ref=f5e258] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e259]
+          - cell "2.46854" [ref=f5e260]
+          - cell "-2.2032924" [ref=f5e261]
+          - cell "—" [ref=f5e263]
+        - row [ref=f5e264]:
+          - cell "16" [ref=f5e265]
+          - cell [ref=f5e266]:
+            - 'button "La #6 → O #24" [ref=f5e267] [cursor=pointer]'
+          - cell "[0, 0, -1]" [ref=f5e268]
+          - cell "2.51330" [ref=f5e269]
+          - cell "-2.1723954" [ref=f5e270]
+          - cell "—" [ref=f5e272]
+        - row [ref=f5e273]:
+          - cell "17" [ref=f5e274]
+          - cell [ref=f5e275]:
+            - 'button "La #5 → O #17" [ref=f5e276] [cursor=pointer]'
+          - cell "[0, 0, -1]" [ref=f5e277]
+          - cell "2.49404" [ref=f5e278]
+          - cell "-2.1591953" [ref=f5e279]
+          - cell "—" [ref=f5e281]
+        - row [ref=f5e282]:
+          - cell "18" [ref=f5e283]
+          - cell [ref=f5e284]:
+            - 'button "Mn #10 → O #22" [ref=f5e285] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e286]
+          - cell "1.81495" [ref=f5e287]
+          - cell "-2.1538397" [ref=f5e288]
+          - cell "距离" [ref=f5e290]
+        - row [ref=f5e291]:
+          - cell "19" [ref=f5e292]
+          - cell [ref=f5e293]:
+            - 'button "Mn #8 → O #17" [ref=f5e294] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e295]
+          - cell "1.86616" [ref=f5e296]
+          - cell "-2.1371447" [ref=f5e297]
+          - cell "距离" [ref=f5e299]
+        - row [ref=f5e300]:
+          - cell "20" [ref=f5e301]
+          - cell [ref=f5e302]:
+            - 'button "La #6 → O #31" [ref=f5e303] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e304]
+          - cell "2.51083" [ref=f5e305]
+          - cell "-2.1199309" [ref=f5e306]
+          - cell "—" [ref=f5e308]
+        - row [ref=f5e309]:
+          - cell "21" [ref=f5e310]
+          - cell [ref=f5e311]:
+            - 'button "Mn #8 → O #23" [ref=f5e312] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e313]
+          - cell "1.88261" [ref=f5e314]
+          - cell "-2.1084753" [ref=f5e315]
+          - cell "距离" [ref=f5e317]
+        - row [ref=f5e318]:
+          - cell "22" [ref=f5e319]
+          - cell [ref=f5e320]:
+            - 'button "La #5 → O #29" [ref=f5e321] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e322]
+          - cell "2.52307" [ref=f5e323]
+          - cell "-2.1081599" [ref=f5e324]
+          - cell "—" [ref=f5e326]
+        - row [ref=f5e327]:
+          - cell "23" [ref=f5e328]
+          - cell [ref=f5e329]:
+            - 'button "Mn #15 → O #37" [ref=f5e330] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e331]
+          - cell "1.79357" [ref=f5e332]
+          - cell "-2.0996745" [ref=f5e333]
+          - cell "距离" [ref=f5e335]
+        - row [ref=f5e336]:
+          - cell "24" [ref=f5e337]
+          - cell [ref=f5e338]:
+            - 'button "La #0 → O #30" [ref=f5e339] [cursor=pointer]'
+          - cell "[0, 0, 0]" [ref=f5e340]
+          - cell "2.51561" [ref=f5e341]
+          - cell "-2.0986758" [ref=f5e342]
+          - cell "—" [ref=f5e344]
+        - row [ref=f5e345]:
+          - cell "25" [ref=f5e346]
+          - cell [ref=f5e347]:
+            - 'button "La #5 → O #21" [ref=f5e348] [cursor=pointer]'
+          - cell "[0, 0, -1]" [ref=f5e349]
+          - cell "2.51087" [ref=f5e350]
+          - cell "-2.0985303" [ref=f5e351]
+          - cell "—" [ref=f5e353]
+    - generic [ref=f5e354]:
+      - generic [ref=f5e355]: 共 1498 / 1498 条边 · 第 1 / 60 页
+      - generic [ref=f5e356]:
+        - button "上一页" [disabled] [ref=f5e357]
+        - button "下一页" [ref=f5e358] [cursor=pointer]
+  - group [ref=f5e359]:
+    - generic "来源、定义与解释范围" [ref=f5e360] [cursor=pointer]
+  - generic [ref=f5e361]: 离线文件，无需登录或网络。科学数据冻结于 2026-11-19；输入与证据 SHA-256 随当前案例导出。

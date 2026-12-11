@@ -4,10 +4,28 @@ __pycache__/
 *.egg-info/
 results/*.tmp
 
-# Local credentials and generated packaging
-ssh_worker_rsa_key
-*.pem
+# Local environments and credentials
+.venv/
+.venv-*/
+.tools/
 .env
 .env.*
-*.zip
-logs/
+ssh_worker_rsa_key
+ssh_worker_rsa_key.pub
+zcode-session-backup/
+artifacts/
+releases/
+
+# Generated document builds and exports
+/output/build/
+/output/reports/*.pdf
+/output/pdf/
+/pdf/
+/dist/
+/tmp/
+*.aux
+*.xdv
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.log
