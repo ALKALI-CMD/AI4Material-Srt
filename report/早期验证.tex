@@ -16,7 +16,7 @@ MACE 在交互消息输出处门控；CHGNet 在键权重处门控，并将每�
 \subsection{屏蔽对照与稳定性}
 $k=10$ 时，MACE 的归因、随机、距离和消息范数排序对应的平均能量响应分别为 5.456、0.717、4.065、4.058 eV；CHGNet 的前三项为 4.578、0.295、2.438 eV。两模型各有 8/12 个案例的归因排序响应超过距离排序。图中阴影表示对固定 12 案例重采样所得区间。
 \begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/faithfulness.pdf}\caption{按不同方法选边后的平均能量响应。}\end{figure}
-每模型比较 90 对有扰动和无扰动结构，共同周期边的带符号归因 Spearman 中位数为 MACE 0.966、CHGNet 0.971；前十边集合的 Jaccard 中位数分别为 0.292 和 0.484。总体排序相关较高，前十集合仍会随扰动变化。
+每个模型比较 90 对有扰动和无扰动的结构。共同周期边的归因排序用 Spearman 等级相关系数衡量，其中位数为 MACE 0.966、CHGNet 0.971；前十条边的重合程度用 Jaccard 系数衡量，中位数分别为 0.292、0.484。总体排序相关较高，但前十条边仍会随扰动变化。
 \begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/stability.pdf}\caption{位置扰动下的归因排序相关性与前十边集合重合度。}\end{figure}
 \begin{figure}[htbp]\centering\includegraphics[width=.8\textwidth]{figures/structure.pdf}\caption{一个扰动空位结构中 MACE 归因绝对值最高的 20 条周期边。}\end{figure}
 \subsection{结构能量和尺寸比较}

@@ -15,7 +15,7 @@ python -m pytest -q tests tools/structure_attribution/test_attribute_structure.p
 
 ## 模型推理与历史复现
 
-历史训练环境信息保存在 `releases/training_inputs_20261118/environment/`，包括 `requirements.torch.lock`、`requirements.non_torch.lock`、导入检查与协议。安装模型依赖前，按目标平台和这些记录选择环境；不要在现有实验环境中直接升级所有包。
+历史训练环境信息保存在[输入归档](../../results/reproduction_inputs_delivery_20261118/inputs.zip)的 `environment/` 中，包括 `requirements.torch.lock`、`requirements.non_torch.lock`、导入检查与协议。旧的 `releases/training_inputs_20261118/environment/` 路径在当前工作区不存在。安装模型依赖前，按目标平台和这些记录选择环境；不要在现有实验环境中直接升级所有包。
 
 结构文件工具需要显式 `--checkpoint`，不会自动下载权重。支持的是 MACE 模型对象和 CHGNet `from_file` 文件；训练得到的任意状态字典不能直接充当该接口权重。
 

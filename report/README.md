@@ -1,6 +1,6 @@
 # AtomLens 项目进展报告
 
-[项目报告 PDF](main.pdf) 和 [LaTeX 源码](main.tex) 汇总截至 2026 年 11 月 19 日的训练、归因和物理验证进度。
+[项目报告 PDF](main.pdf) 和 [LaTeX 源码](main.tex) 以预训练模型可解释性为主线，综合现有归因干预与 DFT 结果。报告更新于 2026 年 12 月 11 日，各实验采用各自的记录时间。
 
 在本目录安装 XeLaTeX、ctex 和 Droid Sans Fallback 字体后，运行两次：
 

@@ -12,7 +12,7 @@
 python tools/structure_attribution/attribute_structure.py --structure tools/structure_attribution/examples/SrMnO3.extxyz --model mace-mp --checkpoint <本地模型文件> --device cpu --out results/my_structure_mace
 ```
 
-`<本地模型文件>` 必须替换为实际预训练模型路径。环境与历史依赖锁见 `docs/environment.md`。下方带日期的工具路径是历史服务器部署位置，与当前本地源码位置不同。
+`<本地模型文件>` 必须替换为实际预训练模型路径。环境与历史依赖锁见 `report/reference/environment.md`。下方带日期的工具路径是历史服务器部署位置，与当前本地源码位置不同。
 
 ## 在已有服务器环境中运行
 
