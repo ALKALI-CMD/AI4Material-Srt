@@ -1,0 +1,31 @@
+{
+  "at_utc": "2026-11-19T03:49:02.708797+00:00",
+  "bundle": "releases/mpi_scf_sensitivity_20261119/AtomLens_MPI_SCF_first_pair_evidence_20261119.zip",
+  "bundle_sha256": "2fdb1e854cc6d449af5dabdcec4687e9ce45ccbed5f999cd2215b6d5aed2335f",
+  "bytes": 1027861,
+  "content_members": 21,
+  "nested_archives_checked": true,
+  "files": {
+    "artifacts/physical-study-20261117/qe_mpi_scf_sensitivity_registration_20261119.zip": "46791681ddb0847d8ff67b931921f4cff9b49369624e13dec19329bd41766592",
+    "artifacts/physical-study-20261117/qe_mpi_scf_first_strict_pair_20261119.zip": "60b6c84eeb7d2ae8f5c3e2abc8ab834106916324edeeec80706ba19bd4c777fa",
+    "scripts/diagnose_qe_mpi_scf_sensitivity_20261119.py": "97101e95025584c61e6bef40613aefbb530ee1ef3af3da1b6456c447cbe3d7d0",
+    "scripts/qe_mpi_scf_rank_20261119.py": "fabb077c94dd40e2eeac7846e42ce5becad0e96e67a8f9fdf730db923712085d",
+    "scripts/verify_mpi_scf_raw_case_20261119.py": "8cd6fea61667c12ce4237c1f07a5a364876ff3bb80e1fa785f628ac72904956a",
+    "scripts/test_qe_mpi_scf_sensitivity_20261119.py": "a1d87b0f8d5dc7c3800662b93bed150399734a8f1fe0af4ebc763fce227790d1",
+    "scripts/audit_qe_mpi_scf_sensitivity_20261119.py": "b11c91dfc27455c26f4837b31c01cdc1fd3fa5ccd7f87380b8a4f7039a3599cc",
+    "scripts/test_qe_mpi_scf_audit_20261119.py": "ac42a62efbe31177fbb830366c9708fd923659bc8b7918b7532646cefae6a3c0",
+    "scripts/plot_mpi_scf_first_pair_20261119.py": "6af9707e9b187412e9b491664775dbcd833affe1c5531b6c4fd7da120ce4a76b",
+    "releases/mpi_scf_sensitivity_20261119/cross_environment_verified.json": "c28742547c4eb98321f2ee50023427d09ad6764cfc9b33a26e9c108b9ec19bbe",
+    "releases/mpi_scf_sensitivity_20261119/first_pair_remote_verified.json": "c73602ff2b91b8ad1719e77800db8cfe5161da222e49f7ea125f262dbb18aa0b",
+    "releases/mpi_scf_sensitivity_20261119/first_strict_pair_independently_verified.json": "dfac423e6020dab677ca4049ab3e73ebe4d24933f8ea5dc7688d83f1f5ddc8db",
+    "releases/mpi_scf_sensitivity_20261119/registration_independently_verified.json": "0644fabf4e3343f0fff340312213d51ff006e5efa1b2c5bff395835c13863897",
+    "releases/mpi_scf_sensitivity_20261119/audit_tests.txt": "e0a71c1f558b68f6b949db2a86355658c8ca01d11b4cab29d4d9d94d6266e8d1",
+    "releases/mpi_scf_sensitivity_20261119/execution_tests.txt": "0e4c22b78301f11bfc6e4f507c6ae67dc5c192ac83ac05c04cff6ee2379cfa72",
+    "releases/mpi_scf_sensitivity_20261119/登记与运行说明.txt": "a48575ea59b271c8f68885ba7bcb2d2632de841b10d7a7c7d3fa433c96759a61",
+    "releases/mpi_scf_sensitivity_20261119/首组匹配结果.txt": "3f6f9bab75f4e59131fd314713d7b6e51f885998bae6ff9f181e410ddc579919",
+    "output/figures/mpi_scf_sensitivity_20261119/first_matched_threshold_pair.pdf": "89dc3f14c1c25f3f09ba6764d446e7e8e5e4a783b6a38f7e235e1e1c062636bf",
+    "output/figures/mpi_scf_sensitivity_20261119/first_matched_threshold_pair.png": "f2b29d13d2b5014ea91fa84357f91da07ed97361c9efa47c756b59f09f15e7cf",
+    "output/figures/mpi_scf_sensitivity_20261119/pdf_qa.json": "620be94f2cdfb213276c40f15755b5cd3d685b624d9aefc1df63a661d75b7103",
+    "output/figures/mpi_scf_sensitivity_20261119/plot_data.json": "26f709cb7ded897c322aff5bb008af534fbe342f78dd32b95eae96baae173d86"
+  }
+}

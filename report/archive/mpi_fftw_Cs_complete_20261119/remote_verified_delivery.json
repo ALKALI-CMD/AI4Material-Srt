@@ -1,0 +1,41 @@
+{
+  "at_utc": "2026-11-19T03:18:18.361314+00:00",
+  "archive_sha256": "4b26bf0ef061e15110558edba3c35531bdb068b9785e0298a18f60d8704d42fa",
+  "files_verified": 13,
+  "all_delivery_hashes_matched": true,
+  "original_protocol_sha256": "ca02a93f68ff7d40cff0f97115103ddf547594d50afe44d1158233e15b41a227",
+  "original_sources_still_match": true,
+  "remote_readme_sha256": "efd9bbb2939195cb06094da4b156c71b4aa6d7722f49e0edd01b14879626a638",
+  "worker": {
+    "live": true,
+    "state": "S",
+    "start_ticks": 3602002640,
+    "command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "/GenSIvePFS/users/yzhding/srt/scripts/diagnose_qe_mpi_fftw_20261119.py",
+      "--run"
+    ]
+  },
+  "current_case": "SrMnO3__r1_p1_repeat1",
+  "ranks": [
+    {
+      "rank": 0,
+      "pid": 11103,
+      "actual": {
+        "live": true,
+        "state": "R",
+        "start_ticks": 3602088574,
+        "command": [
+          "/GenSIvePFS/users/yzhding/srt/.physics-packages/qe-7.5/bin/pw.x",
+          "-nk",
+          "1",
+          "-in",
+          "/GenSIvePFS/users/yzhding/srt/results/qe_mpi_fftw_20261119/SrMnO3__r1_p1_repeat1/input.in"
+        ]
+      }
+    }
+  ],
+  "completed_cases": 8,
+  "decoded_cases": 8,
+  "comparisons_available": 28
+}

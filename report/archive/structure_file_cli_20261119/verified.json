@@ -1,0 +1,77 @@
+{
+  "archive_sha256": "9a350177fecbbab5d4c48b597b4a2813defda503de93fdd3529e90270d453851",
+  "members": 47,
+  "cases": [
+    {
+      "model": "mace-mp",
+      "material": "SrMnO3",
+      "edges": 1672,
+      "geometry_max_error_A": 1.7763568394002505e-15,
+      "finest_relative_residual": 7.516821411831898e-05,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": 1.1368683772161603e-13,
+      "original_replay_differences_eV": {
+        "attribution": 4.440892098500626e-16,
+        "full_energy": 1.7053025658242404e-13,
+        "closed_energy": 1.1368683772161603e-13
+      }
+    },
+    {
+      "model": "mace-mp",
+      "material": "LaMnO3",
+      "edges": 1498,
+      "geometry_max_error_A": 1.7763568394002505e-15,
+      "finest_relative_residual": 4.483293934925888e-05,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": -1.7053025658242404e-13,
+      "original_replay_differences_eV": {
+        "attribution": 6.661338147750939e-16,
+        "full_energy": 0.0,
+        "closed_energy": 0.0
+      }
+    },
+    {
+      "model": "mace-mp",
+      "material": "CsPbI3",
+      "edges": 1073,
+      "geometry_max_error_A": 8.881784197001252e-16,
+      "finest_relative_residual": 3.1190688480257124e-05,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": 0.0,
+      "original_replay_differences_eV": {
+        "attribution": 3.3306690738754696e-16,
+        "full_energy": 0.0,
+        "closed_energy": 0.0
+      }
+    },
+    {
+      "model": "chgnet",
+      "material": "SrMnO3",
+      "edges": 1672,
+      "geometry_max_error_A": 1.7763568394002505e-15,
+      "finest_relative_residual": 0.00032508793271228913,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": 1.52587890625e-05
+    },
+    {
+      "model": "chgnet",
+      "material": "LaMnO3",
+      "edges": 1498,
+      "geometry_max_error_A": 1.7763568394002505e-15,
+      "finest_relative_residual": 0.00036626246834287464,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": -7.62939453125e-06
+    },
+    {
+      "model": "chgnet",
+      "material": "CsPbI3",
+      "edges": 1073,
+      "geometry_max_error_A": 8.881784197001252e-16,
+      "finest_relative_residual": 0.00014467750227745548,
+      "all_export_fields_verified": true,
+      "full_gate_vs_ungated_difference_eV": 5.9604644775390625e-06
+    }
+  ],
+  "model_inference_repeated_locally": false,
+  "all_registered_cases_verified": true
+}

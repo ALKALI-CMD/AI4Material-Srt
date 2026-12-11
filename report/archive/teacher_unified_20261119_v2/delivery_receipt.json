@@ -1,0 +1,16 @@
+{
+  "pdf": {
+    "name": "AtomLens_导师汇报_统一图文与推导版_20261119_v2.pdf",
+    "sha256": "1a1753a1d4f724fe0b4561a2469f05235e6d1f29562bfdcb24146b0399f57397",
+    "pages": 18,
+    "figures": 19,
+    "numbered_equation_groups": 37
+  },
+  "source": {
+    "name": "AtomLens_统一版_LaTeX源码与图表_20261119_v2.zip",
+    "sha256": "d709c48a20bd7042ccbefe736178c30e25b38e146458dc27f6e024283319c9f9",
+    "files": 42,
+    "bytes": 1252839
+  },
+  "scope": "Revision 2 explicitly states assumptions for Equation 10; evidence cutoff remains 2026-11-18T15:40:24Z. Experiments and original report preserved."
+}

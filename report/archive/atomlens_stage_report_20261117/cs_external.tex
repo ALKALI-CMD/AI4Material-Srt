@@ -1,0 +1,10 @@
+\begin{table}[H]\centering\small
+\caption{CsPbI$_3$ 外部 510 帧分组的 MAE，最短不同原子间距大于等于 2 \AA。}
+\begin{tabular}{lrrr}\toprule
+方案 & $\Delta E$ (meV/atom) & $F$ (eV/\AA) & $S$ (GPa)\\\midrule
+冻结 MACE & $11.21$ & $0.0354$ & $0.106$\\
+E/F/S 微调 & $13.90 \pm 1.28$ & $0.0376 \pm 0.0006$ & $0.122 \pm 0.013$\\
+仅标量输入 & $14.01 \pm 1.14$ & $0.0383 \pm 0.0002$ & $0.116 \pm 0.007$\\
+完整融合 & $13.94 \pm 1.19$ & $0.0383 \pm 0.0002$ & $0.115 \pm 0.007$\\
+冻结 CHGNet & $13.82$ & $0.0632$ & $0.083$\\
+\bottomrule\end{tabular}\end{table}

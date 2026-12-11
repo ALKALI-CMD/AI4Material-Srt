@@ -1,0 +1,46 @@
+固定 FFTW 设置：完整 11 次计算与独立核验结果
+结果完成于 2026-11-18 23:07 UTC（2026-11-19 08:07 JST）。
+
+结论
+三种材料全部 11 次 SCF 完成，独立审计与本地原始输出重算一致。
+六项 low/repeat/minimal I/O 比较全部通过：XML 存储精度下，能量、力、应力数组逐分量相同；磁性材料的打印磁矩也一致。
+另外两项 atomic 与 atomic+random 初值比较通过原分支判据。
+完整数值 I/O 条件已满足；三种材料的实际弛豫参考尚未完成，未启动正式声子计算。
+
+原始设置与覆盖
+CsPbI3：5 原子，low、low_repeat、minimal 三次，SCF 阈值 1e-10 Ry。
+SrMnO3、LaMnO3：各 10 原子，各四次（增加 random_control），SCF 阈值 1e-18 Ry。
+每次均为 1 MPI 进程、1 OpenMP 线程、CPU；保持各自原泛函、U、赝势、几何、截断能、k 网格和混合参数。
+11 份输入与先前原生 FFTW 严格 I/O 面板逐份比较，仅 outdir 路径不同。
+新进程通过已登记的 trace.so 将 FFTW 外层规划标志从 0 固定到 64（ESTIMATE），全部实际规划日志已核对。
+
+对照结果
+六项原生 FFTW I/O 比较中，Cs 两项通过，Sr/La 四项失败；最大应力差约 275 Pa。
+固定 FFTW 六项均通过，存储数组差值为 0。原判据为 E/F/S 各自单位下的 1e-7，应力对应 100 Pa。
+该受控对比支持：固定规划设置改善了这三种小测试胞的数值重复性。
+它不证明原生计算的物理误差很大，也不表示真实误差为零。
+
+初值分支比较使用单独阈值，不与 I/O 判据混用：
+能量 1e-6 eV/atom，力 1e-5 eV/Å，应力 1e-4 GPa。
+Sr 随机初值与 atomic 的最大应力差为 2.22493e-7 GPa，La 为 8.60941e-8 GPa；两项均通过分支判据。
+Sr 的分支应力差不满足更紧的 I/O 阈值，但它不是同初值 I/O 重复比较，不能将二者混作同一验收条件。
+
+计算记录
+Cs 三次均为 28 次迭代，残差 7.90930e-11 Ry。
+Sr low/repeat/minimal 均 171 次、残差 4.12491e-19 Ry；random_control 为 163 次、6.54823e-19 Ry。
+La low/repeat/minimal 均 167 次、残差 8.63540e-19 Ry；random_control 为 160 次、7.70705e-19 Ry。
+所有生产者、收集者、独立审计进程均已核对实际句柄退出。
+
+证据
+FFTW_full_verified.json：本地逐数组、几何、电子收敛、磁性、规划日志和原判据重算。
+FFTW_full_completed.json / FFTW_full_audit_completed.json：原完整结果与独立审计结果。
+FFTW_full_terminal_verified.json：真实进程退出及冻结依赖核对。
+../../output/figures/fftw_full_comparison_20261119/stress_repeatability.png：六项应力重复性对比图；同目录含 PDF 和精确数据。
+../../scripts/verify_fftw_full_completed_20261119.py：本地复核入口。
+../../artifacts/physical-study-20261117/qe_io_fftw_estimate_completed_20261119.zip：99 个成员（含 manifest）；原收据的 files=98 指受清单覆盖的源文件数。
+../../artifacts/physical-study-20261117/qe_fftw_full_audit_completed_20261119.zip：70 个成员（含 manifest）。
+
+后续仍需完成
+实际弛豫参考及其物理参数收敛、完整位移和超胞收敛、匹配结构的独立 DFT 声子与本征矢比较。
+本结果不能直接推广到八线程、其他硬件或大超胞。候选正式运行适配器仍保留全部 4329 个输入范围与原物理验收条件。
+现有导师报告保持原冻结时点；本说明及图为后续完整结果，不改写旧失败或旧完成数量。

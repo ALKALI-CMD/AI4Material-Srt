@@ -1,0 +1,74 @@
+{
+  "at_utc": "2026-11-19T04:21:58.908093+00:00",
+  "package_sha256": "a6002962f98163c6d062c3ed64b3424885b858b3b874fac66bf8e2a506c6ab0c",
+  "package_bytes": 67639191,
+  "members": 9,
+  "recursively_verified_archives": [
+    {
+      "sha256": "a6002962f98163c6d062c3ed64b3424885b858b3b874fac66bf8e2a506c6ab0c",
+      "members": 9,
+      "bytes": 67639191
+    },
+    {
+      "sha256": "99538d41913b353cfcd48973dfc0b0dedac89072c735c9d0bc9b491fd1de20a0",
+      "members": 11,
+      "bytes": 60047066
+    },
+    {
+      "sha256": "d709c48a20bd7042ccbefe736178c30e25b38e146458dc27f6e024283319c9f9",
+      "members": 42,
+      "bytes": 1252839
+    },
+    {
+      "sha256": "c5d07ca831bedcdfb2dd77be2893652a8d402941635b04d577a2a76fd8b49161",
+      "members": 43,
+      "bytes": 23125817
+    },
+    {
+      "sha256": "c6511618c841ce13191a63b51c9751638cb125d3850577fbb8f5991f59dd91e4",
+      "members": 680,
+      "bytes": 20243068
+    },
+    {
+      "sha256": "2fd41dfcf082d169762ff4d3c26443d6e83f010c97acff20c5619b95ecb046bc",
+      "members": 53,
+      "bytes": 525923
+    },
+    {
+      "sha256": "a78ea8126cb91560c8aecae7ec7d8572b9db992461d21ff8c0cb92ec4623ee9c",
+      "members": 43,
+      "bytes": 33571062
+    },
+    {
+      "sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+      "members": 1361,
+      "bytes": 31070969
+    },
+    {
+      "sha256": "8f16b68f27b2f090496e1b8a6ee0823be01b08712eb57488e0625021880ccee6",
+      "members": 20,
+      "bytes": 4576480
+    },
+    {
+      "sha256": "1ce1e834a7b1a064a1b0eb05572b541feb96e0b9d63ffa1330f23a7e82cef206",
+      "members": 55,
+      "bytes": 2021258
+    },
+    {
+      "sha256": "3467e0e11df951476a6e2e45a2af934db8615fe818e0c1caf2c999eb2ca596de",
+      "members": 50,
+      "bytes": 1921226
+    },
+    {
+      "sha256": "0d810ca9a781c8259cd2c7c2aa7244ee63efeedb9632151ae355654987771241",
+      "members": 15,
+      "bytes": 738958
+    },
+    {
+      "sha256": "79fb2357a46696778b07d3a1edd3c3a5a7f62f5d2f6170a2b3f1191231dd9da3",
+      "members": 163,
+      "bytes": 428794
+    }
+  ],
+  "total_verified_archive_members": 2545
+}

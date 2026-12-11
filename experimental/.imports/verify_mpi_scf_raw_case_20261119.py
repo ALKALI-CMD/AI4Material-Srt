@@ -1,0 +1,1 @@
+../dft/verify_mpi_scf_raw_case.py

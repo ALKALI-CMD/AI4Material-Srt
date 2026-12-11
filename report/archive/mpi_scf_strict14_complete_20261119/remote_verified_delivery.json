@@ -1,0 +1,55 @@
+{
+  "at_utc": "2026-11-19T04:02:39.977744+00:00",
+  "bundle_SHA_and_all_members_verified": true,
+  "verified_files": {
+    "results/qe_mpi_scf_audit_20261119/strict14_complete_0359/evidence.zip": "fd3e7292e2549595f9f1cdaaeb6558e99840008fe7c3404885b8db0a32070aa0",
+    "scripts/plot_mpi_scf_complete_levels_20261119.py": "28f7ea5ca91471ec1043d8ccd553fb94a7133e9436a8fa1cd2a355107c170cd6",
+    "scripts/audit_qe_mpi_scf_sensitivity_20261119.py": "b11c91dfc27455c26f4837b31c01cdc1fd3fa5ccd7f87380b8a4f7039a3599cc",
+    "scripts/verify_mpi_scf_raw_case_20261119.py": "8cd6fea61667c12ce4237c1f07a5a364876ff3bb80e1fa785f628ac72904956a",
+    "scripts/diagnose_qe_mpi_scf_sensitivity_20261119.py": "97101e95025584c61e6bef40613aefbb530ee1ef3af3da1b6456c447cbe3d7d0",
+    "scripts/diagnose_qe_mpi_fftw_20261119.py": "d6e8e8dea27551d489c49fa22e342c082b5ea5e2a33365bc6175ccda4e3c56ac",
+    "reports/mpi_scf_strict14_complete_20261119/results_zh.txt": "4a8b36c700b142abeacf457f7722f668a59deb6913645bc15b972ba76d9d3474",
+    "reports/mpi_scf_strict14_complete_20261119/complete_layout_thresholds.pdf": "af94ddd21bfe69429bdba6dfd8c1535bc02d4f3fc6b82a7fdd210c0b58cbfe31",
+    "reports/mpi_scf_strict14_complete_20261119/complete_layout_thresholds.png": "c962c27841217cecae7f6b48023a58ea867a7fe8ac89fd04892b7653287a9b5d",
+    "reports/mpi_scf_strict14_complete_20261119/plot_data.json": "f694f70bc90fd9bb8e32e3942cff74cb04ef95f1e5d56db8b0a30afbaf7e980b",
+    "reports/mpi_scf_strict14_complete_20261119/pdf_qa.json": "897261edb382ede004801922e150758db90c784ebb847b627271fdcf3353511d"
+  },
+  "original_source_protocols_and_readme_unchanged": true,
+  "source_worker": {
+    "live": true,
+    "state": "S",
+    "start_ticks": 3602240454,
+    "command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "/GenSIvePFS/users/yzhding/srt/scripts/diagnose_qe_mpi_scf_sensitivity_20261119.py",
+      "--run"
+    ]
+  },
+  "current_case": "strict18__r1_p1_repeat1",
+  "actual_QE_ranks": [
+    {
+      "pid": 13019,
+      "rank": 0,
+      "live": true,
+      "state": "R",
+      "start_ticks": 3602363810,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.physics-packages/qe-7.5/bin/pw.x",
+        "-nk",
+        "1",
+        "-in",
+        "/GenSIvePFS/users/yzhding/srt/results/qe_mpi_scf_sensitivity_20261119/strict18__r1_p1_repeat1/input.in"
+      ]
+    }
+  ],
+  "original_MPI_worker": {
+    "live": true,
+    "state": "S",
+    "start_ticks": 3602002640,
+    "command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "/GenSIvePFS/users/yzhding/srt/scripts/diagnose_qe_mpi_fftw_20261119.py",
+      "--run"
+    ]
+  }
+}

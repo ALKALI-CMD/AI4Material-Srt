@@ -1,0 +1,16 @@
+{
+  "pdf": {
+    "name": "AtomLens_导师汇报_统一图文与推导版_20261119.pdf",
+    "sha256": "f109ef1cbe3a089d55d75e16454cf23a0492b2dec11c4897e88ef1d3498863dc",
+    "pages": 18,
+    "figures": 19,
+    "numbered_equation_groups": 37
+  },
+  "source": {
+    "name": "AtomLens_统一版_LaTeX源码与图表_20261119.zip",
+    "sha256": "a26dbee5784abe07eaa5794e30555bf05bbff7b3c32eaf49abebc985909053f1",
+    "files": 38,
+    "bytes": 1248772
+  },
+  "scope": "Teacher report only; frozen evidence cutoff 2026-11-18T15:40:24Z; no experimental protocol changes."
+}

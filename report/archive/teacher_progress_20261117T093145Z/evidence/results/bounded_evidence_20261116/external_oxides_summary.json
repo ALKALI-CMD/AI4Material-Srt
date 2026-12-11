@@ -1,0 +1,1924 @@
+{
+  "lamno3": {
+    "U-0_AFM": {
+      "structures": 571,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02241476434228459,
+            "sample_std": 0.001861257154957889,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11965640946021083,
+            "sample_std": 0.005443194178552006,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.1144998228897767,
+            "sample_std": 0.03926140793777726,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02268170721276574,
+            "sample_std": 0.0009524130520757241,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.1201790911442503,
+            "sample_std": 0.004799308908565229,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.0993698869020958,
+            "sample_std": 0.06817513911246283,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02753061481407809,
+            "sample_std": 8.238815570759995e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13029518612775082,
+            "sample_std": 1.1517411941962709e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.2290576711156673,
+            "sample_std": 2.1298622728038638e-07,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.022251882740716808,
+            "sample_std": 0.00027132098989862826,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11840458961772103,
+            "sample_std": 0.0060795037840448325,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.0911346825758181,
+            "sample_std": 0.07182411187014619,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.027530609246802458,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.1302951828453874,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 1.2290573725242384,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.014681214375826639,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.10893575242819918,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 1.079138834966935,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.022396452884576704,
+            "sample_std": 0.0018613175404879004,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11960259651899265,
+            "sample_std": 0.0055093346870668585,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.1132783489647953,
+            "sample_std": 0.03998196772345493,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.022241014229155646,
+            "sample_std": 0.0002617008629321462,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11831975597842155,
+            "sample_std": 0.006136239129641941,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 1.0902965171435788,
+            "sample_std": 0.07051400331108633,
+            "n": 3
+          }
+        }
+      }
+    },
+    "U-1_AFM": {
+      "structures": 577,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.020858596459602998,
+            "sample_std": 0.0021974935369179008,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12359053491624838,
+            "sample_std": 0.0070568357508272814,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.7556283322873223,
+            "sample_std": 0.03549924799639393,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.020886508654170678,
+            "sample_std": 0.001076365756412163,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12292891666625183,
+            "sample_std": 0.0032947421936672734,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.6761256653697932,
+            "sample_std": 0.08971144229913787,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02983731095276609,
+            "sample_std": 1.0098867113388475e-08,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13907442583256047,
+            "sample_std": 1.7301510773169875e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.9335563436051734,
+            "sample_std": 4.3512049902889473e-07,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.020808827901624274,
+            "sample_std": 0.0012089071467686822,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12107178158606846,
+            "sample_std": 0.004859099676875678,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.6764359042221386,
+            "sample_std": 0.08337311184780474,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.029837305443382398,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13907439662065396,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.9335565280204965,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.015228829610179921,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.10696397642008691,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.7648357019649861,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.020822855222993406,
+            "sample_std": 0.00219584247658744,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12348898114773899,
+            "sample_std": 0.007135839341346235,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.7544053821244577,
+            "sample_std": 0.036492676961330246,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.020780914731356053,
+            "sample_std": 0.0012024111695944518,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12092917331674015,
+            "sample_std": 0.004908402466566455,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.6751791525496467,
+            "sample_std": 0.08185023004654704,
+            "n": 3
+          }
+        }
+      }
+    },
+    "U-2_AFM": {
+      "structures": 790,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.01725037311983019,
+            "sample_std": 0.001669811539488736,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12127266678885192,
+            "sample_std": 0.006690927924222379,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.5130804573478688,
+            "sample_std": 0.03255643411272389,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.016948196943980347,
+            "sample_std": 0.0009984791740405574,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12033308895343686,
+            "sample_std": 0.00219581792700879,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.45176972348651095,
+            "sample_std": 0.07102996501980477,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02622210335702471,
+            "sample_std": 4.570319859830475e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13492352562426616,
+            "sample_std": 1.7774760877353903e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.684376785230617,
+            "sample_std": 3.150208727818497e-07,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.017035688795897924,
+            "sample_std": 0.00145683532847905,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.1185713663722678,
+            "sample_std": 0.004012991338535751,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.45582386586348417,
+            "sample_std": 0.056436818862208915,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.026221140427641097,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.1349235494678485,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.6843767078863566,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.012833924874240205,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.09937223813060368,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.5263526002314233,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.017223369060734694,
+            "sample_std": 0.001665587466130164,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.12116207889308195,
+            "sample_std": 0.0067455105216405655,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.5122845198980853,
+            "sample_std": 0.03335989810613955,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.017011496020045595,
+            "sample_std": 0.001453402453784725,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11843213995196568,
+            "sample_std": 0.004060570996505292,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.4545579630835516,
+            "sample_std": 0.05537157506735074,
+            "n": 3
+          }
+        }
+      }
+    },
+    "U-3p5_AFM": {
+      "structures": 1384,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.014520161760725805,
+            "sample_std": 0.0008675515624148417,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11922116550230356,
+            "sample_std": 0.001895587770929022,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3049865022533031,
+            "sample_std": 0.020370985391704496,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.013747765264731093,
+            "sample_std": 0.000724905047266256,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11840465729344866,
+            "sample_std": 0.001240365783748563,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.39312031726048513,
+            "sample_std": 0.06848416113176632,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.021842776621217284,
+            "sample_std": 3.978353483226188e-10,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.1366040790292534,
+            "sample_std": 1.5591037160032296e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3669225796706613,
+            "sample_std": 9.489078725007505e-08,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.01377294233266244,
+            "sample_std": 0.0011298404209263255,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11733378230234474,
+            "sample_std": 0.0014201966682657623,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.39486345474516743,
+            "sample_std": 0.11970412315881773,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.021842774324313825,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13660408261480522,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.3669223880081459,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.010581686224649419,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.09639867454167768,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.2689713621523845,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.014501168853322302,
+            "sample_std": 0.0008674069065061212,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11908113096036199,
+            "sample_std": 0.001904899468950517,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3052818628531853,
+            "sample_std": 0.020270641647797225,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.013753289111114958,
+            "sample_std": 0.001114698110841194,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11721718356639321,
+            "sample_std": 0.0013765414932184138,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3945553386711755,
+            "sample_std": 0.11883933351859712,
+            "n": 3
+          }
+        }
+      }
+    },
+    "U-3p5_FM": {
+      "structures": 842,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.024409266858607895,
+            "sample_std": 0.001352574799819506,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13433194367643386,
+            "sample_std": 0.0006714273209491142,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3063399285826676,
+            "sample_std": 0.015243354313719131,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02343455676609987,
+            "sample_std": 0.0011491943427233405,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13466928576896922,
+            "sample_std": 0.0029158779243763804,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.4434361056987397,
+            "sample_std": 0.09772940759362833,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.033619883071831023,
+            "sample_std": 5.336609937395226e-07,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.14709834517505505,
+            "sample_std": 1.3093558920713057e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3394987928995162,
+            "sample_std": 1.983302060927464e-07,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.02326979802583358,
+            "sample_std": 0.0014847576654664003,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13337089686511633,
+            "sample_std": 0.002786078106076413,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.45178129449129195,
+            "sample_std": 0.12991905252798935,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.03362050828349689,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.14709832151679184,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.3394988804920322,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.019295252097488776,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.11089243490673592,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 0.2454707280897245,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.024383780027797692,
+            "sample_std": 0.001352526649947038,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13417174988145533,
+            "sample_std": 0.0006939697441045646,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.30699958793051624,
+            "sample_std": 0.015728416698176945,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.023245815637761614,
+            "sample_std": 0.0014664300083565775,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.13324382070761576,
+            "sample_std": 0.002699983800373611,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.45209639721771716,
+            "sample_std": 0.1288059205284214,
+            "n": 3
+          }
+        }
+      }
+    },
+    "U-3p5_nonspinpolarized": {
+      "structures": 750,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05440971113193261,
+            "sample_std": 0.0018817688920626339,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.22760964336174816,
+            "sample_std": 0.0037187407306231747,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.3639852058754176,
+            "sample_std": 0.07504230068828324,
+            "n": 3
+          }
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05593587026663577,
+            "sample_std": 0.000923370643505208,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.228126332000853,
+            "sample_std": 0.0056935285411013606,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.4735596754154536,
+            "sample_std": 0.047563259915506355,
+            "n": 3
+          }
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.045622768927925494,
+            "sample_std": 5.436331503970781e-07,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.21257786215435734,
+            "sample_std": 7.370128738045227e-09,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.4516058042861104,
+            "sample_std": 1.8705721359017678e-07,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.055856966533812245,
+            "sample_std": 0.0015529608080625968,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.22584533552182928,
+            "sample_std": 0.0072884555225429465,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.4638922816775164,
+            "sample_std": 0.10530259355467131,
+            "n": 3
+          }
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04562339792911907,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.21257786710960522,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.4516056887744124,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05819624123741651,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.21387541018262946,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.2292008162525088,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05439366937984822,
+            "sample_std": 0.0018896553943693608,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.2277331052810808,
+            "sample_std": 0.0037058000966537193,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.363621411385578,
+            "sample_std": 0.07463221013336332,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0558687609365549,
+            "sample_std": 0.0015543455075187234,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.22590563366175162,
+            "sample_std": 0.007389201358915188,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.464718312643725,
+            "sample_std": 0.10364029369185496,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "srmno3": {
+    "qha/GGA": {
+      "structures": 11,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.06784927772559025,
+            "sample_std": 0.0006576426251819824,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0658675536336319,
+            "sample_std": 0.0028122569006490375,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.07438698530160598,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.06609182282500982,
+            "sample_std": 0.0029931429402078364,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.07438698530160598,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.06936538916214827,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.06783185048183764,
+            "sample_std": 0.0006663644999590485,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.06606401379902437,
+            "sample_std": 0.003016772767013315,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        }
+      }
+    },
+    "qha/GGA+eU": {
+      "structures": 11,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.053306226804422374,
+            "sample_std": 0.0005710004169784971,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05142842124277197,
+            "sample_std": 0.002138513055227718,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0587328517358263,
+            "sample_std": 2.5027460150563886e-08,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.051481450376282496,
+            "sample_std": 0.0023354586936174537,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.058732822836604595,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05561456367589654,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.053310889719859235,
+            "sample_std": 0.0005735952069454508,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.05147720611403006,
+            "sample_std": 0.002345991417238998,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        }
+      }
+    },
+    "qha/GGA+Uscf": {
+      "structures": 10,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04031436678281993,
+            "sample_std": 0.0004940197207804209,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.038679913618320856,
+            "sample_std": 0.0019622448624148033,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04422769027207021,
+            "sample_std": 2.7530206162415337e-08,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.03872876677048626,
+            "sample_std": 0.0021831072961283862,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04422772206121408,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04231051947854221,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.04033045193817711,
+            "sample_std": 0.0004928026848722533,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.038734460072997835,
+            "sample_std": 0.0021932676631055276,
+            "n": 3
+          },
+          "forces_eV_per_A": null,
+          "stress_GPa": null,
+          "magnetic_projection_muB": null
+        }
+      }
+    },
+    "relaxation/AFM_GGA": {
+      "structures": 19,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.002063122350442604,
+            "sample_std": 8.349672519042681e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013232836676891645,
+            "sample_std": 0.0010457400551563225,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.8241828597365384,
+            "sample_std": 0.023849046521807367,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.002030045403077944,
+            "sample_std": 1.6610479165898384e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.012969315890543202,
+            "sample_std": 0.0005041758659601285,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.7619118540452434,
+            "sample_std": 0.14813897997258443,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.001845025407347796,
+            "sample_std": 2.5096692536966635e-08,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.010063272627149076,
+            "sample_std": 1.2659898403262443e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.9853552533619876,
+            "sample_std": 1.2985999649246012e-07,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.18993048062324525,
+            "sample_std": 2.314348937203611e-09,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0020444138424797168,
+            "sample_std": 1.9074110576996884e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013100334597486144,
+            "sample_std": 0.00047463174931121636,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.7853405392589656,
+            "sample_std": 0.15051675248715563,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.001845050504040333,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.010063289032135311,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.985355641718033,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.1899304824858904,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0018524129349263812,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.009816387587752972,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 4.0367956292830565,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.002065065864902116,
+            "sample_std": 8.384558484632891e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013256579000029696,
+            "sample_std": 0.0010494687153627497,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.8251355015680635,
+            "sample_std": 0.024472134518050487,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.14480688696389674,
+            "sample_std": 0.05492118506797853,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0020432046017245,
+            "sample_std": 1.8394441962610234e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013090788724009072,
+            "sample_std": 0.00047863452077555877,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.7844270799282658,
+            "sample_std": 0.1509391447996023,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.3051568313036368,
+            "sample_std": 0.18775818958013615,
+            "n": 3
+          }
+        }
+      }
+    },
+    "relaxation/AFM_GGA+eU": {
+      "structures": 11,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.000907473233686377,
+            "sample_std": 5.312445000308267e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.009343064079189568,
+            "sample_std": 0.0016431645988679593,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.9832319940573817,
+            "sample_std": 0.03709052343094957,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0008832774805893415,
+            "sample_std": 1.1790761089113776e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.008805806171002696,
+            "sample_std": 0.0011557274106532187,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.935529182991504,
+            "sample_std": 0.10030398292965671,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0006930714708398062,
+            "sample_std": 4.334883256393524e-08,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0030693191655257134,
+            "sample_std": 2.956716448266452e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.0664806774398348,
+            "sample_std": 3.4935933512564545e-07,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.1441370711882909,
+            "sample_std": 5.446717764412352e-09,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0008932075137082967,
+            "sample_std": 1.0963935337423875e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.009069328181847055,
+            "sample_std": 0.00115917313382051,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.9511344635525814,
+            "sample_std": 0.10346508352863196,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0006930281220072422,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0030693026145133116,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.066480864952058,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.14413706571324306,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0007805438417915024,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0039979793427398665,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.254233929783062,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0009092520105877462,
+            "sample_std": 5.322034624106196e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.009387908122066342,
+            "sample_std": 0.0016463079928607835,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.9851150996043607,
+            "sample_std": 0.03758841808617061,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.1003014723188575,
+            "sample_std": 0.05301823721826482,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 0.0008931164976330813,
+            "sample_std": 1.0843971246507217e-05,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.009068982597622571,
+            "sample_std": 0.00116198670949245,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.95135016406983,
+            "sample_std": 0.10328981521686799,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.25836641453436454,
+            "sample_std": 0.18496225346061526,
+            "n": 3
+          }
+        }
+      }
+    },
+    "relaxation/FM_GGA": {
+      "structures": 2,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.2975844709828266e-07,
+            "sample_std": 1.1093638550290025e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.003620844987687394,
+            "sample_std": 0.0005339313708955535,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.0986070827897128,
+            "sample_std": 0.04342106650535994,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.2818916550472181e-07,
+            "sample_std": 2.4750545468239646e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0030559396031143923,
+            "sample_std": 0.0008764895498502588,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.0499047972382627,
+            "sample_std": 0.08939590300113198,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 2.809363195410697e-07,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.012035955958033648,
+            "sample_std": 4.1226322436369786e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.12020267223132,
+            "sample_std": 4.53083391800474e-07,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.18117374594430133,
+            "sample_std": 2.4456987130059736e-08,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.28708726491548e-07,
+            "sample_std": 2.528903146574169e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0027588259743876616,
+            "sample_std": 0.0009226952698261679,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.056840924373916,
+            "sample_std": 0.10020951989560165,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 2.809363195410697e-07,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.012035952761793417,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.1202031078721406,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.18117373358875516,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.3694652034601518e-07,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.00909606188984491,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 3.3438777546868,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.2983004626931915e-07,
+            "sample_std": 1.116560247086575e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0036085414120389423,
+            "sample_std": 0.0005277976370858317,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.101179920700673,
+            "sample_std": 0.043695695718289,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.10249760540248883,
+            "sample_std": 0.028184883647898028,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.2873257200970065e-07,
+            "sample_std": 2.5242398505986123e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0027595511420696246,
+            "sample_std": 0.000922250206699986,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 3.057907755323266,
+            "sample_std": 0.09988496268628985,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.2554299254281693,
+            "sample_std": 0.1645144010214113,
+            "n": 3
+          }
+        }
+      }
+    },
+    "relaxation/FM_GGA+eU": {
+      "structures": 2,
+      "metrics": {
+        "auxiliary": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.0785903266826342e-07,
+            "sample_std": 2.1756874686451874e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.012910657165802884,
+            "sample_std": 0.0026550345610458544,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.146342003240694,
+            "sample_std": 0.06167391271489325,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "capacity": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.0574759112813581e-07,
+            "sample_std": 6.877060302144106e-10,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.014055058771416844,
+            "sample_std": 0.0013982355315347562,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.105381746992396,
+            "sample_std": 0.03944024250814999,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "chgnet_efsm": {
+          "relative_energy_eV_per_atom": {
+            "mean": 7.993344297574367e-08,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.019622399312407123,
+            "sample_std": 3.0231715131359406e-08,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.2036201359350738,
+            "sample_std": 2.887984320120728e-07,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.10414274893820286,
+            "sample_std": 1.6233890181656135e-08,
+            "n": 3
+          }
+        },
+        "efs": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.073764527662983e-07,
+            "sample_std": 1.238282016310538e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013721631942236962,
+            "sample_std": 0.0014372683044433187,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.095738075258256,
+            "sample_std": 0.061291518133860697,
+            "n": 3
+          },
+          "magnetic_projection_muB": null
+        },
+        "frozen_chgnet": {
+          "relative_energy_eV_per_atom": {
+            "mean": 7.993344297574367e-08,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.019622368073400717,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 2.2036191253106923,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.10414272267490625,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "frozen_mace": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.1455792581216429e-07,
+            "sample_std": null,
+            "n": 1
+          },
+          "forces_eV_per_A": {
+            "mean": 0.02192864504147888,
+            "sample_std": null,
+            "n": 1
+          },
+          "stress_GPa": {
+            "mean": 2.448524939077252,
+            "sample_std": null,
+            "n": 1
+          },
+          "magnetic_projection_muB": null
+        },
+        "fusion": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.0791642379714972e-07,
+            "sample_std": 2.1864925341234543e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0128620234663932,
+            "sample_std": 0.0026607478471621002,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.149344577620035,
+            "sample_std": 0.061950355614562254,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.05700855028768622,
+            "sample_std": 0.046484609782619556,
+            "n": 3
+          }
+        },
+        "magnetic": {
+          "relative_energy_eV_per_atom": {
+            "mean": 1.0740403499909235e-07,
+            "sample_std": 1.2901840027992725e-09,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.013705288890268915,
+            "sample_std": 0.0014399687122238142,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 2.097848658872627,
+            "sample_std": 0.05990078342814387,
+            "n": 3
+          },
+          "magnetic_projection_muB": {
+            "mean": 0.2075110236154465,
+            "sample_std": 0.1761914144808084,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "results/external_lamno3_20261116/completed.json": "c31b164ab2d716a3b48201ea17169665101064939fce2fee0c3f5522299e218b",
+    "results/external_srmno3_20261116/completed.json": "6f553ae22cdbc5a4e1cadbbd174e76172591ec0fcd0ed9227ae141f7dc34a361",
+    "data/external/materialscloud_2019_0054/prepared/qha_records.jsonl": "e82f2682dccd1eeaa2f8a0f799936be4a0052a834f1375feff30578dd417d728"
+  },
+  "scope": "Separate U/spin references; no pooled primary metric, no retraining or model selection. Models have no U or magnetic-order input.",
+  "limitations": "Sr reference is PBEsol/QE and magnetic projections differ from VASP; FM relaxation groups have only 2 frames. La data have no site-magnetic or temperature labels.",
+  "srmno3_volume_grid_minima": {
+    "GGA": {
+      "dft_grid_minimum_volume_per_atom_A3": 10.741314863272748,
+      "models": {
+        "frozen_mace": {
+          "volume_per_atom_A3": {
+            "mean": 11.737324766640253,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        },
+        "efs": {
+          "volume_per_atom_A3": {
+            "mean": 11.398769263450626,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "fusion": {
+          "volume_per_atom_A3": {
+            "mean": 11.398769263450626,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "frozen_chgnet": {
+          "volume_per_atom_A3": {
+            "mean": 11.737324766640253,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        }
+      }
+    },
+    "GGA+eU": {
+      "dft_grid_minimum_volume_per_atom_A3": 10.899139570410343,
+      "models": {
+        "frozen_mace": {
+          "volume_per_atom_A3": {
+            "mean": 11.566254105176037,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        },
+        "efs": {
+          "volume_per_atom_A3": {
+            "mean": 11.566254105176037,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "fusion": {
+          "volume_per_atom_A3": {
+            "mean": 11.566254105176037,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "frozen_chgnet": {
+          "volume_per_atom_A3": {
+            "mean": 11.566254105176037,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        }
+      }
+    },
+    "GGA+Uscf": {
+      "dft_grid_minimum_volume_per_atom_A3": 11.018116171962518,
+      "models": {
+        "frozen_mace": {
+          "volume_per_atom_A3": {
+            "mean": 11.692513026655247,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        },
+        "efs": {
+          "volume_per_atom_A3": {
+            "mean": 11.692513026655247,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "fusion": {
+          "volume_per_atom_A3": {
+            "mean": 11.692513026655247,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_at_sampled_boundary": [
+            false,
+            false,
+            false
+          ]
+        },
+        "frozen_chgnet": {
+          "volume_per_atom_A3": {
+            "mean": 11.692513026655247,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_at_sampled_boundary": [
+            false
+          ]
+        }
+      }
+    }
+  },
+  "script_sha256": "85e9ec50cc36c4caaadcd7598cf75a06792f3547d446309e95df8ad7f4dbe44d"
+}

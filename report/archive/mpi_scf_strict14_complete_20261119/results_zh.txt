@@ -1,0 +1,57 @@
+CsPbI3：1e-14 Ry SCF 阈值下完整四布局与两次重复
+冻结快照：2026-11-19 12:58:55 JST。
+
+完成范围
+原 1e-10 Ry 档和新 1e-14 Ry 档各含四种 MPI/池布局、每种两次独立启动。
+全部 16 份原始输出已逐项重放 XML、文本、几何、单位、每进程运行记录及 FFTW 日志。
+每档有 4 项同布局重复比较、24 项跨布局比较，两档共 56 项同阈值比较。
+含跨阈值比较时，本快照共有 120 项可比较，完整登记的其余 156 项保持待完成。
+全部三档 24 个案例、276 个配对，以及原三材料实验均完整保留。
+
+主要结果
+两档阈值下，同一布局的两次总能量、全部力分量和全部应力分量，在保存精度下完全一致。
+两档阈值下，24 项跨布局总能量差均通过原容差；力和应力差则各有 24 项未通过。
+原容差为总能量 1e-7 eV、力分量 1e-7 eV/Å、应力分量 1e-7 GPa，均未调整。
+
+跨布局差值范围
+总能量：原 1.85537e-10 至 4.83851e-9 eV；新 3.27418e-11 至 3.07773e-9 eV。
+最大力分量：原 1.08376e-5 至 2.73909e-5 eV/Å；新 2.53366e-7 至 5.80627e-7 eV/Å。
+最大应力分量：原 2.97590e-5 至 1.65062e-4 GPa；新 4.90256e-7 至 9.19826e-6 GPa。
+逐项匹配原、新阈值的同一布局对和重复编号后，24 项力差均缩小，缩小倍数为 19.34–89.57；
+24 项应力差也均缩小，缩小倍数为 7.56–174.89。
+新阈值下力差仍为原容差的 2.53–5.81 倍，应力差仍为 4.90–91.98 倍。
+
+重复与收敛
+布局依次为 (1 进程,1 池)、(2,1)、(2,2)、(4,2)，每个进程 1 线程。
+1e-14 Ry 档的迭代数分别为 23、25、23、28；每种布局的第二次迭代数和输出与第一次一致。
+最终 SCF 残差分别为 3.55444e-15、5.05397e-15、6.16342e-15、8.48905e-15 Ry。
+这些是同一 Cs 五原子畸变胞、k2、40/320 Ry、固定 FFTW ESTIMATE 的计算结果。
+24 个跨布局配对来自六种不同布局对与各自四个重复组合，不代表 24 个独立材料样本。
+
+解释
+完整重复支持“配置内部可重复，但目前跨配置仍不满足原数值一致性要求”的判断。
+SCF 停止条件会影响差异大小，然而该实验不能单独识别浮点求和、初始化、迭代路径等各项贡献。
+本结果不证明物理准确度、真实材料稳定性或大超胞容量，也不批准新的正式生产设置。
+1e-18 Ry 的完整八次计算已接续执行；该档尚未在此快照中完成。
+
+图与数据
+output/figures/mpi_scf_complete_levels_20261119/complete_layout_thresholds.pdf
+output/figures/mpi_scf_complete_levels_20261119/complete_layout_thresholds.png
+output/figures/mpi_scf_complete_levels_20261119/plot_data.json
+图中非对角格为对应两种布局四项重复组合的最大差值/原容差；对角格为两次同布局重复差。
+格内数值采用简写，k 表示千倍；精确数值保存在 JSON。
+PDF 已渲染检查；所有文字位于页面内，格内标注已调整为不相互覆盖。
+
+独立复核
+releases/mpi_scf_strict14_complete_20261119/local_verified.json
+releases/mpi_scf_strict14_complete_20261119/cross_environment_verified.json
+releases/mpi_scf_strict14_complete_20261119/paired_reduction_summary.json
+本地与服务器的所有科学字段、完整比较状态及判定一致。
+两次复核的内存 ZIP 创建时间不同；对比仅排除执行时间和派生容器哈希，原归档与成员哈希单独核验。
+源归档：artifacts/physical-study-20261117/qe_mpi_scf_strict14_complete_20261119.zip
+SHA-256：fd3e7292e2549595f9f1cdaaeb6558e99840008fe7c3404885b8db0a32070aa0
+
+复现
+python scripts/audit_qe_mpi_scf_sensitivity_20261119.py --archive artifacts/physical-study-20261117/qe_mpi_scf_strict14_complete_20261119.zip --output <新的复核文件.json>
+python scripts/plot_mpi_scf_complete_levels_20261119.py <复核文件.json> artifacts/physical-study-20261117/qe_mpi_scf_strict14_complete_20261119.zip <图表目录>
+绘图使用本地 Microsoft YaHei 字体。完整计算入口、依赖源码与登记证据见前一份首组匹配证据包。

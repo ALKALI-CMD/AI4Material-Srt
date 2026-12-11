@@ -1,0 +1,261 @@
+% Compile main.tex with XeLaTeX twice. Uses the TeX Live Fandol fonts.
+\documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,float}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor,hyperref,fancyhdr,microtype}
+\hypersetup{colorlinks=true,linkcolor=teal!60!black,urlcolor=teal!60!black,citecolor=teal!60!black,pdftitle={磁矩辅助机器学习力场的训练、归因与物理验证},pdfauthor={SRT / AtomLens}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{AtomLens：训练与物理验证阶段报告}
+\fancyhead[R]{2026-11-17}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\EFS}{E/F/S}\newcommand{\AAu}{\text{\AA}}
+\newcommand{\fig}[3]{\begin{figure}[htbp]\centering\includegraphics[width=#2\linewidth]{figures/#1}\caption{#3}\end{figure}}
+\input{metrics.tex}
+\title{磁矩辅助机器学习力场的训练、归因与物理验证\\\large SrMnO$_3$、LaMnO$_3$ 与 CsPbI$_3$}
+\author{SRT / AtomLens 项目}
+\date{阶段报告；证据快照：\SnapshotTime}
+\begin{document}
+\maketitle
+\begin{abstract}
+本项目在固定的 MACE 主干上加入形式价态标量条件与磁矩绝对值辅助头，完成真实公开数据训练、同预算消融、留出测试和三体系外部评估，并用原子路径积分、消息门控和通道分解检验模型归因。当前限定搜索的测试结果没有显示稳定的融合增益。归因通过数值完备性和导数检查，但相对最近距离排序的额外信息尚未确立。LaMnO$_3$ 的一个参考构型在融合后的键长畸变更接近公开参照，仅标量输入对照也有几乎相同的改善，不能把它归功于磁矩监督。
+
+物理评测已经覆盖结构弛豫、受控畸变路径、固定参考几何声子、模型驻点声子和 NVE 时间步检查。独立 DFT 网格、升降温 NPT、尺寸与时长检验仍在进行。本报告保留原始失败及其单独登记的后续诊断，不把积分通过、轨迹完成或单个虚频候选解释为材料相变结论。本文是研究阶段快照，不是项目最终验收报告。
+\end{abstract}
+\clearpage
+\tableofcontents
+\clearpage
+
+\section{研究目标与当前证据状态}
+研究问题有三个层次：模型数值是否自洽，归因是否有效预测模型内部干预的响应，以及模型的结构与动力学预测是否符合独立物理参照。三个层次分别验证，不能相互替代。MACE 的高阶等变消息传递与 CHGNet 的磁性相关监督提供模型基础\cite{mace,chgnet}；本项目的完整融合使用 MACE 主干，并未嵌入 CHGNet 的网络层或预训练表征。
+
+\begin{table}[H]\centering\caption{证据状态。登记数量与完成数量分别列出。}
+\begin{tabular}{p{.30\linewidth}p{.60\linewidth}}\toprule
+工作 & 当前状态\\\midrule
+限定训练与学习曲线 & 24 次主实验训练；18 次新增规模实验；20 个固定模型完成测试\\
+外部预测 & CsPbI$_3$ 529、LaMnO$_3$ 4914、SrMnO$_3$ 66 个结构\\
+训练后归因 & 80 个模型与结构组合，涉及 5 个不同几何结构\\
+模型驻点声子 & 320 组；主协议 69/80 个模型与体系组合通过；失败项另行细化\\
+NVE 时间步 & 180 组全部通过；后续采用 1 fs\\
+独立 DFT & \DFTCompleted/30 个登记单点已收敛；完整畸变与声子参照未完成\\
+升降温 NPT & 登记 156 条轨迹、1092 个恒温段；快照时完成 \NPTStages{} 段、\NPTCycles{} 个完整温程\\
+辅助损失权重搜索 & 当前固定磁矩权重 0.1；验证集权重网格搜索尚未完成\\
+最终物理结论 & 尺寸、时间、多种子及独立参照仍需完成；不报告 $T_c$\\\bottomrule
+\end{tabular}\end{table}
+
+本文中的“通过”均针对明示的数值门槛和样本范围。例如，力是能量的导数与力接近 DFT 是不同命题；相同的模型归因也不意味着相同的真实键能。后文所有统计中的三种子波动均为样本标准差，除非另有说明。
+
+\section{数据来源、划分与能量口径}
+\subsection{训练数据和信息边界}
+官方 MPtrj 文件经发布方 MD5 校验后，按三种化学组成筛选出 341 个结构：SrMnO$_3$ 47、LaMnO$_3$ 261、CsPbI$_3$ 33。固定训练、验证、测试规模分别为 260、51、30，测试集每种组成各 10 帧。按组成筛选并不保证每一帧都是钙钛矿多晶型。
+
+共享材料 ID、计算任务 ID 或完全相同的序列化结构不跨集合。严格结构等价检查在 358 个候选对中未发现匹配；更宽松几何条件却发现 793 个跨集合近似匹配对，其中 33/51 个验证结构和 18/30 个测试结构存在训练近邻。因此，该划分适合描述本次微调的留出表现，不足以构成强外推基准。
+
+训练集中有逐原子磁矩标签的帧只有 43 个。缺失标签使用掩码，不等同于零磁矩。数据曾参与基础模型预训练，不能把重新划分后的测试集称为基础模型从未见过的数据。逐帧泛函、$U$ 和磁序信息并不完整，后续外部参照按各自已知条件独立分组。
+
+\subsection{统一单位与保留不同训练目标}
+MACE 使用原始 VASP 能量，CHGNet 使用 MP2020 修正能量，以匹配各自预训练口径。能量均说明总量或每原子量，力单位为 eV/\AA，比较应力统一为拉伸为正的 GPa。VASP 压缩为正的 kbar 数据按 $\sigma_{\mathrm{ASE,GPa}}=-0.1\sigma_{\mathrm{VASP,kbar}}$ 转换；非零剪切分量另行核验。
+
+外部相对能量采用预先固定的同组参考结构，不在评估集合拟合能量偏置。不同泛函、$U$、赝势、自旋或磁矩投影定义之间的差别不合并成一个统一误差，也不全部归因于网络架构。
+
+\begin{table}[H]\centering\caption{外部参照与适用范围。}
+\begin{tabular}{p{.18\linewidth}p{.20\linewidth}p{.51\linewidth}}\toprule
+体系 & 已取得记录 & 参考条件与限制\\\midrule
+CsPbI$_3$ & 529 个 E/F/S & Zenodo 8014365；PBE、非自旋极化；含极短原子间距构型，逐组保留\cite{csdata}\\
+LaMnO$_3$ & 4914 个 E/F/S & 4TU 数据；按 $U$ 与 AFM/FM/非自旋极化分六组；没有逐原子磁矩和逐帧温度标签\cite{ladata}\\
+SrMnO$_3$ & 32 个 QHA 体积点、34 个弛豫帧 & Materials Cloud 2019.0054；PBEsol/QE，多种 $U$ 与磁序；读取真实收敛的原子磁矩列\cite{srdata}\\
+$\delta$-CsPbI$_3$ & 25 组有限位移力 & NIMS；PBEsol、黄相非钙钛矿对照；初始材料 ID 与训练数据重合\cite{phonondata}\\\bottomrule
+\end{tabular}\end{table}
+
+\section{融合结构与训练设计}
+\subsection{标量条件与磁矩辅助头}
+由推理时可获得的形式价态和已知掩码构造标量输入 $u_i$。它通过线性投影加入初始 $0e$ 嵌入，投影权重从零初始化，以保持主干初始能量。形式价态方案为 Sr/Mn/O 的 $+2/+4/-2$，La/Mn/O 的 $+3/+3/-2$，Cs/Pb/I 的 $+1/+2/-1$。这些是固定化学标量条件，不是 DFT 磁矩标签，也不是测得的局域电荷。
+
+从主干节点特征提取 $0e$ 标量分量 $\phi_i^{0e}$，经 Linear--SiLU--Linear--Softplus 头预测非负磁矩绝对值：
+\begin{equation}
+ \widehat{|m_i|}=\operatorname{Softplus}\!\left(h_\theta(\phi_i^{0e})\right),\qquad
+ F_i=-\frac{\partial E_\theta}{\partial R_i}.
+\end{equation}
+所有能量、力和应力仍来自同一个能量函数。标量嵌入和标量头保持其输入、输出的几何变换类型；有限差分和刚性变换检查另外执行，不能仅凭设计宣称通过。
+
+当前模型没有显式的 $U$、FM/AFM 标签或矢量自旋输入。相同的结构、元素和标量条件只对应一个能量预测，因此不能同时表达相同结构下多个不同磁序的参考能面，也不能据此模拟磁性相变。
+
+\subsection{损失、选择和对照}
+训练目标包含带有效标签掩码的尺度归一化均方误差：
+\begin{equation}
+ \mathcal L=w_E\frac{\operatorname{MSE}(E/N)}{s_E^2}
+ +w_F\frac{\operatorname{MSE}(F)}{s_F^2}
+ +w_S\frac{\operatorname{MSE}(S)}{s_S^2}
+ +w_M\frac{\operatorname{MSE}_{\rm mask}(|m|)}{s_M^2}.
+\end{equation}
+尺度只由训练集得到。当前完整融合配置的权重为 $(w_E,w_F,w_S,w_M)=(1,1,0.1,0.1)$，梯度裁剪阈值为 10。已有搜索覆盖学习率而未覆盖磁矩损失权重；该限制须保留在最终结论中，并在验证集限定的后续研究中补齐。
+
+六个训练方案为纯 E/F/S、仅磁矩监督、仅标量输入、完整融合、参数量匹配容量对照和原生 CHGNet。另保留冻结 MACE、冻结 CHGNet。容量对照增加 16771 个参数，完整融合增加 16769 个参数；数量接近不代表网络拓扑或 FLOPs 相同。
+
+种子 17 在两个学习率 $10^{-5}$、$10^{-4}$ 下运行六个方案，共 12 个候选。每方案按验证 E/F/S 分数选择学习率，再以种子 29、43 复验，共 24 次训练。各次 20 轮、260 个训练结构、5200 次更新，允许验证选择第 0 轮。全部 CHGNet 微调均选回初始化。测试预测在配置选择结束后才生成，未据其结果修改主实验权重。
+
+学习曲线增加整组嵌套的 79、147 帧训练集合，固定主实验学习率和 20 轮，各三个种子，共新增 18 次训练；加上全数据端点共有 27 条运行记录。79 帧时所有比较方案选回第 0 轮。各规模的更新数分别为 1580、2940、5200，数据量与算力同时变化。
+
+\fig{learning_curve_validation.png}{1}{物理单位的验证学习曲线。小样本选回初始化并不代表模型训练后获得稳定改善；不同规模的更新次数不同。}
+
+\section{留出测试与外部预测}
+\subsection{测试集结果}
+共同 E/F/S 分数对各结构的能量、力分量、应力分量误差按共享训练尺度归一化后相加，再对结构平均。它是无量纲量，越低越好，不是三种材料等权平均，也不等于某个物理单位的 MAE。
+
+\input{test_scores.tex}
+冻结 MACE 在本次测试分数上优于各微调方案的种子均值。融合仅在 1/3 个配对种子上优于普通 E/F/S 微调；验证集上的改善没有稳定延续到测试集。当前证据只支持对这一数据划分、损失权重和训练预算的判断，不能推广为所有微调或多任务学习都无效。
+
+\fig{validation_test.png}{.98}{验证分数与测试分数。评价阶段固定权重，没有用测试结果回选模型。}
+\input{test_physical.tex}
+
+\subsection{CsPbI$_3$ 的公开外部结构}
+529 条记录均保留并完成预测。按预先定义的最短不同原子间距分组：大于等于 2 \AA{} 共 510 条，1--2 \AA{} 共 14 条，小于 1 \AA{} 共 5 条。极短距离样本可产生异常大的力，不能仅报告受其主导的总体均值，也不能静默删除不利样本。下表报告 510 条分组；完整分组结果保存在原始 JSON 中。
+\input{cs_external.tex}
+本轮融合在该分组的相对能量、力、应力平均误差均高于冻结 MACE。体积路径和相对能量比较使用固定几何，不等于弛豫后的相稳定性，更不等于有限温度自由能排序。
+\fig{external_cspbi3_dge2.png}{.98}{CsPbI$_3$ 预设距离分组的误差。误差条描述训练种子差异，未将相关结构数当作独立重复实验。}
+
+\subsection{氧化物的不同参考能面}
+LaMnO$_3$ 分为 $U=0,1,2$ 的 AFM，$U=3.5$ 的 AFM、FM、非自旋极化六组。融合的平均力误差在六组中均高于冻结 MACE及普通 E/F/S 微调；个别能量或应力指标的改善另行报告，不概括为所有指标都变差。下表以 1384 帧的 $U=3.5$ AFM 组为例。
+\input{la_external.tex}
+SrMnO$_3$ 分三个 QHA 体积组和四个弛豫组评估。QHA 中融合相对冻结 MACE 的相对能量误差略有下降，但普通 E/F/S 微调仍更低；主要模型的体积曲线极小值均偏向更大的体积。FM 弛豫组各只有两帧，不能提供充分统计证据。QE 的原子磁矩投影与 VASP 标签定义不同，也不能直接当成同一种监督量。
+\fig{external_srmno3_volume.png}{.98}{SrMnO$_3$ 的公开 QHA 体积路径。不同参考条件分别展示，不拟合评估集能量偏置。}
+
+\section{归因方法及其有效范围}
+\subsection{坐标路径与消息路径}
+在固定组成和晶胞的坐标路径 $R(\alpha)=R_0+\alpha\Delta R$ 上，逐原子积分力归因为
+\begin{equation}
+ A_i=-\Delta R_i\cdot\int_0^1F_i(R(\alpha))\,d\alpha,\qquad
+ \sum_iA_i=E(R_1)-E(R_0).
+\end{equation}
+这是指定模型、基线和路径下的能量变化分配。基于积分梯度的消息归因\cite{ig}则给周期边的消息设置标量门，沿共同门控路径积分：
+\begin{equation}
+ A_p=\int_0^1\frac{\partial E(R,g(\alpha))}{\partial g_p}\,d\alpha,
+ \quad g_p(\alpha)=\alpha.
+\end{equation}
+一条无向周期边与其两个有向镜像共用门。角动量块含 $m_l$ 个副本时，必须覆盖 $m_l(2l+1)$ 个分量；各分量共用标量门保持块的变换规律。分层、分块积分之和需实际核对整边积分。全关消息基线是人工计算状态，不能解释成真实孤立原子能量。
+
+\subsection{数值忠实性和简单对照}
+16 个 MACE 权重在五个固定几何结构上构成 80 个组合，全部通过积分、通道加和及导数检查。最大相对积分残差约 0.02788\%，最大通道加和误差为 $1.78\times10^{-15}$ eV。关闭归因最高的十条边，80 例的响应都超过 30 次随机关闭的平均响应。这是模型内部干预的描述性检查，不是显著性检验。
+
+\begin{table}[H]\centering\caption{归因排序与最短距离排序的配对干预比较。}
+\begin{tabular}{lrrr}\toprule
+归因响应更大 & 容差内相同 & 最短距离响应更大 & 不同几何结构数\\\midrule
+9 & 32 & 39 & 5\\\bottomrule
+\end{tabular}\end{table}
+归因相对距离排序的稳定优势尚未确立。80 个组合不是 80 个独立结构；边之间也存在几何和消息传递依赖。训练前后排序的高相关性或热力图外观相似，不能单独证明模型学到了正确的化学机制。
+
+\section{弛豫结构与受控畸变}
+\subsection{零外压驻点}
+20 个模型在三个主体系及黄相对照各使用公开起点和固定小扰动起点，完成 160 次弛豫；80 个选定结构另行重载模型检查 E/F/S。未使用空间群约束。接受门槛为最大力不超过 0.002 eV/\AA、最大应力分量不超过 0.02 GPa。两起点中选较低能的合格结构，不宣称全局最低能或 Hessian 正定。
+
+LaMnO$_3$ 公开参考构型的 $Q=\sqrt{Q_2^2+Q_3^2}$ 约为 0.2353 \AA。原始 MACE 弛豫后为 0.4385 \AA，普通微调为 $0.3718\pm0.1153$ \AA，融合为 $0.2300\pm0.0252$ \AA，而仅标量输入为 $0.2299\pm0.0250$ \AA。该局部几何改善不能归因于磁矩监督；公开起点也未按本项目精度重新做匹配的 DFT 弛豫。
+
+融合相对所选公开参考体积的平均偏移为 SrMnO$_3$ 的 $+7.970\%$，LaMnO$_3$ 的 $+0.373\%$，黑相 CsPbI$_3$ 的 $+0.193\%$，黄相对照的 $+10.801\%$。这些跨参考条件的结构偏移不能直接全部解释为架构误差。
+\fig{relaxation_geometry.png}{.98}{模型弛豫后的局域几何。几何接近某个参照与整体 E/F/S 精度是不同评价问题。}
+
+\subsection{统一几何的四种畸变路径}
+在相同参考体积的 40 原子立方超胞上，生成 $M_z$、$R_z$、$R_{xy}+M_z$ 和交替 $Q_2$ 四类路径，共 240 条模型曲线。转角参数采用线性切向位移，不是有限角度的严格刚性八面体旋转；曲线极小值也是固定晶胞及其余坐标下的采样极小值。
+
+初始 32 点 Gauss 积分有 228/240 条通过。12 条 CHGNet 路径保留失败后，单独进行 64、128、256 点细化；最终 256 点全部通过，最大相对残差约 0.01455\%。这些路径只移动 X 原子，所以 A/B 原子的坐标归因为零是路径定义的结果，不能据此称其相互作用不重要。目前尚无完整匹配的独立 DFT 曲线。
+
+\section{声子验证、虚频与数值精度}
+\subsection{固定参考几何的外部声子对照}
+NIMS 数据对应 $\delta$-Pnma 黄相 CsPbI$_3$，不是黑相钙钛矿；提供 20 原子晶胞、120 原子 DFT 超胞及有限位移力。模型完成 100 组主要计算和 40 组细化，分别核查尺寸与位移。最大超胞的小位移比较全部达到预设数值门槛。
+
+最终排序频率 RMSE 约为冻结 MACE 0.0690 THz，普通 E/F/S $0.0835\pm0.0095$ THz，融合 $0.0893\pm0.0044$ THz，冻结 CHGNet 0.2739 THz。该比较使用公开固定几何，模型残余最大力约为 0.127--0.166 eV/\AA；因此这些频率不能直接用于判断各模型平衡结构的动力学稳定性。原始 DFT 超胞收敛也尚未建立，且参考材料 ID 与训练数据重合。
+
+\subsection{模型驻点声子与失败项细化}
+对 80 个已重载核验的驻点完成 320 组声子计算。保留实际晶胞与所有原子，不做原胞压缩或近似空间群对称化；所有原子、所有笛卡尔方向采用正负位移并减去基线力。主要体系使用 $2^3,3^3,4^3$ 超胞，最大尺寸再比较 0.005 与 0.0025 \AA{} 位移，采用 64 个固定 q 点。
+
+声学求和规则与置换对称的第一次投影未满足 $10^{-8}$ eV/\AA$^2$ 的残差门槛；后续在相同位移力上进行十次投影，保留原失败记录。尺寸比较的最大/RMS 频差门槛为 0.05/0.01 THz，位移比较为 0.02/0.005 THz。
+
+主协议中 69/80 个模型与体系组合通过。LaMnO$_3$ 融合 seed17 出现约 $-0.7246$ THz 的候选虚频，但该案例尚未通过位移与尺寸收敛，不能认定为真实失稳。11 个失败项另登记 49 组计算。快照时，SrMnO$_3$ 的 E/F/S seed17 与磁矩监督 seed17 已通过追加检查；冻结 CHGNet 仍未通过。原始主协议仍报告 69/80，不覆盖或改写原始失败。
+\fig{equilibrium_phonon_checks.png}{.98}{模型驻点声子的主协议数值检查。虚频候选与收敛失败分别标注；不能用数值未收敛的结果作稳定性结论。}
+
+\subsection{CHGNet 精度诊断：接口一致性与物理收敛分开}
+缩小单精度 CHGNet 位移后，部分频差再次增大。原生计算在同一结构重复五次存在约 $6.2\times10^{-6}$ eV/\AA{} 的最大力范围；确定性运算消除这一重复波动，但不自动消除单精度舍入误差。
+
+最初简化的单精度力接口未达到预设 $2\times10^{-6}$ eV/\AA{} 的一致性门槛，该失败保留，单精度对照继续使用原生接口。双精度接口在两种材料、两种尺寸的四组实际结构上，与原生完整求导分支的最大差异为 $4.70\times10^{-14}$ eV/\AA，方向能量差分误差小于 $4.0\times10^{-8}$ eV/\AA。320 原子 SrMnO$_3$ 案例的峰值显存约从 11.68 GB 降到 1.93 GB。
+
+双精度接口只输出力，内部能量诊断省略坐标无关的组成参考常数；这不改变坐标导数，但不能将该诊断值称为完整总能量。另登记 32 组小超胞实验，比较原生单精度默认/确定性计算、双精度一阶导数，以及最小位移的原生双精度频谱对照。快照时仅完成 \PrecisionCases{} 组，尚不足以得出最终精度归因或大超胞稳定性结论。
+
+\section{动力学：积分检查与有限温度采样}
+\subsection{NVE 时间步验证}
+三种材料与 20 个固定模型分别完成 0.5、1、2 fs 的 2 ps NVE 检查，共 180 组。从同一位置和动量开始比较时间步。初始动量按 1000 K、$3N-3$ 自由度生成，去除总动量；运行中不控温，故这不是 1000 K 平衡系综。
+
+全部通过能量范围与漂移门槛，按预登记规则选择 1 fs。1 fs 下最差能量范围为 0.12893 meV/atom，最差线性漂移为 0.02620 meV/atom/ps。通过该检查支持后续积分步长选择，不证明模型对高温物性的预测准确。
+
+\subsection{升降温 NPT 协议}
+采用全晶胞 MTK NPT\cite{mtk,ase}，外压零，控温/控压时间分别为 100/1000 fs，各三节链，不约束晶格对称性。Sr/La 的温度网格为 300、600、900、1200 K，黑相 CsPbI$_3$ 为 300、450、600、750 K，随后沿同一网格降温；不预设必经的晶体相序列。
+
+初始每温度停留 5 ps，排除前 2 ps；另登记 10 ps 停留时间比较。小/大超胞为实际弛豫晶胞的 $2^3/4^3$ 重复，均容纳 M/R 倾斜模式。初始面板覆盖全部 20 个模型；冻结基线和 E/F/S、仅标量、融合的三个训练种子另补两个速度种子。尺寸与停留对照固定两个冻结基线及 E/F/S、标量、融合 seed17，未依据 MD 结果挑选有利模型。
+
+换温时保留位置、动量和晶胞，重置控温/控压链和晶胞动量，不重缩放原子速度。每段内部保存全部 MTK 演化变量和逐块哈希以续算。ASE 使用 $3N$ 控温约定，同时保存 $3N$ 与 $3N-3$ 两种温度；扩展能量仅在同一恒温段内比较。实际轨迹另独立重算动能、温度、含动能应力、扩展能量和温度交界的精确状态连续性。
+
+\input{npt_initial.tex}
+\fig{npt_initial_300K.png}{1}{冻结 MACE、速度种子 37 的首个 300 K 温度段。灰色区间从统计中排除。局域转角大小不是晶体相标签；图中的有效样本数已考虑时间相关。}
+
+\subsection{角度、相关性与采样充分性}
+每帧使用周期 BX$_6$ 邻域、固定 B 格点标签和共同几何定义提取转角、$Q_2/Q_3$ 及 M/R 序参量。配位或局域几何不满足质量条件的帧仍保留，M/R 与空间统计标明有效性，不能通过重新标号消除无序。
+
+时间统计使用初始正的单调成对自相关估计，有效样本数不得简单等于帧数；块长度至少 0.5 ps 且不少于五个积分自相关时间，至少四个完整块才给出相应区间。首段 CsPbI$_3$ 的 150 个生产帧仅相当于约 9.5 个独立局域转角样本。登记的加倍停留比较已完成首个 300 K 段：10 ps 总时长排除前 4 ps 后，300 个生产帧约相当于 12.9 个有效转角样本，仍未达到预设的 20 个门槛。该结果仅对应冻结 MACE、速度种子 37 和小超胞，不能代表全部模型或全部温度。
+
+空间诊断同时报告连通的实空间相关和结构因子。有限 q 长度采用
+\begin{equation}
+ S(q)=\frac{1}{N_B}\left\langle\left|\sum_i\delta f_i e^{-iq\cdot r_i}\right|^2\right\rangle,
+ \qquad \xi(q)=\frac{\sqrt{S(0)/S(q)-1}}{|q|}.
+\end{equation}
+后式假设 Lorentzian 形式，只是有限 q 诊断；负比值或零分母不填为零长度。若估计值达到箱长四分之一则标记尺寸风险。完整的大小超胞、时长、速度种子和升降温比较尚未完成，所以不据首段轨迹或一次结构变化给出 $T_c$。
+
+\section{独立 DFT 与尚未完成的对照}
+Quantum ESPRESSO 7.5 和 SSSP 1.3.0 赝势固定在项目目录，逐文件校验。Sr 使用 PBEsol、Mn-3d $U_{\rm eff}=3$ eV、G-AFM 初态；La 使用 PBE、$U_{\rm eff}=3.5$ eV、沿 z 的 A-AFM 初态；Cs 使用 PBE 非自旋极化且不含 SOC。氧化物采用 ortho-atomic Dudarev 投影和 0.05 eV Gaussian 展宽。这些不是与 MPtrj 或 VASP 不同投影定义完全等价的参考条件。
+
+三种体系各用立方和耦合畸变两个哨兵结构检查三档截断能及额外 k 网格，共登记 30 个单点。Sr/La 截断为 65/780、80/960、95/1140 Ry；Cs 为 40/320、60/480、80/640 Ry。先比较 $2^3$ k 网格，再在最高截断比较 $3^3$、$4^3$。电子收敛阈值为 $10^{-9}$ Ry。必须同时检查绝对/相对能量、力和应力，单次 SCF 收敛不等于基组和 k 网格收敛。
+
+Sr 立方哨兵的最终 Mn-3d 投影磁矩约为 $\pm2.8053\,\mu_B$，G-AFM 符号及零净磁矩已核对。这是投影相关量，不能直接与另一程序的原子球积分比较。两次计算确实达到程序内部时限后干净退出，保留原输出并校验复制电子检查点，按相同物理设置与并行布局续算；没有因观察等待超时而重启。
+
+完整的独立畸变网格、同参考条件的声子频率与本征矢对照，以及足够的有限温度独立参照仍待完成。当前已取得的不同公开数据不能替代这些匹配对照。
+
+\section{阶段判断与下一步验收}
+\begin{enumerate}
+\item 当前损失、数据和预算下没有稳定的融合泛化增益。需补充验证集限定的辅助权重比较，保留既有主实验和测试结果，不把事后补充实验包装为原先的盲测。
+\item 归因已达到可复核的数值一致性；其相对距离排序的优势及物理键能含义未建立。应扩展独立几何和与 DFT 畸变响应的对应检验。
+\item LaMnO$_3$ 的局部键长畸变改善在仅标量对照中几乎同样出现，不能将其解释为磁矩监督发现的新机制。
+\item 声子必须先区分有限位移误差、浮点误差、尺寸误差和真实软模。新精度实现有单独身份及验证，原始单精度失败不覆盖为通过。
+\item NPT 运行完成、短期温度稳定和空间对称性变化均不足以证明相变。待统计、尺寸、时间、初始种子和独立物理参照齐备后才能形成最终判断。
+\end{enumerate}
+最终验收仍须包括完整匹配物理对照、采样充分性、全部原始文件与配置校验，以及更新后的中文 LaTeX 报告。本报告明确保留这些未完成项。
+
+\appendix
+\section{复现与证据文件}
+训练与计算根目录为 \path{/GenSIvePFS/users/yzhding/srt}，每个进程显式限制为一张 GPU，不超过用户规定的两卡上限。环境版本如下：
+\input{versions.tex}
+本地报告目录包含 \path{main.tex}、自动生成数值表、\path{figures/} 及证据文件摘要。使用随 TeX Live 提供的 Fandol 字体，不依赖特定 Windows 字体。在该目录执行下列命令，直至目录和交叉引用稳定（首次通常需三次）：
+\begin{quote}\ttfamily
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+\end{quote}
+
+远端主要证据入口如下。哈希和报告生成所用数据副本记录在本地 \path{report_manifest.json} 中。
+\begin{itemize}
+\item \path{results/bounded_training_20261116/}：训练配置选择、逐轮日志和权重。
+\item \path{results/bounded_evidence_20261116/}：测试、外部评测、归因、结构与声子汇总。
+\item \path{results/structural_relaxation_20261116/}：两起点弛豫及重载核验。
+\item \path{results/equilibrium_phonon_convergence_followup_20261117/}：原声子失败项的独立细化。
+\item \path{results/chgnet_phonon_precision_diagnostic_20261117/}：精度与确定性诊断；与主协议分开保存。
+\item \path{results/npt_heating_cooling_20261117/}：登记温程、状态检查点和原始轨迹。
+\item \path{results/npt_observables_20261117/}：几何、自相关和空间统计。
+\item \path{results/qe_distortion_convergence_continuation_20261117/}：独立 DFT 输入、输出和续算核验。
+\end{itemize}
+
+\begin{thebibliography}{12}
+\bibitem{mace} Batatia et al. MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields. NeurIPS, 2022. \href{https://proceedings.neurips.cc/paper_files/paper/2022/hash/4a36c3c51af11ed9f34615b81edb5bbc-Abstract-Conference.html}{官方论文页}；\href{https://github.com/ACEsuit/mace}{官方代码}。
+\bibitem{chgnet} CHGNet 官方代码与预训练模型说明。\href{https://github.com/CederGroupHub/chgnet}{CederGroupHub/chgnet}；原论文 DOI：\href{https://doi.org/10.1038/s42256-023-00716-3}{10.1038/s42256-023-00716-3}。
+\bibitem{ig} Sundararajan, Taly and Yan. Axiomatic Attribution for Deep Networks. ICML, 2017. \href{https://proceedings.mlr.press/v70/sundararajan17a.html}{PMLR 70:3319--3328}。
+\bibitem{csdata} CsPbI$_3$ 公开结构、力与应力数据。\href{https://zenodo.org/records/8014365}{Zenodo 8014365}；关联论文 DOI：\href{https://doi.org/10.1021/acs.jpcc.3c01542}{10.1021/acs.jpcc.3c01542}。
+\bibitem{ladata} LaMnO$_3$ 多参考条件机器学习力场数据。\href{https://doi.org/10.4121/428049a0-cb40-43d4-bf58-4276ede13402.v3}{4TU.ResearchData，版本 3}。
+\bibitem{srdata} SrMnO$_3$ 声子、热膨胀与相关第一性原理输入输出。\href{https://archive.materialscloud.org/record/2019.0054/v1}{Materials Cloud 2019.0054/v1}。
+\bibitem{phonondata} CsPbI$_3$ 公开声子数据。\href{https://mdr.nims.go.jp/datasets/89f94646-124f-410f-a5c3-b51ee3e8fa3c?locale=en}{NIMS Materials Data Repository，89f94646}。
+\bibitem{mtk} Martyna, Tobias and Klein. Constant pressure molecular dynamics algorithms. J. Chem. Phys. 101, 4177, 1994. \href{https://doi.org/10.1063/1.467468}{DOI: 10.1063/1.467468}。
+\bibitem{ase} ASE MTK NPT 与 Nose--Hoover chain 实现。\href{https://docs.ase-lib.org/_modules/ase/md/nose_hoover_chain.html}{官方源码文档}；本实验以安装的 ASE 3.29.0 源码及其哈希为执行依据。
+\end{thebibliography}
+\end{document}

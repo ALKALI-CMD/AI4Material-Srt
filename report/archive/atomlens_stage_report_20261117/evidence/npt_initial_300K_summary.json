@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "system": "SrMnO3",
+      "model": "frozen_mace",
+      "velocity_seed": 37,
+      "mean_temperature_K": 300.06233979049847,
+      "extended_energy_range_meV_per_atom": 0.02811910123323713,
+      "rotation_effective_samples": 27.25288483217492,
+      "preliminary_sampling_checks": true,
+      "failed_sampling_checks": [],
+      "source_completion_sha256": "1ad7c374a1170e7c2af80fc2f7466607140a7e5d01ec8859a7062afbebf56e7f",
+      "geometry_completion_sha256": "7f1a11d2ce43eea496d125e98e2a63f31ef03d49d7c1986b488d609b49a0547b"
+    },
+    {
+      "system": "LaMnO3",
+      "model": "frozen_mace",
+      "velocity_seed": 37,
+      "mean_temperature_K": 302.1621404885549,
+      "extended_energy_range_meV_per_atom": 0.03942508342191786,
+      "rotation_effective_samples": 61.79527518639697,
+      "preliminary_sampling_checks": true,
+      "failed_sampling_checks": [],
+      "source_completion_sha256": "06ebc757fbbeceab1ced4ce937bfeaf70865408e5133c58d61cfc66660dd3c28",
+      "geometry_completion_sha256": "0d1b0dc05d1b7742c55baa49d5bbafc10a903d4dc7328c10db1bb551a7a706de"
+    },
+    {
+      "system": "CsPbI3_black",
+      "model": "frozen_mace",
+      "velocity_seed": 37,
+      "mean_temperature_K": 297.4984941745372,
+      "extended_energy_range_meV_per_atom": 0.001158113824395457,
+      "rotation_effective_samples": 9.495367893984112,
+      "preliminary_sampling_checks": false,
+      "failed_sampling_checks": [
+        "mean_rotation_magnitude_degrees_effective_samples"
+      ],
+      "source_completion_sha256": "00b0fd2a1fde687b68163efbebbe5ad2b1e82d3145faadf4a39a3c823681d734",
+      "geometry_completion_sha256": "d59931047f452814fb67833b8fcde3208ba4bd1bc2191e62617f76334cce0f95"
+    }
+  ],
+  "created_at_utc": "2026-11-17T03:45:38.396732+00:00",
+  "protocol_sha256": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+  "independent_audit_sha256": "2d630dbee881c454a355e014f343d0d20f76960cf2ec32686fe7c180aeeff90b",
+  "interpretation": "First frozen-MACE plateau only. Means are descriptive, sampling checks are preliminary, and no phase-transition or Tc claim is made."
+}

@@ -1,0 +1,1 @@
+../dft/diag_qe_mpi_pools_v2.py

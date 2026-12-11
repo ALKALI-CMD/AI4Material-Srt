@@ -1,0 +1,1 @@
+../phonons/validate_lamno3_softmode_energy.py

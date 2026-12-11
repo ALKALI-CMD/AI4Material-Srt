@@ -1,0 +1,19 @@
+{
+  "at_utc": "2026-11-19T06:57:42.386253+00:00",
+  "package_sha256": "ee9041527eff296cf5a791c918fda4b9997b805fa5249675fb19f6cd731208c7",
+  "package_bytes": 1166853,
+  "members": 41,
+  "recursively_verified_archives": [
+    {
+      "sha256": "ee9041527eff296cf5a791c918fda4b9997b805fa5249675fb19f6cd731208c7",
+      "members": 41,
+      "bytes": 1166853
+    },
+    {
+      "sha256": "d40e48448ead011a61dac91e946b31e0d2fcc7471ac467dc50625a6d34c30f13",
+      "members": 99,
+      "bytes": 309680
+    }
+  ],
+  "total_verified_archive_members": 140
+}

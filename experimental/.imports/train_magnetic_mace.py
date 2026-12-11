@@ -1,0 +1,1 @@
+../training/train_magnetic_mace.py

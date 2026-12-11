@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "all_comparison_scientific_fields_identical": true,
+  "ignored_fields": [
+    "at_utc"
+  ],
+  "entire_sampling_diagnosis_identical": true,
+  "source_archive_sha256": "164c4244ac3d9e26d4d20070e7f8f14be728a79956b36ea22181f8fac63854c0",
+  "all_15_original_groups_replayed": true,
+  "retained_pending_groups": 48,
+  "statistical_flags_recomputed": 2730,
+  "preliminary_check_flags_recomputed": 2100,
+  "independent_comparison_scalar_checks": 3854
+}

@@ -1,0 +1,45 @@
+{
+  "at_utc": "2026-11-18T20:59:49.440407+00:00",
+  "package_sha256": "99538d41913b353cfcd48973dfc0b0dedac89072c735c9d0bc9b491fd1de20a0",
+  "package_bytes": 60047066,
+  "members": 11,
+  "recursively_verified_archives": [
+    {
+      "sha256": "99538d41913b353cfcd48973dfc0b0dedac89072c735c9d0bc9b491fd1de20a0",
+      "members": 11,
+      "bytes": 60047066
+    },
+    {
+      "sha256": "d709c48a20bd7042ccbefe736178c30e25b38e146458dc27f6e024283319c9f9",
+      "members": 42,
+      "bytes": 1252839
+    },
+    {
+      "sha256": "c5d07ca831bedcdfb2dd77be2893652a8d402941635b04d577a2a76fd8b49161",
+      "members": 43,
+      "bytes": 23125817
+    },
+    {
+      "sha256": "c6511618c841ce13191a63b51c9751638cb125d3850577fbb8f5991f59dd91e4",
+      "members": 680,
+      "bytes": 20243068
+    },
+    {
+      "sha256": "2fd41dfcf082d169762ff4d3c26443d6e83f010c97acff20c5619b95ecb046bc",
+      "members": 53,
+      "bytes": 525923
+    },
+    {
+      "sha256": "a78ea8126cb91560c8aecae7ec7d8572b9db992461d21ff8c0cb92ec4623ee9c",
+      "members": 43,
+      "bytes": 33571062
+    },
+    {
+      "sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+      "members": 1361,
+      "bytes": 31070969
+    }
+  ],
+  "total_verified_archive_members": 2233,
+  "pdf_sha256": "ce6891a36ff62acfdbc17f275d9dba876374e9894e7d5a34c8f87d88d556140a"
+}

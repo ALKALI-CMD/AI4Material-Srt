@@ -1,0 +1,1 @@
+../phonons/verify_qe_phonon_input_precheck.py

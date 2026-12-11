@@ -1,0 +1,14 @@
+{
+  "all_scientific_fields_equal": true,
+  "excluded_fields": [
+    "at_utc"
+  ],
+  "independently_checked_groups": 14,
+  "compared_unique_stages": 259,
+  "independent_scalar_checks": 3577,
+  "selected_groups": 5,
+  "selected_stages": 105,
+  "archive_sha256": "5625e836c7e501fe755488e8571afe37efffb6bc75a943c34c5ff577aac67596",
+  "local_verified_sha256": "e985416514f4d36b18fc9196870856ec595ce13e6c808d45015b89d6f1a246c4",
+  "remote_verified_sha256": "01eed76026f1c673c36dcc33ee53bdd046ccbdcbc35585e778ac58943694b5b3"
+}

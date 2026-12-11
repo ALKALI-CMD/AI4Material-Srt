@@ -1,0 +1,1 @@
+../dft/run_qe_smoke_direct.py

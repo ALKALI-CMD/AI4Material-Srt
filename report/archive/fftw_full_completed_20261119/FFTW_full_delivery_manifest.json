@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-11-18T23:13:14.834862+00:00",
+  "remote_directory": "reports/fftw_full_completed_20261119",
+  "files": {
+    "FFTW_full_verified.json": {
+      "local_path": "D:\\26autumn\\srt\\releases\\numerical_runtime_20261118\\FFTW_full_verified.json",
+      "bytes": 47930,
+      "sha256": "5e0696c1ea143c08b660cf39ed560f912ebad0637a22cfac7fe65daa524384fd"
+    },
+    "FFTW_full_completed.json": {
+      "local_path": "D:\\26autumn\\srt\\releases\\numerical_runtime_20261118\\FFTW_full_completed.json",
+      "bytes": 3692,
+      "sha256": "e907afe0e6381daac5b04479a35218f9eb339be54ff9aaa1894bb8b38205fbe9"
+    },
+    "FFTW_full_audit_completed.json": {
+      "local_path": "D:\\26autumn\\srt\\releases\\numerical_runtime_20261118\\FFTW_full_audit_completed.json",
+      "bytes": 49391,
+      "sha256": "eb65326f9e391bbcd818f57363d02cde842ddcf9015d30ca1f1cb4a532c31e5b"
+    },
+    "FFTW_full_terminal_verified.json": {
+      "local_path": "D:\\26autumn\\srt\\releases\\numerical_runtime_20261118\\FFTW_full_terminal_verified.json",
+      "bytes": 1030,
+      "sha256": "490f241688ee2f678fae5c79a317f9429edbad973ef9e6fec6eaa4f1c01930ca"
+    },
+    "固定FFTW完整结果说明.txt": {
+      "local_path": "D:\\26autumn\\srt\\releases\\numerical_runtime_20261118\\固定FFTW完整结果说明.txt",
+      "bytes": 3544,
+      "sha256": "1f0bcae4b4eb744cae54ae2978ad258ea663854c63f4904f6d12fba8336a15d7"
+    },
+    "stress_repeatability.png": {
+      "local_path": "D:\\26autumn\\srt\\output\\figures\\fftw_full_comparison_20261119\\stress_repeatability.png",
+      "bytes": 137223,
+      "sha256": "b3c21adc51f125f88960120e0027b4713d93047040e346c0cf3ecd707e308758"
+    },
+    "stress_repeatability.pdf": {
+      "local_path": "D:\\26autumn\\srt\\output\\figures\\fftw_full_comparison_20261119\\stress_repeatability.pdf",
+      "bytes": 25141,
+      "sha256": "d434937d3eefbe331ad2ca5432f52b3cde6af6bbb4ed9cf8dabfa5a5819a660e"
+    },
+    "source_data.json": {
+      "local_path": "D:\\26autumn\\srt\\output\\figures\\fftw_full_comparison_20261119\\source_data.json",
+      "bytes": 1928,
+      "sha256": "b50ccd46f98a52f299313cd7c61ede08dc11f03533c6c2b36a0f1a596160a16f"
+    }
+  },
+  "figure_visually_checked": true
+}

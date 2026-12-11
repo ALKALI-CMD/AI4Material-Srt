@@ -1,0 +1,24 @@
+{
+  "phase": "forces",
+  "pid": 4064716,
+  "identity": {
+    "system": "LaMnO3",
+    "name": "chgnet_efsm_seed29",
+    "chosen_case": "LaMnO3__chgnet_efsm_seed29__published",
+    "structure_sha256": "45913bb9e8b82ed124926db35f07d0e1b07ea53d6965f4ee5264a2dea2c21a9b",
+    "run": {
+      "variant": "chgnet_efsm",
+      "seed": 29,
+      "learning_rate": 1e-05,
+      "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+      "best_epoch": 0,
+      "retained_initialization": true,
+      "score": 0.06292806810313296,
+      "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+    }
+  },
+  "case": "sc4_d00125",
+  "done": 37,
+  "total": 240,
+  "elapsed_seconds": 170.06794428825378
+}

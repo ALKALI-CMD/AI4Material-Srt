@@ -1,0 +1,1 @@
+../dft/plot_qe_parallel_memory.py

@@ -1,0 +1,2630 @@
+{
+  "runs": [
+    {
+      "variant": "efs",
+      "seed": 17,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031861,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208116,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.1989579489669321,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390671,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.451978639971128e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738616,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913346,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280246,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772337,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 146.55232286453247,
+      "cuda_peak_bytes": 459900416,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "dcc7d98ba17497a84ccc4c2856c8efa2012b88c76b64288bef30bfc7c5acbaff",
+      "output": "results/learning_curve_20261116/group25_efs_seed17"
+    },
+    {
+      "variant": "efs",
+      "seed": 29,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031809,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.028336314322081165,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693222,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390671,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.9421761423418124e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738623,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913346,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280463,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772465,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 146.46861028671265,
+      "cuda_peak_bytes": 459900416,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "bb76263ae3fe521df94bb60575ac1402c1486b2111da39048af4ddbc873e697b",
+      "output": "results/learning_curve_20261116/group25_efs_seed29"
+    },
+    {
+      "variant": "efs",
+      "seed": 43,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031914,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208116,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.1989579489669331,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390671,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.0370454856088256e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738644,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00843810159191342,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280103,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772426,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 147.09707021713257,
+      "cuda_peak_bytes": 458040832,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "7e8291ca84c51aa0d6991e774bedc5b383101d147dffdaa7b5dbfa954e127f0c",
+      "output": "results/learning_curve_20261116/group25_efs_seed43"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 17,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031914,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208117,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.1989579489669322,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390583,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.6686259862865968e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738654,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913494,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280415,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772415,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 148.4271686077118,
+      "cuda_peak_bytes": 460103680,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "d52f6ddd7c33b1f72afa2fb8b5c5c0eda144ddbabd7c3deb3fc028e420cd00b2",
+      "output": "results/learning_curve_20261116/group25_auxiliary_seed17"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 29,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031861,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.028336314322081155,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693206,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390671,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.9353650915572844e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738662,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00843810159191342,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448279986,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4753769919177225,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 155.71880984306335,
+      "cuda_peak_bytes": 460103680,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "1fcf9302b874965bea8c83f91312c6edc027d1bd8c489363d0ebbd5070de8172",
+      "output": "results/learning_curve_20261116/group25_auxiliary_seed29"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 43,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031861,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208117,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693253,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390583,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.3318525105363386e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.0916195647073861,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913346,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280164,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4753769919177233,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 153.1187460422516,
+      "cuda_peak_bytes": 458244096,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "f4a2dbbd5de30d11b6da7ba949d39d004aff0914349e5399dc7ce5d7ff4031c2",
+      "output": "results/learning_curve_20261116/group25_auxiliary_seed43"
+    },
+    {
+      "variant": "fusion",
+      "seed": 17,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031809,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.028336314322081165,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693222,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 1.2107878146716597,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390494,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 1.8395187099917998e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738625,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.7391802433016925,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00843810159191342,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021835063448280507,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4753769919177245,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 1.056580289638757,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 151.3114631175995,
+      "cuda_peak_bytes": 460501504,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "189a6ec4b1ef54c3bfebe918b1abd0d6fbda6e18a18e8c87fc1c9dd61a3fa9ea",
+      "output": "results/learning_curve_20261116/group25_fusion_seed17"
+    },
+    {
+      "variant": "fusion",
+      "seed": 29,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031809,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208116,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693245,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 1.1560891286144432,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390583,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 4.35528140611206e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738632,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.6624981115350419,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913494,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002183506344828047,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772403,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.997567242219107,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 151.35632419586182,
+      "cuda_peak_bytes": 460501504,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "2c6a2debcf731b7e2c8e94278c0dad8b5404a75bed33540ee0f524ab5e4db65b",
+      "output": "results/learning_curve_20261116/group25_fusion_seed29"
+    },
+    {
+      "variant": "fusion",
+      "seed": 43,
+      "training_structures": 79,
+      "optimizer_updates": 1580,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031914,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.028336314322081193,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693247,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 1.1991862311212989,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00988166365539076,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 6.053887500671059e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738622,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.724408515031961,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913346,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002183506344828019,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.47537699191772403,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 1.0523137172372337,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 152.3978316783905,
+      "cuda_peak_bytes": 458641920,
+      "scales": {
+        "energy": 0.12461436180720786,
+        "forces": 0.13679500607653003,
+        "stress": 3.8383752156115176,
+        "magnetic": 1.4836733500597155
+      },
+      "checkpoint_sha256": "edf3e49129e39eff92ff31d1e8efc0b3b06d16600fcc292c188e187e3b18c234",
+      "output": "results/learning_curve_20261116/group25_fusion_seed43"
+    },
+    {
+      "variant": "efs",
+      "seed": 17,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 0,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004435084342031861,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02833631432208118,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19895794896693217,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009881663655390583,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.3285446572595058e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09161956470738619,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008438101591913494,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002183506344828025,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4753769919177231,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 222.156884431839,
+      "cuda_peak_bytes": 462585344,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "ffa70844e07179dca24d9344f01baad94f223fb1bdb1bd849763bf6d3ba2dab0",
+      "output": "results/learning_curve_20261116/group50_efs_seed17"
+    },
+    {
+      "variant": "efs",
+      "seed": 29,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 9,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.006446167743609073,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.027967218586168924,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.2705268463759585,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.011343392027270393,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.397907973299102e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.1031805160289764,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0099132004242967,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021068021269377937,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3887458176238879,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 232.24026012420654,
+      "cuda_peak_bytes": 458145280,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "91d72f489897776b5257ae72d8c0eab0745695370a35c4e95e3fb1ced836686c",
+      "output": "results/learning_curve_20261116/group50_efs_seed29"
+    },
+    {
+      "variant": "efs",
+      "seed": 43,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 1,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.008286212596003118,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.027774688979210763,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.2176830679031854,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009127314623679616,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.7563229554934025e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.10874744253288686,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0055428070600590145,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0020877351966398353,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3872781229691549,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 220.62146258354187,
+      "cuda_peak_bytes": 460512768,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "d1ca548e99e788c56beed0e11472b2a3b147c24fb498ced535fcd03c9eb1fb12",
+      "output": "results/learning_curve_20261116/group50_efs_seed43"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 17,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 11,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009779531189550786,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.027658564888315352,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.24972438697306423,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010917543406139884,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 1.828551832225802e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08567293700605885,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.014814257292919741,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002183563229911634,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3771857628758117,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 233.62285709381104,
+      "cuda_peak_bytes": 462788608,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "f7fc53cd9806bbad399d8a95468ba54f7eb9da08e66a1eb4f7a00ac1df9bbe2f",
+      "output": "results/learning_curve_20261116/group50_auxiliary_seed17"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 29,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 15,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005937902522421702,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.025667801162990916,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.28749323758338585,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0133986584966852,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 5.1473960964251016e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08260924127060341,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007078909307889643,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0023756872482283936,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.40806729867218433,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 231.05913496017456,
+      "cuda_peak_bytes": 458348544,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "07156afdde03bdfe4ef8934cdaff38829a26353a1ff8326f15ae2b6b9ac68063",
+      "output": "results/learning_curve_20261116/group50_auxiliary_seed29"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 43,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 17,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005872335922607686,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.026525829078351916,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.25112420696264875,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007805468121838022,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.4819623146168863e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08912346339509244,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0053030346940379225,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002541447682348511,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4127050117848347,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 223.21364068984985,
+      "cuda_peak_bytes": 460716032,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "c308beec2d92085bf27d0711261a35991587278c825d14746fe88235aa02d7d5",
+      "output": "results/learning_curve_20261116/group50_auxiliary_seed43"
+    },
+    {
+      "variant": "fusion",
+      "seed": 17,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 11,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0097682881604652,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02765831435502697,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.24978227467803768,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.14256144022636855,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010907414122539372,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.6073080891874717e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08531759937706238,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.31259305287618355,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.014777898178426119,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0021861732883347966,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3772924321940398,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.1816544072435787,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 222.51689434051514,
+      "cuda_peak_bytes": 463186432,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "cd5c23927363c041bc88c3cc86d710e136c2b13558a9e4998f90f20c8bda1337",
+      "output": "results/learning_curve_20261116/group50_fusion_seed17"
+    },
+    {
+      "variant": "fusion",
+      "seed": 29,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 15,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005935226423295379,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.025673862393369856,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.2870269811788107,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.08014518153642157,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.013328576886977483,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.8050770266935444e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08225303065411334,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.22869542748570815,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007137616918597193,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0023772434448511106,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.40795469038077004,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.08224565283624106,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 226.0830044746399,
+      "cuda_peak_bytes": 458746368,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "5991dadaa9e5532570d14cba09ae8e0b235c9c73b854264bbc9609f99059b793",
+      "output": "results/learning_curve_20261116/group50_fusion_seed29"
+    },
+    {
+      "variant": "fusion",
+      "seed": 43,
+      "training_structures": 147,
+      "optimizer_updates": 2940,
+      "best_epoch": 17,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005852603715262587,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.026518609770885042,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.25129577107626594,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.06514469263039513,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0077900291733571155,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.1502697903105465e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08879466459640577,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.18964578592005413,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005347664617162924,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0025448449466007584,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.41322516064749926,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.06726889535649748,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 212.7280354499817,
+      "cuda_peak_bytes": 461113856,
+      "scales": {
+        "energy": 0.13647760440427795,
+        "forces": 0.11367243492343104,
+        "stress": 2.8902646353325196,
+        "magnetic": 1.5164943162978344
+      },
+      "checkpoint_sha256": "40c58ab153452f820eef880d818eba49c4a4df21ebe3591754aebb2d308a56d3",
+      "output": "results/learning_curve_20261116/group50_fusion_seed43"
+    },
+    {
+      "variant": "efs",
+      "seed": 17,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 3,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00555523858159724,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.027954555839843218,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19233681203960148,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009207571267775095,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.624922024524024e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.1032590462394426,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010214621871231863,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002127612419505233,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.39599561072689315,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 314.0105330944061,
+      "cuda_peak_bytes": 460840448,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "358b31c38e3498d03347bdd3f36870b6b410b262a3b011a2d997c49ab406bec8",
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed17"
+    },
+    {
+      "variant": "efs",
+      "seed": 29,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 19,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.009254318494457112,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02533545775910091,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.24482728392117342,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010201789013564255,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.272708163847073e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08069495422954008,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010070216187361961,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002375572759394636,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.4020862023770226,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 313.55713844299316,
+      "cuda_peak_bytes": 459177472,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "33fde00bf4131c3e00b80b68371cc5e14720890d11990ad5d8ba0fa11a85fa65",
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed29"
+    },
+    {
+      "variant": "efs",
+      "seed": 43,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 6,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0040573153207452564,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0260865170845442,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.23174473834304324,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.012085362865628824,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.806734730289689e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.11326435561812283,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0058762789901594115,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002060456688462497,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3882935176118576,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 313.3170738220215,
+      "cuda_peak_bytes": 461422080,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "ade063a9aa96964265d4f9e8ea02a7f8f22efa192cd5fe64aeba8ae3d64ea631",
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed43"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 17,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 9,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0036076428656316895,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.027609619136505545,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.21793969185186876,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007613204633993132,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 3.0077496458401466e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08758951912652443,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.00487366780803485,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002275878141066502,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3847543973363928,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 318.1957507133484,
+      "cuda_peak_bytes": 461043712,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "bfdab6abbaae839c58fba11029965663dde1795474569a76325733fe8f49cd57",
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed17"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 29,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 20,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005250073885543608,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.024180099302521664,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.202231855968171,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010289588667848371,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 4.060937512156528e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09305429164965387,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.006119273808989467,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002407509288231364,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.39413205507989185,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 320.5984387397766,
+      "cuda_peak_bytes": 459380736,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "5bad167d1a97b708ea3cd43292b3974ee0f5a4e24fc317a30c389380f4cfc06f",
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed29"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 43,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 9,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010864684579967691,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.024136067655466754,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19844236759716696,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010796587556588744,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 4.2619993663929455e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09811579765910552,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007510867837449586,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0022662310701876895,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.37361443362885227,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": null,
+            "labeled_structures": 0
+          }
+        }
+      },
+      "cumulative_training_seconds": 322.5734660625458,
+      "cuda_peak_bytes": 461625344,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "8a2aa9a6fda6b7c54bcaa93ad274b3d580331797a7c92ee1af8419fa635c01ac",
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed43"
+    },
+    {
+      "variant": "fusion",
+      "seed": 17,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 9,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0035997097563607813,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02763546766338617,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.21809998995832675,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.06534251276497567,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0075304392749643515,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.0408340633279852e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.08622212334456703,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.28602450735447493,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.004947126798740579,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0022809842145733662,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.38445802114051847,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.08289475354800517,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 321.3747000694275,
+      "cuda_peak_bytes": 461441536,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "63918752ac040f556dc897d50dc4390cce8212bd4492aca224dad57c84fdfd42",
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed17"
+    },
+    {
+      "variant": "fusion",
+      "seed": 29,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 20,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.005206916278784616,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.02419293826252636,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.20263351063371196,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.02593684055493673,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010289783658986806,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 6.575052854405239e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09257932614909956,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.11401179013543547,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.0061496550734513695,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.002408879739204733,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.393929500436133,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.09746603133363502,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 315.5848641395569,
+      "cuda_peak_bytes": 459778560,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "ef97d516b923f41640c11edc4890952dfa8ae19c9b058335f0c108bf13b249b4",
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed29"
+    },
+    {
+      "variant": "fusion",
+      "seed": 43,
+      "training_structures": 260,
+      "optimizer_updates": 5200,
+      "best_epoch": 9,
+      "validation": {
+        "LaMnO3": {
+          "n_structures": 34,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010883653425167924,
+            "labeled_structures": 34
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.024149198974017003,
+            "labeled_structures": 34
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.19877932144764365,
+            "labeled_structures": 34
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.0715640104142359,
+            "labeled_structures": 9
+          }
+        },
+        "CsPbI3": {
+          "n_structures": 5,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.010788492379577441,
+            "labeled_structures": 5
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 2.786839256025449e-17,
+            "labeled_structures": 5
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.09688772471524654,
+            "labeled_structures": 5
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.2773487531311962,
+            "labeled_structures": 2
+          }
+        },
+        "SrMnO3": {
+          "n_structures": 12,
+          "energy_eV_per_atom": {
+            "structure_macro_MAE": 0.007554087907070128,
+            "labeled_structures": 12
+          },
+          "forces_eV_per_A": {
+            "structure_macro_MAE": 0.0022718521242287887,
+            "labeled_structures": 12
+          },
+          "stress_GPa": {
+            "structure_macro_MAE": 0.3737185847573592,
+            "labeled_structures": 12
+          },
+          "magnetic_muB": {
+            "structure_macro_MAE": 0.07062118607467975,
+            "labeled_structures": 6
+          }
+        }
+      },
+      "cumulative_training_seconds": 315.4401218891144,
+      "cuda_peak_bytes": 462023168,
+      "scales": {
+        "energy": 0.13158045233580257,
+        "forces": 0.22692003319737047,
+        "stress": 3.4118253996863808,
+        "magnetic": 1.5849767001442008
+      },
+      "checkpoint_sha256": "e3a77b9592797b7121b185cedc95c8b13ee1a69b6b3d3443f58830ec818d72a7",
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed43"
+    }
+  ],
+  "aggregates": {
+    "79": {
+      "efs": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.00843810159191337,
+            "sample_std": 4.206480876464046e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0021835063448280272,
+            "sample_std": 1.8123156316650754e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.47537699191772403,
+            "sample_std": 6.544668208791957e-16,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.004435084342031861,
+            "sample_std": 5.2475982501467294e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.028336314322081165,
+            "sample_std": 2.0030861316495456e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.1989579489669325,
+            "sample_std": 5.476600131522343e-16,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009881663655390671,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 2.8104000893072553e-17,
+            "sample_std": 7.166119270172934e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.09161956470738629,
+            "sample_std": 1.4444459513666497e-16,
+            "n": 3
+          }
+        }
+      },
+      "auxiliary": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.00843810159191342,
+            "sample_std": 7.37274484186889e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.002183506344828019,
+            "sample_std": 2.157244485128049e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.4753769919177233,
+            "sample_std": 8.326672684688674e-16,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.004435084342031878,
+            "sample_std": 3.054706350765557e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.028336314322081165,
+            "sample_std": 8.012344526598183e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.19895794896693228,
+            "sample_std": 2.4249754837652193e-16,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009881663655390612,
+            "sample_std": 5.1078696357063416e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.3119478627934065e-17,
+            "sample_std": 6.336040849432895e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.09161956470738641,
+            "sample_std": 2.8350569014705973e-16,
+            "n": 3
+          }
+        }
+      },
+      "fusion": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.00843810159191342,
+            "sample_std": 7.37274484186889e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.002183506344828039,
+            "sample_std": 1.7363490176197304e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.4753769919177242,
+            "sample_std": 2.5639502485114184e-16,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.0044350843420318435,
+            "sample_std": 6.059335548239876e-17,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.028336314322081172,
+            "sample_std": 1.7114375411007323e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.1989579489669324,
+            "sample_std": 1.3691500328805859e-16,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009881663655390612,
+            "sample_std": 1.3514152785417067e-16,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 4.0828958722583064e-17,
+            "sample_std": 2.1203470200069697e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.09161956470738626,
+            "sample_std": 5.003707553108401e-17,
+            "n": 3
+          }
+        }
+      }
+    },
+    "147": {
+      "efs": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.00796470302542307,
+            "sample_std": 0.002223322781696259,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.002126014556135218,
+            "sample_std": 5.0693848572293085e-05,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.4171336441702553,
+            "sample_std": 0.05044555678674019,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.006389154893881351,
+            "sample_std": 0.0019261970449332233,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.028026073962486953,
+            "sample_std": 0.000285400986210158,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.22905595441535867,
+            "sample_std": 0.03711514084305774,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.010117456768780198,
+            "sample_std": 0.001126698077977364,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.16092519535067e-17,
+            "sample_std": 7.428043786960584e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.10118250775641648,
+            "sample_std": 0.008736994763317234,
+            "n": 3
+          }
+        }
+      },
+      "auxiliary": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009065400431615769,
+            "sample_std": 0.005057217522497136,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.002366899386829513,
+            "sample_std": 0.00017910399271089773,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.39931935777761024,
+            "sample_std": 0.019308006452933058,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.007196589878193392,
+            "sample_std": 0.002237133010840054,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.02661739837655273,
+            "sample_std": 0.0009985358054655066,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.2627806105063663,
+            "sample_std": 0.021413204495980765,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.01070722334155437,
+            "sample_std": 0.0028025203905585098,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.15263674775593e-17,
+            "sample_std": 1.7581339422671786e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.08580188055725158,
+            "sample_std": 0.0032590247469666805,
+            "n": 3
+          }
+        }
+      },
+      "fusion": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009087726571395413,
+            "sample_std": 0.0050084450679273975,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0023694205599288885,
+            "sample_std": 0.00017946375053807793,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.39949076107410303,
+            "sample_std": 0.019404092815916603,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.0071853727663410555,
+            "sample_std": 0.002237251791344301,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.026616928839760624,
+            "sample_std": 0.0009958726708317745,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.26270167564437147,
+            "sample_std": 0.021079920181175462,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.010675340060957989,
+            "sample_std": 0.0027765574857287773,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.1875516353971873e-17,
+            "sample_std": 5.997541653822879e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.08545509820919384,
+            "sample_std": 0.0032729838229612796,
+            "n": 3
+          }
+        }
+      }
+    },
+    "260": {
+      "efs": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.008720372349584412,
+            "sample_std": 0.0024641151613160293,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0021878806224541222,
+            "sample_std": 0.00016597809118960112,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.39545844357192445,
+            "sample_std": 0.006912014877883761,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.006288957465599869,
+            "sample_std": 0.0026750641202500777,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.026458843561162775,
+            "sample_std": 0.0013486619083485725,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.22296961143460603,
+            "sample_std": 0.027323333412706208,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.010498241048989393,
+            "sample_std": 0.0014616203259226249,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 2.9014549728869286e-17,
+            "sample_std": 3.3411923596678047e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.0990727853623685,
+            "sample_std": 0.01668337681049148,
+            "n": 3
+          }
+        }
+      },
+      "auxiliary": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.006167936484824634,
+            "sample_std": 0.0013192733002683147,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.0023165394998285187,
+            "sample_std": 7.892967310003934e-05,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.38416696201504563,
+            "sample_std": 0.010271417024666779,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.0065741337770476626,
+            "sample_std": 0.0038053928257304136,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.02530859536483132,
+            "sample_std": 0.0019928666525492857,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.20620463847240225,
+            "sample_std": 0.010337971942924304,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009566460286143415,
+            "sample_std": 0.0017104583304742521,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.7768955081298734e-17,
+            "sample_std": 6.736434408611889e-18,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.09291986947842794,
+            "sample_std": 0.00526442655248007,
+            "n": 3
+          }
+        }
+      },
+      "fusion": {
+        "SrMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.00621695659308736,
+            "sample_std": 0.0013047829995806554,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.002320572026002296,
+            "sample_std": 7.661290966148126e-05,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.3840353687780036,
+            "sample_std": 0.010112084572840598,
+            "n": 3
+          }
+        },
+        "LaMnO3": {
+          "energy_eV_per_atom": {
+            "mean": 0.006563426486771107,
+            "sample_std": 0.00382675434289524,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 0.025325868299976507,
+            "sample_std": 0.0020002912777734526,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.20650427401322746,
+            "sample_std": 0.010225417584630662,
+            "n": 3
+          }
+        },
+        "CsPbI3": {
+          "energy_eV_per_atom": {
+            "mean": 0.009536238437842867,
+            "sample_std": 0.001754879001057167,
+            "n": 3
+          },
+          "forces_eV_per_A": {
+            "mean": 3.8009087245862245e-17,
+            "sample_std": 2.431262568428155e-17,
+            "n": 3
+          },
+          "stress_GPa": {
+            "mean": 0.09189639140297105,
+            "sample_std": 0.005365497465302019,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "retained_initialization": {
+    "79": {
+      "efs": 3,
+      "auxiliary": 3,
+      "fusion": 3
+    },
+    "147": {
+      "efs": 1,
+      "auxiliary": 0,
+      "fusion": 0
+    },
+    "260": {
+      "efs": 0,
+      "auxiliary": 0,
+      "fusion": 0
+    }
+  },
+  "frozen_mace_validation": {
+    "LaMnO3": {
+      "n_structures": 34,
+      "energy_eV_per_atom": {
+        "structure_macro_MAE": 0.004435084342031809,
+        "labeled_structures": 34
+      },
+      "forces_eV_per_A": {
+        "structure_macro_MAE": 0.028336314322081186,
+        "labeled_structures": 34
+      },
+      "stress_GPa": {
+        "structure_macro_MAE": 0.19895794896693209,
+        "labeled_structures": 34
+      },
+      "magnetic_muB": {
+        "structure_macro_MAE": null,
+        "labeled_structures": 0
+      }
+    },
+    "CsPbI3": {
+      "n_structures": 5,
+      "energy_eV_per_atom": {
+        "structure_macro_MAE": 0.009881663655390583,
+        "labeled_structures": 5
+      },
+      "forces_eV_per_A": {
+        "structure_macro_MAE": 2.6658765945197808e-17,
+        "labeled_structures": 5
+      },
+      "stress_GPa": {
+        "structure_macro_MAE": 0.09161956470738655,
+        "labeled_structures": 5
+      },
+      "magnetic_muB": {
+        "structure_macro_MAE": null,
+        "labeled_structures": 0
+      }
+    },
+    "SrMnO3": {
+      "n_structures": 12,
+      "energy_eV_per_atom": {
+        "structure_macro_MAE": 0.008438101591913272,
+        "labeled_structures": 12
+      },
+      "forces_eV_per_A": {
+        "structure_macro_MAE": 0.002183506344828059,
+        "labeled_structures": 12
+      },
+      "stress_GPa": {
+        "structure_macro_MAE": 0.4753769919177235,
+        "labeled_structures": 12
+      },
+      "magnetic_muB": {
+        "structure_macro_MAE": null,
+        "labeled_structures": 0
+      }
+    }
+  },
+  "source_sha256": {
+    "configs/training/learning_curve_20261116/preregistration.json": "843dcf867e52f3b2b1cdaf582c1ef91bfdfc22e8d314b4f9430c971e2efd54b6",
+    "results/learning_curve_20261116/completed.json": "8c3651ff7e0a2418ffef3943dcf95aa3aea2fffe02fb14115870f9ea450f1364"
+  },
+  "scope": "Same validation set, validation-selected checkpoints, three seeds, nested whole material groups. Physical units only; normalization scales differ by subset. This is not a held-out generalization curve.",
+  "budget": "20 epochs at each size: 1580/2940/5200 updates; data and compute both change",
+  "composition": "CsPbI3 training stays at 18 frames in all sizes; its validation set contains only 5 high-symmetry structures with near-zero forces",
+  "recovery": {
+    "reason": "MACE history omits optimizer_steps; actual last-checkpoint Adam counters verify the registered updates",
+    "original_outcomes_sha256": "e4e77fba8da529dc1edfe951f1762f25ea10e51fe2da6541c11437e4b10ec58a",
+    "finalizer_sha256": "dc6c7eef2e98570224863a9547106df23de1c748cfe5bb4c1c2046bdcbf2a5d8",
+    "training_restarted": false
+  }
+}

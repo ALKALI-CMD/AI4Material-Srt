@@ -1,0 +1,1 @@
+../dft/validate_qe_io_strict_atomic.py

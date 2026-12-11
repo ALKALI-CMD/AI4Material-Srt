@@ -1,0 +1,1 @@
+../training/write_training_stage_note.py

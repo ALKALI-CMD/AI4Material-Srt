@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-11-17T04:46:34.647197+00:00",
+  "pages": 16,
+  "pdf_sha256": "24ede040f0f091de79d21f5e84c37655c0acd77397d78861debabce6cfcd741b",
+  "source_hashes_verified": 14,
+  "generated_hashes_verified": 24,
+  "rendering_dpi": 105,
+  "visual_review": "All 16 pages reviewed as a contact sheet; pages 6, 7, 13, 15 inspected individually at full render size.",
+  "no_overfull_boxes": true,
+  "no_missing_characters": true,
+  "no_unicode_replacement_characters": true,
+  "scope": "Interim report only; ongoing DFT, NPT, precision diagnosis and auxiliary-weight validation are not complete."
+}

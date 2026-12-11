@@ -1,0 +1,38 @@
+{
+  "at_utc": "2026-11-18T23:08:47.105921+00:00",
+  "states": {
+    "CsPbI3_black": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "SrMnO3": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "LaMnO3": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "collector": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "auditor": {
+      "live": false,
+      "reason": "missing_handle"
+    }
+  },
+  "registered_dependencies_unchanged": true,
+  "panel_completed_sha256": "e907afe0e6381daac5b04479a35218f9eb339be54ff9aaa1894bb8b38205fbe9",
+  "audit_completed_sha256": "eb65326f9e391bbcd818f57363d02cde842ddcf9015d30ca1f1cb4a532c31e5b",
+  "archives": {
+    "results/qe_io_fftw_estimate_20261118": {
+      "sha256": "230e49e8f940e4118ed26c2666bfc5df15f2a8fc0b2b75c810a552a84dfe6a78",
+      "files": 98
+    },
+    "results/qe_fftw_full_audit_20261119": {
+      "sha256": "8f7516d1b6459c9ad46450a490de6018988f530b2a3054a5411f99cf0302c606",
+      "files": 70
+    }
+  }
+}

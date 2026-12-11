@@ -1,0 +1,2024 @@
+{
+  "jobs": [
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "frozen_chgnet",
+        "chosen_case": "SrMnO3__frozen_chgnet__published",
+        "run": {
+          "variant": "frozen_chgnet",
+          "seed": null
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__frozen_chgnet__published/final_structure.json",
+        "structure_sha256": "4fc03daceb06252d732dc48a6698af33c0a36bab76ed3d3e542fa872ad21332b",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.21483053477301173,
+          "RMS_THz": 0.014616236850040888,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.051511741109355746,
+          "RMS_THz": 0.0033095656651278525,
+          "passed": false
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.3154327684332845,
+          "RMS_THz": 0.07975820565083565,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "c58a63260cf825084231590642a8c8545fccb608e1097f8dbeb604f227022874"
+    },
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "efs_seed17",
+        "chosen_case": "SrMnO3__efs_seed17__rattled",
+        "run": {
+          "variant": "efs",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/efs_lr1e-04_seed17",
+          "best_epoch": 3,
+          "retained_initialization": false,
+          "score": 0.05731203183108166,
+          "best_checkpoint_sha256": "358b31c38e3498d03347bdd3f36870b6b410b262a3b011a2d997c49ab406bec8"
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__efs_seed17__rattled/final_structure.json",
+        "structure_sha256": "5ed8fec0cd57c234a180952c725c5d824d2e0dd25a86ac1fc67256f9b8b1d646",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc5_d000625",
+          "supercell": [
+            5,
+            5,
+            5
+          ],
+          "distance_A": 0.000625
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc5_d000625",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        0,
+        1
+      ],
+      "final_case": "sc5_d000625",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.0788644912166947,
+          "RMS_THz": 0.011713810603218017,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.007444373400400384,
+          "RMS_THz": 0.0007792052630282312,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.02496984823246673,
+          "RMS_THz": 0.0018107320080130523,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "fcc37cea93290ef81003bc3301c828ec16c9eeb588415a1a90499d02de8dbc56"
+    },
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "magnetic_seed17",
+        "chosen_case": "SrMnO3__magnetic_seed17__rattled",
+        "run": {
+          "variant": "magnetic",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed17",
+          "best_epoch": 3,
+          "retained_initialization": false,
+          "score": 0.05715106080740871,
+          "best_checkpoint_sha256": "706aaf4edf75008a7724824b6f0d1c73177a7f018403a71152458b1b2074e8a4"
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__magnetic_seed17__rattled/final_structure.json",
+        "structure_sha256": "23be126fb705d37ad10e4a2617bf529165c29c7c78f9e84147cb6671736955b6",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc5_d000625",
+          "supercell": [
+            5,
+            5,
+            5
+          ],
+          "distance_A": 0.000625
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc5_d000625",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        0,
+        1
+      ],
+      "final_case": "sc5_d000625",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.08812379534612713,
+          "RMS_THz": 0.011028025011255705,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.0071977593634819925,
+          "RMS_THz": 0.000734670284105199,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.025056335455107992,
+          "RMS_THz": 0.0018091271205376521,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "7d7325efd7e59d003311d98bbde358d4599594c3b59adbe9ccb2304c0a69a440"
+    },
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "chgnet_efsm_seed17",
+        "chosen_case": "SrMnO3__chgnet_efsm_seed17__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 17,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed17",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292814066656581,
+          "best_checkpoint_sha256": "b2efc760133846aac8ada1432104fa6bdeac3f64a8ae1d397e07dda8e0609482"
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__chgnet_efsm_seed17__published/final_structure.json",
+        "structure_sha256": "41380bfb3ff6d235befe8ee1a4d1ef1b51a56373bf6b14ee4ef623fafcb72632",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.21585605628350457,
+          "RMS_THz": 0.014509631426417292,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.051608356941802214,
+          "RMS_THz": 0.0032756610086303478,
+          "passed": false
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.3148277059153841,
+          "RMS_THz": 0.07977281841521061,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "749262a85b609387077abad2f3c211284b32d43d77b0d73060c482827b2b2710"
+    },
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "chgnet_efsm_seed29",
+        "chosen_case": "SrMnO3__chgnet_efsm_seed29__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 29,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292806810313296,
+          "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__chgnet_efsm_seed29__published/final_structure.json",
+        "structure_sha256": "58bdffb0ccb1b3c37873db6e7cf91b9b9bccc4d3f11105a63959c1a54a198c51",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.21450068224541496,
+          "RMS_THz": 0.014571784009929933,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.050470297250361895,
+          "RMS_THz": 0.0033057075290005658,
+          "passed": false
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.3152063231654463,
+          "RMS_THz": 0.0799219599722147,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "1f50090f0a86e320f236460b1dae087acd8f4d3e4ebedb91d4fad72432374089"
+    },
+    {
+      "job": {
+        "system": "SrMnO3",
+        "name": "chgnet_efsm_seed43",
+        "chosen_case": "SrMnO3__chgnet_efsm_seed43__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 43,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed43",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.0629281446721495,
+          "best_checkpoint_sha256": "06412fecfe2cce74f0799c74d08645fa553c4a29be2aba0c94202a17876172d8"
+        },
+        "formula": "SrMnO3",
+        "structure_path": "results/structural_relaxation_20261116/SrMnO3__chgnet_efsm_seed43__published/final_structure.json",
+        "structure_sha256": "d7fb3f2193f2cf3ba104a56d46fd0a5aaa4c6e3f650b57e9a86f37d45da62f78",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.21517612746611814,
+          "RMS_THz": 0.01464154448070973,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.05006868164750511,
+          "RMS_THz": 0.0032865942505621096,
+          "passed": false
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.3158156529998095,
+          "RMS_THz": 0.07978779784446652,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "8b15caa1c846eea04b4ab5bac014f0f53221a30b6c6b8794a803310e691fadce"
+    },
+    {
+      "job": {
+        "system": "LaMnO3",
+        "name": "frozen_chgnet",
+        "chosen_case": "LaMnO3__frozen_chgnet__rattled",
+        "run": {
+          "variant": "frozen_chgnet",
+          "seed": null
+        },
+        "formula": "LaMnO3",
+        "structure_path": "results/structural_relaxation_20261116/LaMnO3__frozen_chgnet__rattled/final_structure.json",
+        "structure_sha256": "0107e3fffa823ad3a2bd4f323208bffa4e3ef978454414d52c7529242e8e5f0c",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.11181695884840082,
+          "RMS_THz": 0.009674827070256475,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.029338491730462546,
+          "RMS_THz": 0.004083604503315013,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.988544254627234,
+          "RMS_THz": 0.23295457724212743,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "4c7c2fe08769c8cc58b61b375474cdb065e5b2e7f3a5db2519b1ffac2143bdc4"
+    },
+    {
+      "job": {
+        "system": "LaMnO3",
+        "name": "fusion_seed17",
+        "chosen_case": "LaMnO3__fusion_seed17__rattled",
+        "run": {
+          "variant": "fusion",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/fusion_lr1e-04_seed17",
+          "best_epoch": 9,
+          "retained_initialization": false,
+          "score": 0.050351507981048774,
+          "best_checkpoint_sha256": "63918752ac040f556dc897d50dc4390cce8212bd4492aca224dad57c84fdfd42"
+        },
+        "formula": "LaMnO3",
+        "structure_path": "results/structural_relaxation_20261116/LaMnO3__fusion_seed17__rattled/final_structure.json",
+        "structure_sha256": "c04cdc796166cf7d6a1d977e21c417db4385e65dd2f807f703f76d2650384cfa",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc5_d000625",
+          "supercell": [
+            5,
+            5,
+            5
+          ],
+          "distance_A": 0.000625
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc5_d000625",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        0,
+        1
+      ],
+      "final_case": "sc5_d000625",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.4597658224913726,
+          "RMS_THz": 0.012605199154848626,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.050095509958972106,
+          "RMS_THz": 0.0014095547224191915,
+          "passed": false
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.04506099723868291,
+          "RMS_THz": 0.0009268930902251577,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "aed981af7a7656b63c70deaddacdf4790d6024a8febc76cae912bc74832cdb26"
+    },
+    {
+      "job": {
+        "system": "LaMnO3",
+        "name": "chgnet_efsm_seed17",
+        "chosen_case": "LaMnO3__chgnet_efsm_seed17__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 17,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed17",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292814066656581,
+          "best_checkpoint_sha256": "b2efc760133846aac8ada1432104fa6bdeac3f64a8ae1d397e07dda8e0609482"
+        },
+        "formula": "LaMnO3",
+        "structure_path": "results/structural_relaxation_20261116/LaMnO3__chgnet_efsm_seed17__published/final_structure.json",
+        "structure_sha256": "1089b23d83899a62205a6bb52351b011f6a9d73994a6ca23695a4d1364828735",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.1119501853245648,
+          "RMS_THz": 0.009798152423628142,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.026008747928765286,
+          "RMS_THz": 0.00402939432518231,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 1.0077049477429707,
+          "RMS_THz": 0.23454123064816135,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "6453d759520a7b848b4b2cad5d351749083ca8c0221d859d15123b9fd4eefd2a"
+    },
+    {
+      "job": {
+        "system": "LaMnO3",
+        "name": "chgnet_efsm_seed29",
+        "chosen_case": "LaMnO3__chgnet_efsm_seed29__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 29,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292806810313296,
+          "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+        },
+        "formula": "LaMnO3",
+        "structure_path": "results/structural_relaxation_20261116/LaMnO3__chgnet_efsm_seed29__published/final_structure.json",
+        "structure_sha256": "45913bb9e8b82ed124926db35f07d0e1b07ea53d6965f4ee5264a2dea2c21a9b",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.11352230119994644,
+          "RMS_THz": 0.009828980329931836,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.025960996558418326,
+          "RMS_THz": 0.00391573526142063,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 1.0090354875056136,
+          "RMS_THz": 0.23258847875942953,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "46f69c2f603ea00f2a1eb84f0c6a3a755bb31d24b9b3ba138df01a7b01b72591"
+    },
+    {
+      "job": {
+        "system": "LaMnO3",
+        "name": "chgnet_efsm_seed43",
+        "chosen_case": "LaMnO3__chgnet_efsm_seed43__published",
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 43,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed43",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.0629281446721495,
+          "best_checkpoint_sha256": "06412fecfe2cce74f0799c74d08645fa553c4a29be2aba0c94202a17876172d8"
+        },
+        "formula": "LaMnO3",
+        "structure_path": "results/structural_relaxation_20261116/LaMnO3__chgnet_efsm_seed43__published/final_structure.json",
+        "structure_sha256": "16b65ba8ece0b0e8619dcf53eb0adf2e0ea5b7f8d0b53bd0c0a7d87bf61977de",
+        "cases": [
+          {
+            "name": "size0_d005",
+            "supercell": [
+              2,
+              2,
+              2
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 320,
+            "displacements": 240
+          },
+          {
+            "name": "size1_d005",
+            "supercell": [
+              3,
+              3,
+              3
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 1080,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d005",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.005,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          },
+          {
+            "name": "size2_d0025",
+            "supercell": [
+              4,
+              4,
+              4
+            ],
+            "distance_A": 0.0025,
+            "supercell_atoms": 2560,
+            "displacements": 240
+          }
+        ]
+      },
+      "cases": [
+        {
+          "name": "sc4_d00125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.00125
+        },
+        {
+          "name": "sc4_d000625",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc4_d0003125",
+          "supercell": [
+            4,
+            4,
+            4
+          ],
+          "distance_A": 0.0003125
+        },
+        {
+          "name": "sc3_d000625",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.000625
+        },
+        {
+          "name": "sc3_d0003125",
+          "supercell": [
+            3,
+            3,
+            3
+          ],
+          "distance_A": 0.0003125
+        }
+      ],
+      "pairs": [
+        [
+          "sc4_d00125",
+          "sc4_d000625",
+          "displacement"
+        ],
+        [
+          "sc4_d000625",
+          "sc4_d0003125",
+          "displacement"
+        ],
+        [
+          "sc3_d000625",
+          "sc4_d000625",
+          "supercell"
+        ],
+        [
+          "sc3_d0003125",
+          "sc4_d0003125",
+          "supercell"
+        ]
+      ],
+      "accept_comparisons": [
+        1,
+        3
+      ],
+      "final_case": "sc4_d0003125",
+      "original_comparisons": {
+        "size0_d005__size1_d005": {
+          "kind": "supercell",
+          "max_THz": 0.11353515856188778,
+          "RMS_THz": 0.00980728132358861,
+          "passed": false
+        },
+        "size1_d005__size2_d005": {
+          "kind": "supercell",
+          "max_THz": 0.03375166574094157,
+          "RMS_THz": 0.0040589343150074595,
+          "passed": true
+        },
+        "size2_d005__size2_d0025": {
+          "kind": "displacement",
+          "max_THz": 0.9973075210884979,
+          "RMS_THz": 0.23323250219246006,
+          "passed": false
+        }
+      },
+      "parent_result_sha256": "fa165cd67b3c8960f3f9e4b00a496d4ba0f133ef52b1cf6c3776d4118bf72d6b"
+    }
+  ],
+  "parent_protocol_sha256": "5a45615507670674c63ebf3c2e2c557924189e1d78b1cb5311243825e9aa463f",
+  "parent_completion_sha256": "d11d984faa7f567b70fe35da5c75ddedbe67ae5b162536ba09944850c695d9e3",
+  "original_failure_count": 11,
+  "new_cases": 49,
+  "thresholds": {
+    "supercell_max_THz": 0.05,
+    "supercell_RMS_THz": 0.01,
+    "displacement_max_THz": 0.02,
+    "displacement_RMS_THz": 0.005
+  },
+  "initialization_hashes": {
+    "mace": "3e3e72f9f35ca2bd909b9630a7ed5178ad3ff26715bd7fd17b8c9eabad6e8f0f",
+    "chgnet": "818dbd975187b2df03eb56d0c4f28fdd3bd05aa97758b2c530be80b72cfdc335"
+  },
+  "qpoints": [
+    [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.5,
+      -0.25
+    ],
+    [
+      -0.5,
+      -0.5,
+      0.0
+    ],
+    [
+      -0.5,
+      -0.5,
+      0.25
+    ],
+    [
+      -0.5,
+      -0.25,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.25,
+      -0.25
+    ],
+    [
+      -0.5,
+      -0.25,
+      0.0
+    ],
+    [
+      -0.5,
+      -0.25,
+      0.25
+    ],
+    [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.0,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.0,
+      0.0
+    ],
+    [
+      -0.5,
+      0.0,
+      0.25
+    ],
+    [
+      -0.5,
+      0.25,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.25,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.25,
+      0.0
+    ],
+    [
+      -0.5,
+      0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.25
+    ],
+    [
+      -0.25,
+      -0.5,
+      0.0
+    ],
+    [
+      -0.25,
+      -0.5,
+      0.25
+    ],
+    [
+      -0.25,
+      -0.25,
+      -0.5
+    ],
+    [
+      -0.25,
+      -0.25,
+      -0.25
+    ],
+    [
+      -0.25,
+      -0.25,
+      0.0
+    ],
+    [
+      -0.25,
+      -0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      0.0,
+      -0.5
+    ],
+    [
+      -0.25,
+      0.0,
+      -0.25
+    ],
+    [
+      -0.25,
+      0.0,
+      0.0
+    ],
+    [
+      -0.25,
+      0.0,
+      0.25
+    ],
+    [
+      -0.25,
+      0.25,
+      -0.5
+    ],
+    [
+      -0.25,
+      0.25,
+      -0.25
+    ],
+    [
+      -0.25,
+      0.25,
+      0.0
+    ],
+    [
+      -0.25,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      -0.5,
+      -0.5
+    ],
+    [
+      0.0,
+      -0.5,
+      -0.25
+    ],
+    [
+      0.0,
+      -0.5,
+      0.0
+    ],
+    [
+      0.0,
+      -0.5,
+      0.25
+    ],
+    [
+      0.0,
+      -0.25,
+      -0.5
+    ],
+    [
+      0.0,
+      -0.25,
+      -0.25
+    ],
+    [
+      0.0,
+      -0.25,
+      0.0
+    ],
+    [
+      0.0,
+      -0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      0.0,
+      -0.25
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25
+    ],
+    [
+      0.0,
+      0.25,
+      -0.5
+    ],
+    [
+      0.0,
+      0.25,
+      -0.25
+    ],
+    [
+      0.0,
+      0.25,
+      0.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.5
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.5,
+      0.0
+    ],
+    [
+      0.25,
+      -0.5,
+      0.25
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.5
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.25,
+      0.0
+    ],
+    [
+      0.25,
+      -0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.0,
+      -0.5
+    ],
+    [
+      0.25,
+      0.0,
+      -0.25
+    ],
+    [
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.0,
+      0.25
+    ],
+    [
+      0.25,
+      0.25,
+      -0.5
+    ],
+    [
+      0.25,
+      0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.25,
+      0.25
+    ]
+  ],
+  "scripts_sha256": {
+    "refine_equilibrium_phonon_convergence.py": "600643aed024762996db1e17d79e635322685433beef7b033bd2c8aadf4de866",
+    "equilibrium_phonons.py": "b87797f0e44bdcc07929b086c4c06aa3172219a2a25936fcd413110b293d0ccc",
+    "equilibrium_phonons_asr_refinement.py": "5675e7af98dc4d9733729f56374dd5e693b325c4cca8b138c5af43bb2b95a279",
+    "evaluate_bounded_test.py": "bab413eecd0809ede4c02e652cedf8aded7550842849919824e183e1e2817c2c"
+  },
+  "reason": "Original 69/80 equilibria passed. Three MACE cases need smaller displacement, with an additional 5^3 size check. Eight CHGNet cases need displacement refinement and repeat 3^3-to-4^3 comparison at the same small step. Preserve all primary failures and report residual failure/roundoff if present.",
+  "limits": "No precision casting, changed weights, geometry adjustment or threshold relaxation. CHGNet 5^3 would exceed the measured 80GB GPU budget (~46.7GB at 4^3 for Sr), so test size convergence at refined steps on registered 3^3 and 4^3 cells. Failure does not establish stability.",
+  "scope": "Model numerical convergence only. No matched DFT or finite-temperature stability claim."
+}

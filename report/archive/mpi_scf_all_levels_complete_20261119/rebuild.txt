@@ -1,0 +1,10 @@
+从项目根目录运行，重放输出文件须不存在：
+python scripts/audit_qe_mpi_scf_sensitivity_20261119.py --archive artifacts/physical-study-20261117/qe_mpi_scf_all_levels_complete_20261119.zip --output replay.json
+
+重放需 Python、NumPy 和 ASE。两端核验记录及所有原始输入、XML、文本、FFTW 和进程收据均在证据中。
+
+图表重建：
+python scripts/plot_mpi_scf_all_levels_20261119.py releases/mpi_scf_all_levels_complete_20261119/local_verified.json artifacts/physical-study-20261117/qe_mpi_scf_all_levels_complete_20261119.zip output/figures/mpi_scf_all_levels_rebuilt
+
+图表另需 Matplotlib 和 Microsoft YaHei 字体。脚本要求完整原始审计，不接受用部分结果标注完整三档。
+本包用于结果重放及图表重建；未包含 QE 二进制、全部赝势和整个项目轨迹，不能视为运行环境的完整备份。

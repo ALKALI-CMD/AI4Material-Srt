@@ -1,0 +1,135 @@
+{
+  "cases": 32,
+  "results": [
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_default/d0p005/completed.json",
+      "sha256": "7f695127e1b8d933cf559dc70d77e3338510f0ee49abafeba7c23b28bba1cdbe"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_default/d0p0025/completed.json",
+      "sha256": "695afba7fc20b24d0fb2f28fd36ea254ab99f804625254f21d9ba2a4160cf645"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_default/d0p00125/completed.json",
+      "sha256": "31776757c8080ca09d444e41810fdc4af632dc5a5fc82eafc4d9b3a7c4385b8e"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_default/d0p000625/completed.json",
+      "sha256": "0f2c8dd4464275b1be5da4a636cce4f47b0dbcc3b51c86216a73c4504fdc2aff"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_default/d0p0003125/completed.json",
+      "sha256": "a924e5bd3205fd9ce03876cd481d5c5cf7e4b1f8fece006d765a1098dad487ee"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_deterministic/d0p005/completed.json",
+      "sha256": "3b0b35fc800a756a27c10e74cc66a53d0c75aa05190d7ba521140abf91b5baec"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_deterministic/d0p0025/completed.json",
+      "sha256": "43e4104fd0b932372c338fb32493cfe12c4b0444f7781fb396446757f35925dc"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_deterministic/d0p00125/completed.json",
+      "sha256": "36e0902c94567235d681ab0defe65b3da01d10a2af1d1ae4dcbd90196a8c5fd3"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_deterministic/d0p000625/completed.json",
+      "sha256": "d191a33e73adfef3b7ee35593947091142137f2f547c3b0f5eeecc02edecfda1"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native32_deterministic/d0p0003125/completed.json",
+      "sha256": "517028c08c1608315262e65a8b67082585ccd077a07693027f154aa7cf4b3a46"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__first_derivative64_deterministic/d0p005/completed.json",
+      "sha256": "a3eb00dec892fb14a25e34ab6d9812ed74d3c3f873df9acf4be28d4b7dbe6fd1"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__first_derivative64_deterministic/d0p0025/completed.json",
+      "sha256": "6d14931d9e5b73d3cf089962fb8d7a584b2da8beec9b11d5d181a2d129c14a85"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__first_derivative64_deterministic/d0p00125/completed.json",
+      "sha256": "44d1a2fb78b45b7e98e084f457215c5376042e1d2f1ff747cdffed3d0da17f9c"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__first_derivative64_deterministic/d0p000625/completed.json",
+      "sha256": "78f6adf10fd599fb2fdc5d9b799ec261ad1d40725368c4ba2125a24869deed99"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__first_derivative64_deterministic/d0p0003125/completed.json",
+      "sha256": "ae92772a1e716beaede188d65a18d9c12a22a09b9f587a0ae9cd584169da388d"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/SrMnO3__native64_deterministic/d0p0003125/completed.json",
+      "sha256": "6b4b10f4afaf34580201c4ff1fd3922490507e9e442be7b946224ebcfc5b040f"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_default/d0p005/completed.json",
+      "sha256": "f61cbcfb627a5c6f60a748afa40233fb8008d1a99b8bc1412645d5cc7fd61f37"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_default/d0p0025/completed.json",
+      "sha256": "8e85f20a39e3f482549e5ded6b73bc4e524e741f8f93afdd95b507683180f52b"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_default/d0p00125/completed.json",
+      "sha256": "577d63c9424737caf7e2f4f66a092f29e7b3303026b5df4ec186adda1b4e768e"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_default/d0p000625/completed.json",
+      "sha256": "d0f7808e61a141597147ef70b5d8f4b09b6cab66ede51a4e3775c9c6b3c33399"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_default/d0p0003125/completed.json",
+      "sha256": "85527187eef7e61b5e978e9ea8412efebcf6a3958563d2f4436495a384b93dd4"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_deterministic/d0p005/completed.json",
+      "sha256": "ea7513ad4e15414be5fea238b6b2a0775577d74d02640e6b207aaada0137a735"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_deterministic/d0p0025/completed.json",
+      "sha256": "32b7ba0a9e2d1e9142a6f6993e4d404e2fdf82877aabee99781b82ad52b4eb1e"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_deterministic/d0p00125/completed.json",
+      "sha256": "5d5c7ebfcf227ce589d74cea76bd5055142769b319a6ee8d209692647d181025"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_deterministic/d0p000625/completed.json",
+      "sha256": "d7d5bc0fe233bcbed014a3fc61464bbb22a2f42c8ff9023b016d7d8e3ad25c96"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native32_deterministic/d0p0003125/completed.json",
+      "sha256": "26ec1b1207a21a6771198a21e1aee80498a9890f8a2313c970c9039098df2111"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__first_derivative64_deterministic/d0p005/completed.json",
+      "sha256": "c633f976057844fc7b3baf35af73d3243692e1b68d7b27f85300114945891dee"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__first_derivative64_deterministic/d0p0025/completed.json",
+      "sha256": "126f0e2ddf7487a3ebbf54cc46a55b19a4139381f2dc35b86747c59e48c271b1"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__first_derivative64_deterministic/d0p00125/completed.json",
+      "sha256": "2ed22f72baf1cf9daeecc1a0386db960c4578dcc518ab716af0c7a164cf5e98e"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__first_derivative64_deterministic/d0p000625/completed.json",
+      "sha256": "311321188ad384b51c0728e37490b2b45dcbe455df52a09e8bcda7b761b570b0"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__first_derivative64_deterministic/d0p0003125/completed.json",
+      "sha256": "9549edeecf704894272760126f523a704d1cf2a9363a766a7af7cc2d1199dd61"
+    },
+    {
+      "path": "results/chgnet_phonon_precision_diagnostic_20261117/LaMnO3__native64_deterministic/d0p0003125/completed.json",
+      "sha256": "5c46824ed435595e9881a5aa545bafd5410797d53c01985316ba4bd9b08c5e74"
+    }
+  ],
+  "summary_sha256": "af269d3057f3da86181800cec39a83d11273b61650e8dddf2acbf49309510f01",
+  "protocol_sha256": "a6ef15bc1199ca00f2cbeb5b14b8ab6cb9879c08109ecfd8d4c2a87edffb3e7f"
+}

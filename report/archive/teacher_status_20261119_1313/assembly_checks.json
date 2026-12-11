@@ -1,0 +1,174 @@
+{
+  "at_utc": "2026-11-19T04:21:55.527533+00:00",
+  "pdf_sha256": "55eaddb4a8a372a19b3fb5989bd6e09691571fd57d7e284c8b4f0f9fd1ad0a15",
+  "pages": 29,
+  "sources": [
+    {
+      "path": "output/pdf/teacher_complete_20261119/AtomLens_导师汇报_图文与深入推导完整版_20261119.pdf",
+      "sha256": "ce6891a36ff62acfdbc17f275d9dba876374e9894e7d5a34c8f87d88d556140a",
+      "first_pdf_page": 1,
+      "pages": 26
+    },
+    {
+      "path": "output/figures/npt_two_materials_two_seeds_20261119/Sr_La_two_training_seeds.pdf",
+      "sha256": "fc16d34a22031eb500c3f6cc8be16e4f8679feac89f102d20130a5741d677d26",
+      "first_pdf_page": 27,
+      "pages": 2
+    },
+    {
+      "path": "output/figures/mpi_scf_three_threshold_pair_20261119/first_pair_three_thresholds.pdf",
+      "sha256": "a60fdb17323610abab10c794c6c522e97ee83e064de480bb52244a8bce8833e4",
+      "first_pdf_page": 29,
+      "pages": 1
+    }
+  ],
+  "page_checks": [
+    {
+      "page": 1,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "1908f5281b4ee7a8b207746431b509c084e4a07f36ef328426405b0c07a1b012"
+    },
+    {
+      "page": 2,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "c4bb2f8043492c6e35269671a5875671216e6eb3007d611ec12bc04ca67668f5"
+    },
+    {
+      "page": 3,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "d7b076bea68a00602b80e7dd6c2d151e5f72bccc068ba5b9ace882c23111ac6d"
+    },
+    {
+      "page": 4,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "1ef273ed31524c886831082b05e76ea413fd023e1269f2f830a3fe80e28408f6"
+    },
+    {
+      "page": 5,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "fd9ae9d3bf407e3f2cfb2e645ea495fa796561306d76ac9ab8f321381eaf086e"
+    },
+    {
+      "page": 6,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "aece62f5c2a3f71b3c3b6af1e35c01935b1c4af32ae6d356d1ed80038b27e975"
+    },
+    {
+      "page": 7,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "fd80f2ea1fc88d28488f8dd87e71e855280cd943b353083af9545ffeac91045b"
+    },
+    {
+      "page": 8,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "bf40e955d1e5d409f6cead03c282b690799ea69d530b829ae159b99d6483d5b7"
+    },
+    {
+      "page": 9,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "16953aa5535fe5eee77d0d910814be7598a61afa1f9aae2607eda89bf726aa58"
+    },
+    {
+      "page": 10,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "c61887ed9cff3b3125d48af6d68c3d5a2dfd6c0feba41bd275701b226fe15385"
+    },
+    {
+      "page": 11,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "26a83deed087cfb9a6298bda4fa3975d0de179590db79b4b56edf88f0ac865e4"
+    },
+    {
+      "page": 12,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "09592fc840f8474614e0fa3405fd850272d95c5d2c9b38d5b7be42d4a9765b7b"
+    },
+    {
+      "page": 13,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "d0f4456957476be05fbf8397826116ffeea41b17e1a3b57c461fa4169b47a527"
+    },
+    {
+      "page": 14,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "f1f3f822d58273ba76931fd275da1687e5fac1a1cac49c79b7fa10b284c1f33b"
+    },
+    {
+      "page": 15,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "708bf85607966a654cff56991199c5a64ce860671b1956eed1c51d9eb1ff4791"
+    },
+    {
+      "page": 16,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "6c1cd39a8a86358f3f79cdd3f1a6bca0f09defe3b3d2cfe696208905fd99eaa7"
+    },
+    {
+      "page": 17,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "0da881f0962d250c9cd37a550a88598fbae8eb6179b46861256b8f54bdd248fe"
+    },
+    {
+      "page": 18,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "d849b3392366438471cc3d147802dd441e36f43314b0da7bec24f08b891408dd"
+    },
+    {
+      "page": 19,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "8942ece8257158128a84d5f5ae081dc3414cfc26ee820227ec1234e5285bd1bc"
+    },
+    {
+      "page": 20,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "689409204fb1a2c10a985aa597e08ee4a1db524288a5f5b7567c6acfae4cb8d4"
+    },
+    {
+      "page": 21,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "3a2414ed4c6fc8b33537eeb85ccea80671e3ab14b0e5a3f800bb3917e08e19c8"
+    },
+    {
+      "page": 22,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "839082855f612f1794f87fb614c1f2b3dd96c4591db592566d5b4e71294a7d38"
+    },
+    {
+      "page": 23,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "5dcae0794557ac75803284e4c3832682cfdb840b61725001dc9b2aafe0edf938"
+    },
+    {
+      "page": 24,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "987551c2e86a08c64183a77b73061b5171431c085bc670537160fb8c3ab9f0ec"
+    },
+    {
+      "page": 25,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "c4bb730dbbb955582fbe27bed1969d26e19999a164384bc643d4926fe08b7038"
+    },
+    {
+      "page": 26,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "ff53b82a8f5fe5e521f01861e09fd55993e748317478be38c3407c18cbaa41a6"
+    },
+    {
+      "page": 27,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "58bdabbdb339a44374cd1b07a494eeea425f13d0332fd012598a50bb10baea31"
+    },
+    {
+      "page": 28,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "e495b215d07f04bb9ab9c40a770a741a2e0950068fe44dc931ea6dfdac70ad11"
+    },
+    {
+      "page": 29,
+      "identical_rendering_and_text": true,
+      "pixels_sha256": "5c941ed62ad8207697b56255a36515980ef0b8e8854d9dd037265e0e60f36761"
+    }
+  ],
+  "snapshot_policy": "Original evidence cutoffs preserved. Progress pages have their own cutoffs.",
+  "physical_validation_complete": false
+}

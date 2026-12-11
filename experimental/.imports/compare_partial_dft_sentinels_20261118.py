@@ -1,0 +1,1 @@
+../dft/compare_partial_dft_sentinels.py

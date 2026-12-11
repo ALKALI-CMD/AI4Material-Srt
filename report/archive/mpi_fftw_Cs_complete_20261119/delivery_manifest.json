@@ -1,0 +1,22 @@
+{
+  "at_utc": "2026-11-19T03:17:46.396662+00:00",
+  "sha256": "4b26bf0ef061e15110558edba3c35531bdb068b9785e0298a18f60d8704d42fa",
+  "bytes": 414712,
+  "members": 14,
+  "files_sha256": {
+    "releases/mpi_fftw_Cs_complete_20261119/local_verified.json": "5ec4f8dfb0409720bc11c3a888b5abfa5aaa76c6141674fafaabd2ba37c227b7",
+    "releases/mpi_fftw_Cs_complete_20261119/source_audit.json": "42168e365b4b6333190e2f4539e27777633d8d58aeb481faa927cb82e385d411",
+    "releases/mpi_fftw_Cs_complete_20261119/cross_environment_verification.json": "319acb2910ca8b89426a26366709fcab6ea371540c9dbac8c434c9e883cb13d1",
+    "releases/mpi_fftw_Cs_complete_20261119/Cs\u5b8c\u6574\u5e76\u884c\u8bca\u65ad\u7ed3\u679c.txt": "144b1355686768a45d152ab2ad8907b4c0ea91efc8a7e30c6071673fe2b5192c",
+    "output/figures/mpi_fftw_Cs_complete_20261119/layout_repeatability.pdf": "c23017cf97c8d1a2f1b680af9cd4f3e8be8c1ffe7469bc9de082e661fe9d36dc",
+    "output/figures/mpi_fftw_Cs_complete_20261119/layout_repeatability.png": "86b4624ce6263dc5070a2912a19d30528e7ebf07cea242ae79fd0aa9ef06f653",
+    "output/figures/mpi_fftw_Cs_complete_20261119/plot_data.json": "aa8064b1b715960068ebdcc57c712c08e0aa176a1d5eec38dd6533e1d76fb5f0",
+    "output/figures/mpi_fftw_Cs_complete_20261119/pdf_qa.json": "b92080bc2f1a048fec77ca4d06342dab063dcfb4d406508690e9fb4bf8e416f6",
+    "scripts/audit_qe_mpi_fftw_panel_20261119.py": "25da78debc9e1d99468d16bdffb7267747831fd4b0667c92e82a89c6df7a0411",
+    "scripts/verify_mpi_fftw_raw_case_20261119.py": "20bace57500ba21fe905f80c6df3c7065d6b4869a6e9c16ba00079fb93282371",
+    "scripts/test_qe_mpi_fftw_panel_audit_20261119.py": "62c93a80f02ef3cbb7d7afc0d21e7c5df1becccb9a3e8fd786d26b49fd8229e5",
+    "scripts/plot_qe_mpi_fftw_Cs_20261119.py": "9e254d4ae9da601f87583865a59516c9ddc638d5709ac346f1ef51c520aedc70",
+    "artifacts/physical-study-20261117/qe_mpi_fftw_Cs_complete_20261119.zip": "bf48fb9fa1db482d832a7ca2bb3e26373b16b4c82cd641de202137afd91224d3"
+  },
+  "outer_and_nested_archive_CRC_passed": true
+}

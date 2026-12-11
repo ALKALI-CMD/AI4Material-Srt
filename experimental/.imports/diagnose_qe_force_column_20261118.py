@@ -1,0 +1,1 @@
+../phonons/diag_qe_force_column.py

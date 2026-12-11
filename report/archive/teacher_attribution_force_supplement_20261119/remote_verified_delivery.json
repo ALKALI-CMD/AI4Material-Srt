@@ -1,0 +1,17 @@
+{
+  "at_utc": "2026-11-18T19:10:48.399089+00:00",
+  "remote_directory": "/GenSIvePFS/users/yzhding/srt/reports/teacher_attribution_force_supplement_20261119",
+  "pdf_sha256": "922f212776c8f9710421b6c20edb974f6e02cd55c00ef13764f3240b89f33808",
+  "package_sha256": "c5d07ca831bedcdfb2dd77be2893652a8d402941635b04d577a2a76fd8b49161",
+  "outer_members": 43,
+  "nested": [
+    {
+      "name": "artifacts/physical-study-20261117/attribution_complete_raw_20261119.zip",
+      "members": 680
+    },
+    {
+      "name": "artifacts/physical-study-20261117/qe_force_column_full_audit_completed_20261119.zip",
+      "members": 53
+    }
+  ]
+}

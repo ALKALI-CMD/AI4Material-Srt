@@ -1,0 +1,1 @@
+../dft/diag_qe_la_strict_gpu.py

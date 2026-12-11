@@ -1,0 +1,11 @@
+\contentsline {section}{\numberline {1}研究目标}{1}{section.1}%
+\contentsline {section}{\numberline {2}CsPbI$_3$ 扩展归因验证}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}实验设计和方法}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}积分、对称性与通道}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}屏蔽对照与稳定性}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}结构能量和尺寸比较}{4}{subsection.2.4}%
+\contentsline {section}{\numberline {3}训练与模型比较}{7}{section.3}%
+\contentsline {section}{\numberline {4}归因与干预}{7}{section.4}%
+\contentsline {section}{\numberline {5}结构、声子与分子动力学}{7}{section.5}%
+\contentsline {section}{\numberline {6}独立 DFT 与接下来的工作}{8}{section.6}%
+\contentsline {section}{\numberline {7}资料与复现}{8}{section.7}%

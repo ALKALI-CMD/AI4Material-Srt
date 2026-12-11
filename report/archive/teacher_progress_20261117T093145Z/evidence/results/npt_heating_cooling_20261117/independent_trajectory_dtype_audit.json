@@ -1,0 +1,1326 @@
+{
+  "checked_at_utc": "2026-11-17T08:41:51.095490+00:00",
+  "stages_audited": 69,
+  "passed": 69,
+  "failures": [],
+  "all_present_stages_passed": true,
+  "results": [
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 8.881784197001252e-16,
+        "extended_energy_eV_per_atom": 2.6645352591003757e-15
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "1ad7c374a1170e7c2af80fc2f7466607140a7e5d01ec8859a7062afbebf56e7f",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.5543122344752192e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "acbca8e9e6c9ca65b3301e41d9d31ab76d5268747ee21d29a9bac032bc9b0ee8",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.7208456881689926e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "7fe40cc3835875938bd45c7581eb984720dc830054ed4737dd7322ec2bbe5898",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.220446049250313e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "c005c60d29d4e39eb117378aad5264dd02e1002874f1336d7c7ac663948d36cd",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.7763568394002505e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "884839f11e07f74ff12b6ab3513933c94d0578de016c9aa31057c365dc59a410",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.1102230246251565e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "da0f48b05d837976e7745f8422b4fe24e1e18f1fe61eb4a813611bdc5cc28286",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_mace__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 7.216449660063518e-16,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "e40a8bc9ff208f499f20f147c92168ae9dc4728d6ad1a0cdf4ee2f4d08a14c3f",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_chgnet__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.4717764607041772e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "13b0165ae5a012db88835ca96f5b8392573058069efb38b8191998e681555dd7",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_chgnet__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.857247434207011e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "d841c6b91675700c978afac3903aea613e2177ff1f394bb6ea43d391708e8a01",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_chgnet__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.3835626805635002e-07,
+        "extended_energy_eV_per_atom": 2.6645352591003757e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "84859e29d55039fd78457f31f44d7de8a2f24492492febcbb6424b36e7619afa",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_chgnet__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.167742367831238e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "aad7edf7afe9f244e13a9b60c6735b7bf2cf5167058ae9811d2fde0b84493e61",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__SrMnO3__frozen_chgnet__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.8731259210369444e-07,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "9ca7b0758e470741ec030af5d8cf99c3037bdc66e20b85515d510fb56214ef96",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 4.996003610813204e-16,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "06ebc757fbbeceab1ced4ce937bfeaf70865408e5133c58d61cfc66660dd3c28",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.2212453270876722e-15,
+        "extended_energy_eV_per_atom": 2.6645352591003757e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "ff9cc6cb0845d1d5d20d45df64bba3bb1e0fed78f9bbdf179756ce371332d006",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.5543122344752192e-15,
+        "extended_energy_eV_per_atom": 2.6645352591003757e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "8e46ec252058ab7943018f4c6b3a5cf52bbc8f0b1e5b512ad1e2dad696af44ae",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.2343238370581275e-15,
+        "extended_energy_eV_per_atom": 2.6645352591003757e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "d785630ec571f8d1fa87641f2d5165892e1a2ab3d9f348ca1402b6a933e385b2",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.5543122344752192e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "bedfb570232f8b3cfea356237caf9f55706ce3db4510775c1f78c0275a6da396",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.0542781925249045e-15,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "bbae083abc4f8631d9e7eb705e14dad7822be04a89f09283e2b429fdb78e4c71",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_mace__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.0816681711721685e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 6.106226635438361e-16,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "68dabdc44b7744f6af4db2cea9efbfc2bffe692c1e2c56e13ae81becb21a525e",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_chgnet__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1031726132593178e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "b94ceae1dd6806b7f2be3f10303b6f7aa718f4020633e42f447447fbc5fac918",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_chgnet__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.0273938661219404e-07,
+        "extended_energy_eV_per_atom": 3.552713678800501e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "156a26c151330e0db416064f8a283d3b4b10cf91f3c7a4292964ae63d4ac22ae",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_chgnet__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 1.9297150277708397e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "e4c3674d169719f1eda8bb3a661a1cdb8ffee37d3ca2a057a467b27a6e7585f0",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_chgnet__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.442974160743461e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "4c8b4ce144b1d9f78bb841f0c82a93639c011db683c5925cb63af15b7353e7c1",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__LaMnO3__frozen_chgnet__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 2.7675134273152935e-07,
+        "extended_energy_eV_per_atom": 1.7763568394002505e-15
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "6dd73efadab74b414196dea19b3c14a9b48a326feaeb08103cf7238b1044509c",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1102230246251565e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "00b0fd2a1fde687b68163efbebbe5ad2b1e82d3145faadf4a39a3c823681d734",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "bebe70b288dfe23d4d89a64691ee6f5b1b1c4306a220cb0815b5a2d48880174a",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.0816681711721685e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "5596c5231c71a2a58fe48a4a5a9594f2b4aaa161faa079ce38c7764995348721",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 5.551115123125783e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 2.220446049250313e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "de683a8b6b871c9f6615b9c39e3d64269e7d9eb4061d5997a60df9156d449ba4",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.220446049250313e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "a24b4ddf0981f8869f428e29a5e5fe1569cd94ecefcfc343140a34c14f58061a",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "b45f9ca87dcfd439070ff1e660580d429c8063b337426083010393dfe11a7d7c",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_mace__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1796119636642288e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "2e20ca08b7b31c912a2c517ef1a565551c6af22fb592badabb7ab804281b1a98",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 2.00703331731944e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "55e10c73bf279c4832e7271373f2839514ff4f4e85bc7f19139f1c4646eb3a13",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 3.95283389909018e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "a3bb4a73420cb2cded16085789654cd32c759d0b70b3cc05ec1b9681cd4e3306",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 3.0506022707932345e-08,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "555c96fe06ac85ec80cf78a1b799f85acc8fca20da36b84613151596d2631fa6",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 2.6820307752473127e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "64d0a81f63ea73ddf3c8afdbcbe64b168daaa18527b06061417666ddc1509f23",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 2.145586158741608e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "d20fcfdbed4d9bf972b4bfad4219aed27300d6465e5f3974d354774037294373",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.778980149302889e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "b7b2e527ca6be44417a46b9559bf46908205eb6dd3f75719f8744abf4b089301",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.247959371952767e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "606b6816f3d2e49793f4211890c1f23bcc16cdb233b9453e853bfb70ddc57e96",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.2836953722228372e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "29df1f44d848c839e07fa4282eebbb4be1f540833faea3b7d849d1911fab632b",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.0816681711721685e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "192922e95cb3bac41fb7ee4e6b001b8a47680b96589ca85b5f74a323836f32ac",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.7755575615628914e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "ec080f33e3b8e3e9d24509e7e86f68564548ac5320e011c0ff77bfaff67b4c8e",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.6020852139652106e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "62ee8eefd04b4b17bf35d5bcb68c4f4e3a8902b0afd2bcf8c48ecd7bfeb79512",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.220446049250313e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "5fe933690cc4aeebfcf20f8c3df631847f3eb5f11ec04bb7e9e2b314a5425f72",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "e6307de62801dc25283dd8ebc05267e3a122f8320a5d45ded0037379528cde2b",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed17__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1102230246251565e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "f20ffa4f056e6df1c324735a71cfd5bbfdef9d3af3fac4f72c68df0864845c5c",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1319070680748666e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "80c0ce619e5c8bd6e1c8805c9290b2c0181e5a330ea82b236460619e425c8e8a",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.3877787807814457e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "d222af32ea5caca4b3029ec2dc0dd6076a36096f884f0b59a414231683e521c9",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.0816681711721685e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "e419e16a47bdbd10c58fa4d440611268d43a94085d2429da901affe0cc691eb4",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.498001805406602e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "de2b422b81509f81d900ab0d2fafc38c12f63aee4f3288cb4479fa028c70ae3c",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 4,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 2.0816681711721685e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "0e78872ee8d479db55b3da58dd3456214d52ed411f307a42497f411b04b67260",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 5,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.3877787807814457e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "12e537892e0fb6775a5657a85fd9794a0dfe8ae1f193b3d4fefa49c4cb81f979",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed29__v37",
+      "stage": 6,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1102230246251565e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "8e1b7c50ca85f6e7b0e04569d8ef8a94329e1373ede3028367c822d639190b5c",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed43__v37",
+      "stage": 0,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1102230246251565e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "a352180b8398e59d38cfef5535ddaa67821543bcc69478e2d258fe0ad72bc977",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed43__v37",
+      "stage": 1,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.3877787807814457e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "921523b6349f8f3aa5cc016b1862da7fcaaf68315807edaa44a5fc831d0a6c24",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed43__v37",
+      "stage": 2,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 1.942890293094024e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "4299786638aa052af6c9f78ee132103497188441b8d1bc2703230d4370a4b2d7",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "pilot__CsPbI3_black__efs_seed43__v37",
+      "stage": 3,
+      "samples": 251,
+      "passed": true,
+      "independent_extended_energy_checks": 10,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 3.410605131648481e-13,
+        "stress_GPa": 2.498001805406602e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "6237136ac652515608b454793bba2ac9bc39ee63edc0c8634e15b44b95451733",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 0,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.1102230246251565e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "209f121f9d249db0933fa7f6a6084627c798626ede5eacd9e85e8c9af6d99123",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 1,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "01f551895ce273798097882dd4c0f3b90f34055c4dd270330c154095d460b6fb",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 2,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.7755575615628914e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "170762c9333e49053c54f81c1412b31ac6e207ffbda75aa626f82e7b6c0c1554",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 3,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 3.122502256758253e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "51d0c0c6d8d75153397539689dbfddd2cdcbbc3cc12ef3bc4340e6bc9e2cb4d9",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 4,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.220446049250313e-16,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "febb0070877552ca9b0a7df152694cfb0685ab494db6a7be8fca803d59fa5fcb",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 5,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 1.6653345369377348e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "8ace47f9d62af61b4cfe302084cd915e72121a470b99812a8cb8cdad183b3e40",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+      "stage": 6,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 1.5265566588595902e-16,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "cb48b7e04d96b77fd092f7abc405b7b9603ca045268ae95af13cbb0970d88b6f",
+      "stress_formats": [
+        "float64"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 0,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 1.3877787807814457e-17,
+        "temperature_K": 1.1368683772161603e-13,
+        "stress_GPa": 2.3995308628954604e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": false,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "9a0a189fc93f0a7705362ee7e01f69a25c0195cba0d9f7ec249682be2d2a906e",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 1,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 2.7152618709003207e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "6f41336b668f43d5433062f9024f82a8533a803b9a45871a89ef06fb1fb54290",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 2,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.7536203178746277e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "9a9dad40ce1920fcdb9f173a2fe0a049321609e830bff5fbd8037161fba2459b",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 3,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 4.163336342344337e-17,
+        "temperature_K": 4.547473508864641e-13,
+        "stress_GPa": 2.9788557065479893e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "4179e721fd648a6e1b8b2232dc00590772968de36b6b19b177b8c872d1184891",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 4,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 2.2737367544323206e-13,
+        "stress_GPa": 2.3743827404221207e-08,
+        "extended_energy_eV_per_atom": 8.881784197001252e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "d076e52e036a830e99a2637b7e8988939a2b8c7d95eaed883036d3da052d4966",
+      "stress_formats": [
+        "float32"
+      ]
+    },
+    {
+      "job": "dwell_check__CsPbI3_black__frozen_chgnet__v37",
+      "stage": 5,
+      "samples": 501,
+      "passed": true,
+      "independent_extended_energy_checks": 20,
+      "maximum_discrepancies": {
+        "kinetic_eV_per_atom": 2.7755575615628914e-17,
+        "temperature_K": 1.7053025658242404e-13,
+        "stress_GPa": 2.808597621140052e-08,
+        "extended_energy_eV_per_atom": 4.440892098500626e-16
+      },
+      "temperature_boundary_continuity_checked": true,
+      "numerical_energy_check_passed": true,
+      "source_completion_sha256": "5ec75451d02f1b068e82ca8f9b94541a2f1e151d1daf043839d148b4a7ac9858",
+      "stress_formats": [
+        "float32"
+      ]
+    }
+  ],
+  "protocol_sha256": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+  "script_sha256": "a65a7f4878e06f928430078cff9e14e2a2e0c7ae81dc05790ffce8dcf2b2c911",
+  "stress_arithmetic_sha256": "58150a5bf876fbdb998549f1c73a60f5f3aa7d5412e981db371c8335204ef43a",
+  "original_failure_sha256": "497d838ed8ec2dd9ee18f53972f503cc3a7f91b7fc0e36717eac267d19016e5e",
+  "attempted_stages": 69,
+  "scope": "All original trajectory checks retained. Float64 stress keeps the original tolerance; float32 stress must exactly match admissible native rounding, and pressure must match the float32 trace exactly. Original strict failures preserved. Does not establish sampling convergence or agreement with DFT."
+}

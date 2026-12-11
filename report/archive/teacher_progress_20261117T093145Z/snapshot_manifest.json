@@ -1,0 +1,212 @@
+{
+  "captured_at_utc": "2026-11-17T09:31:45.997046+00:00",
+  "captured_at_jst": "2026-11-17T18:31:45.997046+09:00",
+  "source_root": "/GenSIvePFS/users/yzhding/srt",
+  "source_sha256": {
+    "results/bounded_evidence_20261116/summary.json": "5eb2ba603182c91e6cf49523c07c839383730d66c243d5b746c83897bc170bb6",
+    "results/bounded_evidence_20261116/external_oxides_summary.json": "078aede058bb16e98655e0b1cf57a7e5f817b56a0a0c62dcd7594ad0d5743e1c",
+    "results/bounded_evidence_20261116/relaxation_summary.json": "a853663b2295da1a2f95406057ee53aef67c12544e60723f6f69adee85d9cf52",
+    "results/bounded_evidence_20261116/learning_curve_summary.json": "68368ee8894d18e314b537ba36928776f1ec34f031406567085049226c95f376",
+    "results/bounded_evidence_20261116/md_timestep_summary.json": "1de8c1fc0d38febee8245b15164827fa620b61d7180e3cacce6f89432c35be57",
+    "results/bounded_evidence_20261116/equilibrium_phonons_summary.json": "33bc3d751d0306e74ef25148520c14c0c7dcbeb2b9e18e00006ef5e837d34cb2",
+    "results/bounded_evidence_20261116/phonon_benchmark_summary.json": "1c0724e4b6ccb5c3ebedccfd8f12cce1e5f99b937685b577c664a28343d4f958",
+    "results/bounded_evidence_20261116/attribution_summary.json": "8e35fa6e7db9337ecfe506ff0ec0fc2d126591d461546b1e7d5dc0285cfd24cf",
+    "results/bounded_evidence_20261116/distortion_paths_summary.json": "03b24366cd38543335ff756875118de7e5594ad2a8d46c7b5060e7a1492b8850",
+    "results/bounded_evidence_20261116/distortion_attribution_refinement_summary.json": "603757fddfce54a276b870d89a5bba4ce3723045993e4add0d3ffe410f21fdfb",
+    "results/attribution_external_panel_20261117/protocol.json": "5eb58510643f40239f1a56ecc37e3223883d886855a44454fcc9da0e59f709de",
+    "results/attribution_external_panel_20261117/summary.json": "69ae3f986d0d7744048863fbd6ef5fe4ef10c3b0e3b2ff167cf9210b85873ac8",
+    "results/attribution_external_panel_20261117/status.json": "89cd89f5a46c2c4d3f1e337064ed598654ac09ff22821909d924eb68501d3b5e",
+    "results/auxiliary_weight_study_20261117/protocol.json": "d5a100fa29eef241f3c9b7ff923ae16fc575ce8e0b68e3c5db0bb0642b7dded2",
+    "results/auxiliary_weight_study_20261117/selected.json": "966ac2b8d3d22215e5fe6efb203152538b5837af14b6838302257d099bc3cd9c",
+    "results/auxiliary_weight_study_20261117/status.json": "13f8fa15a262e6fea95ca1ffedf4256939d3718d6004ddc0f2c08536c9e37dc0",
+    "results/auxiliary_selection_evaluation_20261117/protocol.json": "9cc38d10365bd6d0ee3a41c4d31f07af7c7b9e7091cac8c8d73bdda269442455",
+    "results/auxiliary_selection_evaluation_20261117/status.json": "584f57b4b626b0d0a10eb1151028153454731c918ac130ade73c4145ee1a8b9c",
+    "results/qe_phonon_io_preflight_v3_20261117/status.json": "ebdc4b3c7fb7d3cfe9fb5aedf3aa910d25e401a621c2d62cb5cec48921f02996",
+    "results/qe_matched_phonon_dispatch_v3_20261117/protocol.json": "1f49c481c10a3b29d5f635f82e96839aa4bd000e32d82d5cdf5e0fe2e41482e1",
+    "results/qe_matched_phonon_dispatch_v3_20261117/status.json": "db862953c6bc2d0e0cf0b612ea5b9b4b0825ae3798797131de855d295b679e88",
+    "results/model_matched_phonons_recovery_20261117/protocol.json": "ec51f3683aa0a6030f8bc1cf9594c996c4cad8c4a0fefc9beb356f915c3ba921",
+    "results/model_matched_phonons_recovery_20261117/status.json": "7125bcf91c09fedb1bb2242b5a44ccbc31d85d2d4b809fa59796b97d3fc122d5",
+    "results/npt_observables_20261117/protocol.json": "5e61ae16cacc7fdf4a2226b7b3e6b7bb1143aa088333ed914d6347cf1a0cfeb3",
+    "results/npt_observables_20261117/status.json": "be11aaec218689e0bafbea0fdfb565f0aa9c5593e82c2672002bbb91da4a10e1",
+    "results/npt_observables_20261117/snapshot.json": "9a28add533a119311c04f65c87d798cb89186670cc2d8aa55be56f386f040775",
+    "results/qe_relaxed_references_20261117/protocol.json": "cc30e0fb070bb099d49c2abb4d7af4de1f97984d2bbc019e1b0bd16171997a7d",
+    "results/qe_distortion_grid_20261117/protocol.json": "81d6e2c12e4caa8c981fd5c3ec27296a038b34973c9e4e4a2db6651dd81c9e49",
+    "results/chgnet_phonon_precision_diagnostic_20261117/protocol.json": "a6ef15bc1199ca00f2cbeb5b14b8ab6cb9879c08109ecfd8d4c2a87edffb3e7f",
+    "results/chgnet_phonon_precision_diagnostic_20261117/summary.json": "af269d3057f3da86181800cec39a83d11273b61650e8dddf2acbf49309510f01",
+    "results/chgnet_phonon_precision_diagnostic_20261117/status.json": "fb81caeb99dc867e880ffe107ac33cfecce237e256db3532cd613b2947d4d8cc",
+    "results/chgnet_phonon_precision_diagnostic_20261117/completed.json": "b14bb81339d589d6606aefae1152606c7523e4ccc99fd32272757d509d44952a",
+    "results/equilibrium_phonon_convergence_followup_20261117/protocol.json": "93b18292048e3b4d8ed6ffbcb8bc8ab61382ba982b4b4ffcc8b930e430055e62",
+    "results/equilibrium_phonon_convergence_followup_20261117/status.json": "eceb9b95654c22e5d49fe024b83cf602f137e715319bbb9198e42003d4a176dc",
+    "results/auxiliary_search_snapshot_20261117/summary.json": "f07d79301d43b08abb18d759b47f9d45d6cd6dc2cc0b3a6da9b96d7df564664a",
+    "results/npt_heating_cooling_20261117/protocol.json": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+    "results/npt_heating_cooling_20261117/independent_trajectory_dtype_audit.json": "11b6bf2e586460205a70da274b18dd357485697bccc8853877a683aad1736f4d",
+    "docs/融合模型训练计划.md": "fecc94bc995e5a5b86e01ee5940083f2e3e3f97a88226ffc76a80f11283e9a41",
+    "scripts/external_attribution_panel.py": "10087b57031d34298208d1c0cd0de610b545c2aca8221c48c2c65d26a7875de8",
+    "scripts/evaluate_bounded_attribution.py": "7dd6fcdb901e7b0aea8763c30d9a1c23174596760b2d1fb9caaa694eb6c503a1"
+  },
+  "actual_jobs": [
+    {
+      "experiment": "attribution_external_panel_20261117",
+      "status": {
+        "at_utc": "2026-11-17T09:31:27.956186+00:00",
+        "phase": "attribution",
+        "pid": 4081259,
+        "model": "capacity_seed43",
+        "sample": 9,
+        "formula": "SrMnO3"
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/external_attribution_panel.py --resume "
+    },
+    {
+      "experiment": "auxiliary_selection_evaluation_20261117",
+      "status": {
+        "at_utc": "2026-11-17T09:31:27.342158+00:00",
+        "phase": "waiting_for_locked_selection",
+        "pid": 4082753,
+        "dependency": {
+          "live": true,
+          "state": "S",
+          "command_matches": true,
+          "actual_command": [
+            "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+            "scripts/auxiliary_weight_study.py",
+            "--resume"
+          ]
+        }
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/evaluate_auxiliary_selection.py --resume "
+    },
+    {
+      "experiment": "auxiliary_weight_study_20261117",
+      "status": {
+        "phase": "replication",
+        "pid": 4077416,
+        "at_utc": "2026-11-17T08:48:25.263964+00:00"
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/auxiliary_weight_study.py --resume "
+    },
+    {
+      "experiment": "chgnet_phonon_precision_diagnostic_20261117",
+      "status": {
+        "phase": "complete",
+        "pid": 4074910,
+        "cases": 32
+      },
+      "process_exists": false,
+      "actual_command": null
+    },
+    {
+      "experiment": "equilibrium_phonon_convergence_followup_20261117",
+      "status": {
+        "phase": "forces",
+        "pid": 4064716,
+        "identity": {
+          "system": "LaMnO3",
+          "name": "chgnet_efsm_seed29",
+          "chosen_case": "LaMnO3__chgnet_efsm_seed29__published",
+          "structure_sha256": "45913bb9e8b82ed124926db35f07d0e1b07ea53d6965f4ee5264a2dea2c21a9b",
+          "run": {
+            "variant": "chgnet_efsm",
+            "seed": 29,
+            "learning_rate": 1e-05,
+            "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+            "best_epoch": 0,
+            "retained_initialization": true,
+            "score": 0.06292806810313296,
+            "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+          }
+        },
+        "case": "sc4_d00125",
+        "done": 37,
+        "total": 240,
+        "elapsed_seconds": 170.06794428825378
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/refine_equilibrium_phonon_convergence.py --resume "
+    },
+    {
+      "experiment": "model_matched_phonons_recovery_20261117",
+      "status": {
+        "phase": "waiting_for_DFT_registration",
+        "pid": 4096647,
+        "live_dependencies": [
+          4096645
+        ],
+        "at_utc": "2026-11-17T09:31:27.348327+00:00"
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/recover_matched_model_phonons.py --run "
+    },
+    {
+      "experiment": "npt_observables_20261117",
+      "status": {
+        "phase": "snapshot_complete",
+        "pid": 4093187,
+        "stages": 70
+      },
+      "process_exists": false,
+      "actual_command": null
+    },
+    {
+      "experiment": "qe_matched_phonon_dispatch_v3_20261117",
+      "status": {
+        "phase": "waiting_for_actual_IO_worker",
+        "pid": 4096645,
+        "dependency_pid": 4094612,
+        "at_utc": "2026-11-17T09:31:39.956429+00:00"
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/launch_matched_phonons_after_io_v3.py --run "
+    },
+    {
+      "experiment": "qe_phonon_io_preflight_v3_20261117",
+      "status": {
+        "phase": "running",
+        "system": "SrMnO3",
+        "mode": "low",
+        "pid": 4094612,
+        "at_utc": "2026-11-17T08:56:10.592010+00:00"
+      },
+      "process_exists": true,
+      "actual_command": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/validate_qe_phonon_io_v3.py "
+    }
+  ],
+  "live_counts": {
+    "npt_completed_stages": 78,
+    "npt_completed_cycles": 9,
+    "npt_analyzed_stages": 70,
+    "npt_failed_cycles": 0,
+    "qe_distortion_convergence_continuation_20261117": {
+      "exists": true,
+      "completion_files": [
+        "CsPbI3_black/cut0_k2__cubic/completed.json",
+        "CsPbI3_black/cut2_k3__cubic/completed.json",
+        "CsPbI3_black/cut1_k2__cubic/completed.json",
+        "CsPbI3_black/cut2_k2__coupled6/completed.json",
+        "CsPbI3_black/cut2_k2__cubic/completed.json",
+        "CsPbI3_black/cut1_k2__coupled6/completed.json",
+        "CsPbI3_black/cut0_k2__coupled6/completed.json",
+        "SrMnO3/cut0_k2__cubic/completed.json",
+        "SrMnO3/cut1_k2__cubic/completed.json",
+        "SrMnO3/cut0_k2__coupled6/completed.json",
+        "LaMnO3/cut0_k2__cubic/completed.json"
+      ]
+    },
+    "qe_distortion_grid_20261117": {
+      "exists": true,
+      "completion_files": []
+    },
+    "qe_relaxed_references_20261117": {
+      "exists": true,
+      "completion_files": []
+    },
+    "qe_matched_phonons_20261117": {
+      "exists": false,
+      "completion_files": []
+    }
+  },
+  "scope": "Interim report evidence frozen once; no training, physical result, or job state modified."
+}

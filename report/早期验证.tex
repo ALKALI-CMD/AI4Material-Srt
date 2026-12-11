@@ -1,0 +1,25 @@
+\section{CsPbI$_3$ 扩展归因验证}
+本节根据保留的数据、统计表和原报告图表重建早期结果。实验固定模型权重，研究倾斜、应变、位置扰动和碘空位下的归因。
+\subsection{实验设计和方法}
+完美和空位结构分别包含 40 和 39 个原子。构型组合包括 0、4、8、12、16 度倾斜，$-2\%$、0、$+2\%$ 各向同性线性应变，以及无扰动和三个标准差为 0.03 Å 的随机位移种子。完美与空位结构共 120 个构型，MACE-MP 和 CHGNet 各计算一次。选定的 12 个案例比较前 $k=5,10,20$ 条边的屏蔽响应；随机选边每次重复 30 次。另检查整体旋转、平移、原子重排、积分点收敛及不同超胞尺寸。
+
+对每条无向周期边，两个相反方向的消息共用一个门。归因积分的相对残差定义为
+\begin{equation}
+\epsilon_{\rm rel}=\frac{|\sum_p A_p-[E(R,1)-E(R,0)]|}{\max(|E(R,1)-E(R,0)|,10^{-12})}.
+\end{equation}
+MACE 在交互消息输出处门控；CHGNet 在键权重处门控，并将每原子能量换算为总能量。MACE 的角动量 $l$ 通道若有 $m_l$ 个副本，完整分块宽度为 $m_l(2l+1)$；分层通道归因与整边归因使用相同积分路径。
+\subsection{积分、对称性与通道}
+两种模型的 120 个结构均达到 $10^{-3}$ 的相对积分残差目标，统计见表~\ref{tab:legacy}。MACE 的分层通道归因与整边归因最大逐边加和差为 $6.66\times10^{-16}$ eV。几何变换后，MACE 的最大能量差和逐边归因差分别为 $1.42\times10^{-14}$ 和 $5.83\times10^{-15}$ eV；CHGNet 分别为 $9.54\times10^{-6}$ 和 $3.04\times10^{-6}$ eV。
+\begin{table}[htbp]\centering\small\caption{积分相对残差与数值目标。}\label{tab:legacy}\input{metrics.tex}\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/completeness.pdf}\caption{构型的积分残差和代表性空位结构的积分点数收敛。}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=.78\textwidth]{figures/channels.pdf}\caption{12 个结构上 MACE 各层和角动量通道的归因绝对值平均占比。}\end{figure}
+\subsection{屏蔽对照与稳定性}
+$k=10$ 时，MACE 的归因、随机、距离和消息范数排序对应的平均能量响应分别为 5.456、0.717、4.065、4.058 eV；CHGNet 的前三项为 4.578、0.295、2.438 eV。两模型各有 8/12 个案例的归因排序响应超过距离排序。图中阴影表示对固定 12 案例重采样所得区间。
+\begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/faithfulness.pdf}\caption{按不同方法选边后的平均能量响应。}\end{figure}
+每模型比较 90 对有扰动和无扰动结构，共同周期边的带符号归因 Spearman 中位数为 MACE 0.966、CHGNet 0.971；前十边集合的 Jaccard 中位数分别为 0.292 和 0.484。总体排序相关较高，前十集合仍会随扰动变化。
+\begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/stability.pdf}\caption{位置扰动下的归因排序相关性与前十边集合重合度。}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=.8\textwidth]{figures/structure.pdf}\caption{一个扰动空位结构中 MACE 归因绝对值最高的 20 条周期边。}\end{figure}
+\subsection{结构能量和尺寸比较}
+图~\ref{fig:surface} 展示完美结构在不同应变和构造倾斜角下的模型能量变化。图~\ref{fig:size} 比较固定几何、不同超胞尺寸下的空位能量，使用模型计算的 I$_2$ 作为参考。结构未弛豫，这些曲线描述现有模型设置下的变化。
+\begin{figure}[htbp]\centering\includegraphics[width=.9\textwidth]{figures/energy_surface.pdf}\caption{不同应变和倾斜角下，每化学式单位的模型能量变化。}\label{fig:surface}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=.8\textwidth]{figures/size.pdf}\caption{固定几何下的空位能量与超胞尺寸。}\label{fig:size}\end{figure}

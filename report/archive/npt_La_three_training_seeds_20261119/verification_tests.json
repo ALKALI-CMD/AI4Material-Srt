@@ -1,0 +1,8 @@
+{
+  "local_passed": 11,
+  "remote_passed": 11,
+  "local_runtime_seconds": 3.752,
+  "remote_stdout_stderr_file": "remote_tests.txt",
+  "test_source_sha256": "69ee9c9ecbc8c9280296f91abe669263b497f8d5c46f041e9453699ff78d5fe4",
+  "scope": "Missing third seed, changed weights/training seed/velocity/geometry/atom count/duration, duplicate focus selection, full plan retention, parent failure restoration."
+}

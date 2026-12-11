@@ -1,0 +1,1 @@
+../training/test_external_lamno3_groups.py

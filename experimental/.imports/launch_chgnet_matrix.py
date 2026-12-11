@@ -1,0 +1,1 @@
+../training/launch_chgnet_matrix.py

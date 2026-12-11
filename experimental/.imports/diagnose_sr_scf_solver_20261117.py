@@ -1,0 +1,1 @@
+../dft/diag_sr_scf_solver.py

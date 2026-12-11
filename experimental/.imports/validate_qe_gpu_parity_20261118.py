@@ -1,0 +1,1 @@
+../dft/validate_qe_gpu_parity.py

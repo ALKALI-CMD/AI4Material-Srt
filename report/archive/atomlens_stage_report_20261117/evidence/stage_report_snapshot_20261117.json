@@ -1,0 +1,480 @@
+{
+  "created_at_utc": "2026-11-17T04:41:24.772223+00:00",
+  "goal_complete": false,
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "mace-torch": "0.3.10",
+    "chgnet": "0.4.0",
+    "ase": "3.29.0",
+    "numpy": "2.4.2",
+    "e3nn": "0.4.4"
+  },
+  "official_repo_commits": {
+    "mace": "0bcbdb6b7d81cd0c121ec92cf1e6a0c3cba1a6e7",
+    "chgnet": "4b0c56616034bf5e05aad8b917580a402b66122d"
+  },
+  "fusion_training_config": {
+    "data_dir": "data/mptrj/prepared",
+    "materials": [
+      "SrMnO3",
+      "LaMnO3",
+      "CsPbI3"
+    ],
+    "variant": "fusion",
+    "energy_reference": "raw_vasp",
+    "seed": 17,
+    "epochs": 20,
+    "learning_rate": 0.0001,
+    "gradient_clip": 10.0,
+    "weights": {
+      "energy": 1.0,
+      "forces": 1.0,
+      "stress": 0.1,
+      "magnetic": 0.1
+    },
+    "evaluate_test": false,
+    "purpose": "Bounded study search; validation selection only"
+  },
+  "phonon_followup_model_checks": [
+    {
+      "job": "SrMnO3__efs_seed17",
+      "passed": true,
+      "comparisons": [
+        {
+          "left": "sc4_d00125",
+          "right": "sc4_d000625",
+          "kind": "displacement",
+          "max_THz": 0.0015989253837507267,
+          "RMS_THz": 0.00011451621961752166,
+          "passed": true
+        },
+        {
+          "left": "sc4_d000625",
+          "right": "sc5_d000625",
+          "kind": "supercell",
+          "max_THz": 2.1565941188406157e-06,
+          "RMS_THz": 6.770457400020105e-08,
+          "passed": true
+        }
+      ],
+      "sha256": "98c451a76533c50eef2abfe1fbd5b876c178b762c6f49f6909220ab91a770d1c"
+    },
+    {
+      "job": "SrMnO3__frozen_chgnet",
+      "passed": false,
+      "comparisons": [
+        {
+          "left": "sc4_d00125",
+          "right": "sc4_d000625",
+          "kind": "displacement",
+          "max_THz": 0.06686933914185111,
+          "RMS_THz": 0.01489196509130006,
+          "passed": false
+        },
+        {
+          "left": "sc4_d000625",
+          "right": "sc4_d0003125",
+          "kind": "displacement",
+          "max_THz": 0.12148471033465724,
+          "RMS_THz": 0.019899056750989207,
+          "passed": false
+        },
+        {
+          "left": "sc3_d000625",
+          "right": "sc4_d000625",
+          "kind": "supercell",
+          "max_THz": 0.0887919712114591,
+          "RMS_THz": 0.00917256180812259,
+          "passed": false
+        },
+        {
+          "left": "sc3_d0003125",
+          "right": "sc4_d0003125",
+          "kind": "supercell",
+          "max_THz": 0.11289444207734056,
+          "RMS_THz": 0.018154852522845454,
+          "passed": false
+        }
+      ],
+      "sha256": "e40a8f3ea556bd1b6d622defa5b484293581880cd8a92a040cb055ebc4d288c0"
+    },
+    {
+      "job": "SrMnO3__magnetic_seed17",
+      "passed": true,
+      "comparisons": [
+        {
+          "left": "sc4_d00125",
+          "right": "sc4_d000625",
+          "kind": "displacement",
+          "max_THz": 0.001604907014749135,
+          "RMS_THz": 0.00011443466449004245,
+          "passed": true
+        },
+        {
+          "left": "sc4_d000625",
+          "right": "sc5_d000625",
+          "kind": "supercell",
+          "max_THz": 2.1266487464366435e-06,
+          "RMS_THz": 6.653451293175846e-08,
+          "passed": true
+        }
+      ],
+      "sha256": "d72f1c42dec16859c181136e40f4dd4291894a8fee1b6cb2b92621e3db6241e5"
+    }
+  ],
+  "phonon_followup_cases": 13,
+  "DFT_converged_cases": 7,
+  "DFT_registered_cases": 30,
+  "NPT_completed_stages": 19,
+  "NPT_completed_cycles": 1,
+  "NPT_independent_audit": {
+    "checked_at_utc": "2026-11-17T04:15:40.458926+00:00",
+    "stages_audited": 11,
+    "passed": 11,
+    "failures": [],
+    "all_present_stages_passed": true,
+    "results": [
+      {
+        "job": "pilot__SrMnO3__frozen_mace__v37",
+        "stage": 0,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 1.3877787807814457e-17,
+          "temperature_K": 1.1368683772161603e-13,
+          "stress_GPa": 8.881784197001252e-16,
+          "extended_energy_eV_per_atom": 2.6645352591003757e-15
+        },
+        "temperature_boundary_continuity_checked": false,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "1ad7c374a1170e7c2af80fc2f7466607140a7e5d01ec8859a7062afbebf56e7f"
+      },
+      {
+        "job": "pilot__SrMnO3__frozen_mace__v37",
+        "stage": 1,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 2.7755575615628914e-17,
+          "temperature_K": 2.2737367544323206e-13,
+          "stress_GPa": 1.5543122344752192e-15,
+          "extended_energy_eV_per_atom": 1.7763568394002505e-15
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "acbca8e9e6c9ca65b3301e41d9d31ab76d5268747ee21d29a9bac032bc9b0ee8"
+      },
+      {
+        "job": "pilot__SrMnO3__frozen_mace__v37",
+        "stage": 2,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 4.163336342344337e-17,
+          "temperature_K": 3.410605131648481e-13,
+          "stress_GPa": 1.7208456881689926e-15,
+          "extended_energy_eV_per_atom": 1.7763568394002505e-15
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "7fe40cc3835875938bd45c7581eb984720dc830054ed4737dd7322ec2bbe5898"
+      },
+      {
+        "job": "pilot__LaMnO3__frozen_mace__v37",
+        "stage": 0,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 1.3877787807814457e-17,
+          "temperature_K": 1.1368683772161603e-13,
+          "stress_GPa": 4.996003610813204e-16,
+          "extended_energy_eV_per_atom": 1.7763568394002505e-15
+        },
+        "temperature_boundary_continuity_checked": false,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "06ebc757fbbeceab1ced4ce937bfeaf70865408e5133c58d61cfc66660dd3c28"
+      },
+      {
+        "job": "pilot__LaMnO3__frozen_mace__v37",
+        "stage": 1,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 1.3877787807814457e-17,
+          "temperature_K": 2.2737367544323206e-13,
+          "stress_GPa": 1.2212453270876722e-15,
+          "extended_energy_eV_per_atom": 2.6645352591003757e-15
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "ff9cc6cb0845d1d5d20d45df64bba3bb1e0fed78f9bbdf179756ce371332d006"
+      },
+      {
+        "job": "pilot__LaMnO3__frozen_mace__v37",
+        "stage": 2,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 5.551115123125783e-17,
+          "temperature_K": 3.410605131648481e-13,
+          "stress_GPa": 1.5543122344752192e-15,
+          "extended_energy_eV_per_atom": 2.6645352591003757e-15
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "8e46ec252058ab7943018f4c6b3a5cf52bbc8f0b1e5b512ad1e2dad696af44ae"
+      },
+      {
+        "job": "pilot__CsPbI3_black__frozen_mace__v37",
+        "stage": 0,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 1.3877787807814457e-17,
+          "temperature_K": 1.1368683772161603e-13,
+          "stress_GPa": 1.1102230246251565e-16,
+          "extended_energy_eV_per_atom": 4.440892098500626e-16
+        },
+        "temperature_boundary_continuity_checked": false,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "00b0fd2a1fde687b68163efbebbe5ad2b1e82d3145faadf4a39a3c823681d734"
+      },
+      {
+        "job": "pilot__CsPbI3_black__frozen_mace__v37",
+        "stage": 1,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 2.7755575615628914e-17,
+          "temperature_K": 1.7053025658242404e-13,
+          "stress_GPa": 1.6653345369377348e-16,
+          "extended_energy_eV_per_atom": 4.440892098500626e-16
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "bebe70b288dfe23d4d89a64691ee6f5b1b1c4306a220cb0815b5a2d48880174a"
+      },
+      {
+        "job": "pilot__CsPbI3_black__frozen_mace__v37",
+        "stage": 2,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 2.7755575615628914e-17,
+          "temperature_K": 2.2737367544323206e-13,
+          "stress_GPa": 2.0816681711721685e-16,
+          "extended_energy_eV_per_atom": 4.440892098500626e-16
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "5596c5231c71a2a58fe48a4a5a9594f2b4aaa161faa079ce38c7764995348721"
+      },
+      {
+        "job": "pilot__CsPbI3_black__frozen_mace__v37",
+        "stage": 3,
+        "samples": 251,
+        "passed": true,
+        "independent_extended_energy_checks": 10,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 5.551115123125783e-17,
+          "temperature_K": 3.410605131648481e-13,
+          "stress_GPa": 2.220446049250313e-16,
+          "extended_energy_eV_per_atom": 4.440892098500626e-16
+        },
+        "temperature_boundary_continuity_checked": true,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "de683a8b6b871c9f6615b9c39e3d64269e7d9eb4061d5997a60df9156d449ba4"
+      },
+      {
+        "job": "dwell_check__CsPbI3_black__frozen_mace__v37",
+        "stage": 0,
+        "samples": 501,
+        "passed": true,
+        "independent_extended_energy_checks": 20,
+        "maximum_discrepancies": {
+          "kinetic_eV_per_atom": 1.3877787807814457e-17,
+          "temperature_K": 1.1368683772161603e-13,
+          "stress_GPa": 1.1102230246251565e-16,
+          "extended_energy_eV_per_atom": 8.881784197001252e-16
+        },
+        "temperature_boundary_continuity_checked": false,
+        "numerical_energy_check_passed": true,
+        "source_completion_sha256": "209f121f9d249db0933fa7f6a6084627c798626ede5eacd9e85e8c9af6d99123"
+      }
+    ],
+    "protocol_sha256": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+    "script_sha256": "bb8ad522a42e643a1cd42355581d50227ae8ec0feea848849d066b17aef19ca6",
+    "scope": "Artifact hashes, sample coverage, mass/kinetic/temperature/stress units, independent MTK energy reconstruction, exact state continuity between temperatures. Does not establish sampling convergence or agreement with DFT."
+  },
+  "precision_preflight": {
+    "passed": true,
+    "results": [
+      {
+        "system": "SrMnO3",
+        "repeat": 1,
+        "n_atoms": 40,
+        "passed": true,
+        "native_vs_optimized64_max_force_difference_eV_per_A": 7.632783294297951e-15,
+        "finite_difference_errors_eV_per_A": [
+          8.033169893173486e-09,
+          2.1534287547586572e-09
+        ],
+        "native64_peak_bytes": 1549260288,
+        "optimized64_peak_bytes": 314628608,
+        "integer_graph_equal": true,
+        "source_structure_sha256": "4fc03daceb06252d732dc48a6698af33c0a36bab76ed3d3e542fa872ad21332b"
+      },
+      {
+        "system": "SrMnO3",
+        "repeat": 2,
+        "n_atoms": 320,
+        "passed": true,
+        "native_vs_optimized64_max_force_difference_eV_per_A": 1.1435297153639112e-14,
+        "finite_difference_errors_eV_per_A": [
+          1.274235733594864e-08,
+          3.3276660871273123e-09
+        ],
+        "native64_peak_bytes": 11680286720,
+        "optimized64_peak_bytes": 1925699584,
+        "integer_graph_equal": true,
+        "source_structure_sha256": "4fc03daceb06252d732dc48a6698af33c0a36bab76ed3d3e542fa872ad21332b"
+      },
+      {
+        "system": "LaMnO3",
+        "repeat": 1,
+        "n_atoms": 40,
+        "passed": true,
+        "native_vs_optimized64_max_force_difference_eV_per_A": 3.452793606584237e-14,
+        "finite_difference_errors_eV_per_A": [
+          3.909410425939619e-08,
+          9.80197997768606e-09
+        ],
+        "native64_peak_bytes": 1216444416,
+        "optimized64_peak_bytes": 258836992,
+        "integer_graph_equal": true,
+        "source_structure_sha256": "0107e3fffa823ad3a2bd4f323208bffa4e3ef978454414d52c7529242e8e5f0c"
+      },
+      {
+        "system": "LaMnO3",
+        "repeat": 2,
+        "n_atoms": 320,
+        "passed": true,
+        "native_vs_optimized64_max_force_difference_eV_per_A": 4.6965903388596075e-14,
+        "finite_difference_errors_eV_per_A": [
+          9.016932853156412e-09,
+          2.7641567784675303e-09
+        ],
+        "native64_peak_bytes": 9059979264,
+        "optimized64_peak_bytes": 1498147328,
+        "integer_graph_equal": true,
+        "source_structure_sha256": "0107e3fffa823ad3a2bd4f323208bffa4e3ef978454414d52c7529242e8e5f0c"
+      }
+    ],
+    "foundation_sha256": "818dbd975187b2df03eb56d0c4f28fdd3bd05aa97758b2c530be80b72cfdc335",
+    "float64_state_sha256": "af11d916837ed1d63dba2e107d71973973ad5f35054a7ceffd28238d708572bb",
+    "float64_projected_back_to_float32_sha256": "818dbd975187b2df03eb56d0c4f28fdd3bd05aa97758b2c530be80b72cfdc335",
+    "protocol_sha256": "6e7d9386ae6169fc4035217317ff83da1353e3d583bf89188ced5694e8f1a90c",
+    "source_hashes": {
+      "chgnet_force_precision.py": "e2098c727ce2de1944148a0df2b677accf51ec6b0c0c54cb29f6ed09f3cb12b6",
+      "validate_chgnet_float64.py": "9f38193658b3cc380bb1e33a25c0085ee5756701026fc6e7795eac57fc322ac6"
+    }
+  },
+  "native_float32_repeatability": [
+    {
+      "deterministic": false,
+      "native_repeat_max_difference": 6.22868537902832e-06,
+      "adapter_vs_native_max": 4.727393388748169e-06
+    },
+    {
+      "deterministic": true,
+      "native_repeat_max_difference": 0.0,
+      "adapter_vs_native_max": 4.552304744720459e-06
+    }
+  ],
+  "precision_diagnostic_completed_cases": 10,
+  "precision_diagnostic_registered_cases": 32,
+  "source_sha256": {
+    "results/chgnet_float64_preflight_20261117/completed.json": "0cf7102bef6e8d34247401a1c5e34ebbcfb5c7c4ed1d26f965726b229124a415",
+    "results/chgnet_precision_preflight_20261117/repeatability_diagnosis.json": "7a30b1511885c837dc688ecb6573f722c2f7c809ab476ae66ee8ac7d3942c814",
+    "results/npt_heating_cooling_20261117/independent_trajectory_audit.json": "e65b7696bf2495f85cf9fc2fb8c3b26e3cb2827088cfcc68290a59a39aa44f4c",
+    "results/npt_observables_20261117/pilot__CsPbI3_black__frozen_mace__v37/stage_00_heating_300K/completed.json": "d59931047f452814fb67833b8fcde3208ba4bd1bc2191e62617f76334cce0f95",
+    "results/npt_observables_20261117/dwell_check__CsPbI3_black__frozen_mace__v37/stage_00_heating_300K/completed.json": "409b091cc4f98cefa19c5c841605d6d47f4ffd93728e00245f32935df84e5bc2"
+  },
+  "scope": "Report evidence snapshot; running jobs may advance afterward. This is not project completion.",
+  "NPT_initial_dwell_comparison": [
+    {
+      "tier": "pilot",
+      "production_frames": 150,
+      "rotation": {
+        "available": true,
+        "mean": 15.322393432011959,
+        "standard_deviation": 0.2799282295787652,
+        "autocorrelation_time_ps": 0.1579717623105831,
+        "effective_samples": 9.495367893984112,
+        "autocorrelation_last_lag_ps": 0.28,
+        "block_duration_ps": 0.8,
+        "complete_blocks": 3,
+        "block_confidence_interval_95": null,
+        "first_half_mean": 15.282847168881956,
+        "second_half_mean": 15.361939695141961,
+        "adequate_effective_samples": false
+      },
+      "checks": {
+        "temperature_K_dof3N_effective_samples": true,
+        "temperature_K_dof3N_half_window_agreement": true,
+        "volume_A3_per_atom_effective_samples": true,
+        "volume_A3_per_atom_half_window_agreement": true,
+        "mean_JT_amplitude_A_effective_samples": true,
+        "mean_JT_amplitude_A_half_window_agreement": true,
+        "mean_rotation_magnitude_degrees_effective_samples": false,
+        "mean_rotation_magnitude_degrees_half_window_agreement": true,
+        "mean_temperature_within_5_percent": true,
+        "all_production_geometry_valid": true
+      },
+      "source_sha256": "d59931047f452814fb67833b8fcde3208ba4bd1bc2191e62617f76334cce0f95"
+    },
+    {
+      "tier": "dwell_check",
+      "production_frames": 300,
+      "rotation": {
+        "available": true,
+        "mean": 15.906839515565073,
+        "standard_deviation": 0.5493160641094295,
+        "autocorrelation_time_ps": 0.23179712743268435,
+        "effective_samples": 12.9423519317392,
+        "autocorrelation_last_lag_ps": 0.4,
+        "block_duration_ps": 1.16,
+        "complete_blocks": 5,
+        "block_confidence_interval_95": [
+          15.463570112039388,
+          16.31925512189687
+        ],
+        "first_half_mean": 15.875748380517683,
+        "second_half_mean": 15.937930650612465,
+        "adequate_effective_samples": false
+      },
+      "checks": {
+        "temperature_K_dof3N_effective_samples": true,
+        "temperature_K_dof3N_half_window_agreement": true,
+        "volume_A3_per_atom_effective_samples": true,
+        "volume_A3_per_atom_half_window_agreement": true,
+        "mean_JT_amplitude_A_effective_samples": true,
+        "mean_JT_amplitude_A_half_window_agreement": true,
+        "mean_rotation_magnitude_degrees_effective_samples": false,
+        "mean_rotation_magnitude_degrees_half_window_agreement": true,
+        "mean_temperature_within_5_percent": true,
+        "all_production_geometry_valid": true
+      },
+      "source_sha256": "409b091cc4f98cefa19c5c841605d6d47f4ffd93728e00245f32935df84e5bc2"
+    }
+  ]
+}

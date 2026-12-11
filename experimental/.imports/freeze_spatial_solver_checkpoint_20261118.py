@@ -1,0 +1,1 @@
+../training/freeze_spatial_solver_checkpoint.py

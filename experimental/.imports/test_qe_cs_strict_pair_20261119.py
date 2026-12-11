@@ -1,0 +1,1 @@
+../dft/test_qe_cs_strict_pair.py

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "pages": 30,
+  "pdf_sha256": "203944fe2067c3d927a7896371c365e56af2aefe335b6336eca257b810ae1064",
+  "all_pages_identical_to_reviewed_sources": true,
+  "appended_pages_rendered_and_visually_reviewed": [
+    27,
+    28,
+    29,
+    30
+  ],
+  "no_overlap_or_clipping_in_appended_pages": true,
+  "all_pages_text_bounds_checked": true,
+  "reviewed_page_sha256": {
+    "page-27.png": "6fde5e07385dda41a8aa1de96cdc2c4417fb88c0e16bfc53344b841ae1a9d0d9",
+    "page-28.png": "917ddfb0db3e58dbafec0850a5a7ee45aa116b5220f82d6affaf0f3b173bdcd9",
+    "page-29.png": "11aa46f483960b0e1efa134e9e37588cfcb7a5e1190e89bad4d64724623a0057",
+    "page-30.png": "e206ea08ac8f956171a75d34eaea470bc97a9dd586a549e7cec5408204c7971c"
+  },
+  "at_utc": "2026-11-19T06:11:55.877773+00:00"
+}

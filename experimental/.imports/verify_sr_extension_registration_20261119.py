@@ -1,0 +1,1 @@
+../utilities/verify_sr_extension_reg.py

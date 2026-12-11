@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-11-19T01:09:36.804116+00:00",
+  "files_verified": 7,
+  "sha256": {
+    "joint_and_Q2_sampling.png": "4b32083c09a5e5ebdc1131f32bd332bba48a071c2234290915e35d24c36e1a9b",
+    "joint_and_Q2_sampling.pdf": "94aa11eb27a71c2ff5a49fc914e93aa9e212a1431f2e6fbc303a2f84370edd0a",
+    "source_data.json": "dd8c04525ef8afdd03b43786369a8d6c4e152e30356dec8391fd8bfd4be414b5",
+    "verified.json": "dd8c04525ef8afdd03b43786369a8d6c4e152e30356dec8391fd8bfd4be414b5",
+    "README_zh.txt": "e380c043a0cac3a8cfdd37dd567e332b98410e918d12873c195e223f8c8f15e5",
+    "verify_plot_first_trained_npt_20261119.py": "3d8c486cd83161d2e6dfa6ed790df39d97ef654a86f9ff0d7e6c2c650ac62deb",
+    "archive_receipt.json": "39fea6c50173652875314984fdf26f345d1a61c02e7e2fd4ae77a3b3c3286ee5"
+  },
+  "frozen_README_unchanged": true
+}

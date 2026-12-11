@@ -1,0 +1,24 @@
+{
+  "all_original_dependencies_sources_binary_and_inputs_verified": true,
+  "actual_terminal_handles": {
+    "SrMnO3": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "LaMnO3": {
+      "live": false,
+      "reason": "missing_handle"
+    },
+    "collector": {
+      "live": false,
+      "reason": "missing_handle"
+    }
+  },
+  "minimal_wavefunction_files": {
+    "CsPbI3_black": 0,
+    "SrMnO3": 0,
+    "LaMnO3": 0
+  },
+  "protocol_sha256": "100b7dc487e6d2eaf3807db22212776ab6d571f7bd45252b7a48b978500a3613",
+  "completed_sha256": "a1280d47dc77589cfea3c178a9b96cb0b7b910411269a25dc23e1575f0b9ccec"
+}

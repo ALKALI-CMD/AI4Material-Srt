@@ -1,0 +1,1 @@
+../dynamics/test_perovskite_geometry.py

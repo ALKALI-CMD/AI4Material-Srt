@@ -1,0 +1,4202 @@
+{
+  "model_materials": 60,
+  "curves": 240,
+  "attribution_passed": 228,
+  "failures": [
+    {
+      "system": "LaMnO3",
+      "model": "frozen_chgnet",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.003444173706701883,
+          -0.0034445171882236053,
+          -0.009173185494715963,
+          -0.0,
+          -0.0,
+          -0.0034454680576994612,
+          -0.003442605084304845,
+          -0.00917278390261406,
+          -0.0,
+          -0.0,
+          -0.003444326613961555,
+          -0.003442711128138883,
+          -0.009173185503687646,
+          -0.0,
+          -0.0,
+          -0.003443941185424657,
+          -0.0034445098865209154,
+          -0.009172394518139575,
+          -0.0,
+          -0.0,
+          -0.003445070721737611,
+          -0.003444065550999399,
+          -0.009171978547007013,
+          -0.0,
+          -0.0,
+          -0.0034437556951414532,
+          -0.0034428489432700724,
+          -0.009173646894521858,
+          -0.0,
+          -0.0,
+          -0.0034451681158716115,
+          -0.00344499290676035,
+          -0.009172551034623411,
+          -0.0,
+          -0.0,
+          -0.0034444038335848088,
+          -0.0034414486970883746,
+          -0.009173133080014169
+        ],
+        "sum_eV": -0.12848686629075318,
+        "energy_difference_eV": -0.130859375,
+        "residual_eV": 0.0023725087092468233,
+        "relative_residual": 0.018130215807975726,
+        "passed": false,
+        "tolerance_eV": 0.000130859375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0003954078590671286
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "frozen_chgnet",
+      "mode": "Q2_xy",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          0.0644603508582895,
+          0.0644603191780226,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0644603556799593,
+          0.06446031994982404,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446033597483783,
+          0.06446031230772357,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446031566264229,
+          0.06446028775406513,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446037448242319,
+          0.0644602611252088,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446039240195525,
+          0.06446028645764973,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0644603925715317,
+          0.06446033632826607,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446039317360708,
+          0.06446031065589627,
+          -0.0
+        ],
+        "sum_eV": 1.0313653445619022,
+        "energy_difference_eV": 1.027099609375,
+        "residual_eV": 0.004265735186902209,
+        "relative_residual": 0.004153185482660197,
+        "passed": false,
+        "tolerance_eV": 0.001027099609375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0007186122413729984
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed17",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.0034442083498424265,
+          -0.0034442414312041082,
+          -0.00917236006176866,
+          -0.0,
+          -0.0,
+          -0.0034457642620168284,
+          -0.0034426792476693786,
+          -0.0091726984333243,
+          -0.0,
+          -0.0,
+          -0.0034458146458933945,
+          -0.003442467550816436,
+          -0.009173355629168843,
+          -0.0,
+          -0.0,
+          -0.0034437804810809494,
+          -0.003444611460916045,
+          -0.009171993598719815,
+          -0.0,
+          -0.0,
+          -0.003445333108676331,
+          -0.0034429990371805854,
+          -0.009171984319311825,
+          -0.0,
+          -0.0,
+          -0.0034432280594723303,
+          -0.0034427065384919652,
+          -0.00917382790393165,
+          -0.0,
+          -0.0,
+          -0.0034450782672642726,
+          -0.0034440665938777104,
+          -0.009172627812546075,
+          -0.0,
+          -0.0,
+          -0.003444527185118236,
+          -0.0034415217833802807,
+          -0.009173339624222116
+        ],
+        "sum_eV": -0.12848521538589458,
+        "energy_difference_eV": -0.130859375,
+        "residual_eV": 0.00237415961410542,
+        "relative_residual": 0.018142831677939925,
+        "passed": false,
+        "tolerance_eV": 0.000130859375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.00039594853426725383
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed17",
+      "mode": "Q2_xy",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          0.06446033071109442,
+          0.06446030618797184,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446031010045122,
+          0.06446036231879221,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446035524656525,
+          0.06446035818319515,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446034114172901,
+          0.06446035271691018,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446041289718354,
+          0.06446026888120027,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0644603714311515,
+          0.06446028425307399,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446041456628976,
+          0.06446033514177844,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446038145766525,
+          0.06446032240869179,
+          -0.0
+        ],
+        "sum_eV": 1.031365507643744,
+        "energy_difference_eV": 1.027099609375,
+        "residual_eV": 0.004265898268744017,
+        "relative_residual": 0.004153344261653314,
+        "passed": false,
+        "tolerance_eV": 0.001027099609375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0007185871844376385
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed29",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.003443710801799661,
+          -0.0034438437883584066,
+          -0.009172943712502851,
+          -0.0,
+          -0.0,
+          -0.0034459099816424536,
+          -0.003442567888624634,
+          -0.009172931426971728,
+          -0.0,
+          -0.0,
+          -0.003444624933366415,
+          -0.0034414431786742995,
+          -0.009173363523138467,
+          -0.0,
+          -0.0,
+          -0.0034433271413559317,
+          -0.003444463254931116,
+          -0.0091723557660779,
+          -0.0,
+          -0.0,
+          -0.0034455004658469086,
+          -0.003443643806036475,
+          -0.009172209592784517,
+          -0.0,
+          -0.0,
+          -0.0034432511281829344,
+          -0.0034423114619636353,
+          -0.00917419159195458,
+          -0.0,
+          -0.0,
+          -0.00344505509023368,
+          -0.003445082747362305,
+          -0.009172353787063606,
+          -0.0,
+          -0.0,
+          -0.0034448734670128184,
+          -0.0034425857396983605,
+          -0.009173180846034131
+        ],
+        "sum_eV": -0.12848572512161782,
+        "energy_difference_eV": -0.130859375,
+        "residual_eV": 0.002373649878382178,
+        "relative_residual": 0.018138936384054852,
+        "passed": false,
+        "tolerance_eV": 0.000130859375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.00039550659957643744
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed29",
+      "mode": "Q2_xy",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          0.06446032074357769,
+          0.06446034708864876,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446033683149964,
+          0.06446031921214758,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446031559850116,
+          0.06446034711439412,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446031894478536,
+          0.06446031075926294,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446040630380905,
+          0.06446023893540419,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446038241449398,
+          0.06446024574651373,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446038513385752,
+          0.06446030287543181,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446040114796757,
+          0.06446029041172413,
+          -0.0
+        ],
+        "sum_eV": 1.0313652692620192,
+        "energy_difference_eV": 1.027099609375,
+        "residual_eV": 0.004265659887019213,
+        "relative_residual": 0.004153112169534275,
+        "passed": false,
+        "tolerance_eV": 0.001027099609375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0007186101763135555
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed43",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.0034443442224202617,
+          -0.0034446732102985152,
+          -0.009172529157675115,
+          -0.0,
+          -0.0,
+          -0.0034459607058287063,
+          -0.003442711810088057,
+          -0.009172798209797408,
+          -0.0,
+          -0.0,
+          -0.0034450564960965854,
+          -0.003443358414166484,
+          -0.009173326138967925,
+          -0.0,
+          -0.0,
+          -0.0034432192246361313,
+          -0.0034453105641704183,
+          -0.00917225631517311,
+          -0.0,
+          -0.0,
+          -0.0034459744441938892,
+          -0.003443176864641423,
+          -0.009171787893895358,
+          -0.0,
+          -0.0,
+          -0.0034435982222155276,
+          -0.003442546380642759,
+          -0.009174068866638732,
+          -0.0,
+          -0.0,
+          -0.0034447877239440774,
+          -0.0034445928123931577,
+          -0.009172907410023863,
+          -0.0,
+          -0.0,
+          -0.003444145659931665,
+          -0.0034426033121761814,
+          -0.00917327333226616
+        ],
+        "sum_eV": -0.1284890073922815,
+        "energy_difference_eV": -0.130859375,
+        "residual_eV": 0.0023703676077184987,
+        "relative_residual": 0.018113853957490617,
+        "passed": false,
+        "tolerance_eV": 0.000130859375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0003954054130450996
+      }
+    },
+    {
+      "system": "LaMnO3",
+      "model": "chgnet_efsm_seed43",
+      "mode": "Q2_xy",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          0.06446035072338667,
+          0.06446033126816529,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446034153655533,
+          0.06446034356267431,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446034519501621,
+          0.06446032564845622,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446032865909002,
+          0.06446032796216411,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446039722660483,
+          0.06446025759024845,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446039193972503,
+          0.06446026138351547,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446039225477714,
+          0.06446031131504334,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.06446038672147586,
+          0.06446027383983509,
+          -0.0
+        ],
+        "sum_eV": 1.0313653668267333,
+        "energy_difference_eV": 1.027099609375,
+        "residual_eV": 0.004265757451733299,
+        "relative_residual": 0.004153207160042688,
+        "passed": false,
+        "tolerance_eV": 0.001027099609375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.000718583942240239
+      }
+    },
+    {
+      "system": "CsPbI3_black",
+      "model": "frozen_chgnet",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.005134827713323826,
+          -0.0051348278345858915,
+          -0.00527500088929856,
+          -0.0,
+          -0.0,
+          -0.005134907558293993,
+          -0.005134890890986848,
+          -0.005274997798743563,
+          -0.0,
+          -0.0,
+          -0.00513488570456132,
+          -0.005134819813734402,
+          -0.005275069596618935,
+          -0.0,
+          -0.0,
+          -0.005134883317104997,
+          -0.005134904390701442,
+          -0.005275075034015525,
+          -0.0,
+          -0.0,
+          -0.005134816214146414,
+          -0.00513489788476529,
+          -0.00527507131523527,
+          -0.0,
+          -0.0,
+          -0.005134887566393137,
+          -0.005134887832927574,
+          -0.005275070671856442,
+          -0.0,
+          -0.0,
+          -0.005134880124977702,
+          -0.00513486305186812,
+          -0.005275098080928775,
+          -0.0,
+          -0.0,
+          -0.005134922000993097,
+          -0.005134844758374268,
+          -0.005275093137457712
+        ],
+        "sum_eV": -0.12435842318189311,
+        "energy_difference_eV": -0.12410736083984375,
+        "residual_eV": -0.0002510623420493574,
+        "relative_residual": 0.002022944814476755,
+        "passed": false,
+        "tolerance_eV": 0.00012410736083984375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.0001945509320358729
+      }
+    },
+    {
+      "system": "CsPbI3_black",
+      "model": "chgnet_efsm_seed17",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.005134842697636767,
+          -0.0051348429159222,
+          -0.00527501629830004,
+          -0.0,
+          -0.0,
+          -0.0051349012202109015,
+          -0.005134889730010868,
+          -0.005274991588202769,
+          -0.0,
+          -0.0,
+          -0.005134887570411834,
+          -0.005134837222536937,
+          -0.005275083464224932,
+          -0.0,
+          -0.0,
+          -0.005134874405557096,
+          -0.005134922983641168,
+          -0.00527506733829258,
+          -0.0,
+          -0.0,
+          -0.005134801205319084,
+          -0.005134902220988735,
+          -0.005275070210391433,
+          -0.0,
+          -0.0,
+          -0.005134881551173188,
+          -0.0051349003418386,
+          -0.005275072199899983,
+          -0.0,
+          -0.0,
+          -0.005134906283179583,
+          -0.0051348598528227485,
+          -0.00527506765146496,
+          -0.0,
+          -0.0,
+          -0.005134947141897737,
+          -0.005134854481086762,
+          -0.005275082700440274
+        ],
+        "sum_eV": -0.12435850327545118,
+        "energy_difference_eV": -0.12410736083984375,
+        "residual_eV": -0.0002511424356074349,
+        "relative_residual": 0.002023590171509049,
+        "passed": false,
+        "tolerance_eV": 0.00012410736083984375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.00019454748159767644
+      }
+    },
+    {
+      "system": "CsPbI3_black",
+      "model": "chgnet_efsm_seed29",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.005134832734501476,
+          -0.005134837598378572,
+          -0.005274999716243884,
+          -0.0,
+          -0.0,
+          -0.0051348900858372,
+          -0.0051348832093009444,
+          -0.005275008186503065,
+          -0.0,
+          -0.0,
+          -0.005134876979648803,
+          -0.005134822304638463,
+          -0.005275079505305485,
+          -0.0,
+          -0.0,
+          -0.005134879512799631,
+          -0.005134912410583078,
+          -0.0052750774373479135,
+          -0.0,
+          -0.0,
+          -0.00513479484637327,
+          -0.005134900720013605,
+          -0.005275063234392311,
+          -0.0,
+          -0.0,
+          -0.005134854886561419,
+          -0.005134888221218202,
+          -0.005275077988305996,
+          -0.0,
+          -0.0,
+          -0.005134890756643659,
+          -0.005134869865161569,
+          -0.005275097783649322,
+          -0.0,
+          -0.0,
+          -0.00513493215400988,
+          -0.005134847012337159,
+          -0.005275071892049177
+        ],
+        "sum_eV": -0.12435838904180409,
+        "energy_difference_eV": -0.12410736083984375,
+        "residual_eV": -0.0002510282019603377,
+        "relative_residual": 0.002022669729350549,
+        "passed": false,
+        "tolerance_eV": 0.00012410736083984375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.00019454168764033563
+      }
+    },
+    {
+      "system": "CsPbI3_black",
+      "model": "chgnet_efsm_seed43",
+      "mode": "R_xy_M_z",
+      "attribution": {
+        "atom_attribution_eV": [
+          -0.0,
+          -0.0,
+          -0.005134837294803659,
+          -0.00513484365937457,
+          -0.005275009730917643,
+          -0.0,
+          -0.0,
+          -0.005134877871898156,
+          -0.0051348832970537035,
+          -0.005274992749765492,
+          -0.0,
+          -0.0,
+          -0.005134862012908305,
+          -0.005134842704163347,
+          -0.005275071828747962,
+          -0.0,
+          -0.0,
+          -0.0051348763897119945,
+          -0.005134894259824683,
+          -0.005275070195763625,
+          -0.0,
+          -0.0,
+          -0.005134813051382567,
+          -0.00513491481817077,
+          -0.005275075153928652,
+          -0.0,
+          -0.0,
+          -0.005134862248510966,
+          -0.0051348871123037656,
+          -0.005275082346865343,
+          -0.0,
+          -0.0,
+          -0.005134899657664185,
+          -0.005134852302873058,
+          -0.005275098008726763,
+          -0.0,
+          -0.0,
+          -0.005134923592697539,
+          -0.005134845436607055,
+          -0.005275088647971925
+        ],
+        "sum_eV": -0.12435840437263573,
+        "energy_difference_eV": -0.12410736083984375,
+        "residual_eV": -0.00025104353279198355,
+        "relative_residual": 0.0020227932581367717,
+        "passed": false,
+        "tolerance_eV": 0.00012410736083984375,
+        "max_atom_difference_from_lower_quadrature_eV": 0.00019455062705607627
+      }
+    }
+  ],
+  "maximum_relative_completeness_residual": 0.018142831677939925,
+  "maximum_inversion_difference_eV_per_atom": 7.629394531277756e-07,
+  "maximum_16_to_32_atom_attribution_difference_eV": 0.0007343216841373401,
+  "models": {
+    "SrMnO3": {
+      "frozen_mace": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00011426179173312789,
+          "minimum_relative_energy_meV_per_atom": -0.4739361460522673,
+          "endpoint_relative_energy_meV_per_atom": 32.087731372300254,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00022996834733604032,
+          "minimum_relative_energy_meV_per_atom": -1.6205379543407616,
+          "endpoint_relative_energy_meV_per_atom": 22.65178996772761,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004894545994716282,
+          "minimum_relative_energy_meV_per_atom": -0.9789091989432565,
+          "endpoint_relative_energy_meV_per_atom": 283.62490512267726,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.3816427009485326,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 47.921878182282285,
+          "attribution_passed": true
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001194000244140625,
+          "minimum_relative_energy_meV_per_atom": -0.238800048828125,
+          "endpoint_relative_energy_meV_per_atom": 26.50604248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000266265869140625,
+          "minimum_relative_energy_meV_per_atom": -1.422119140625,
+          "endpoint_relative_energy_meV_per_atom": 16.50238037109375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0005504608154296875,
+          "minimum_relative_energy_meV_per_atom": -1.100921630859375,
+          "endpoint_relative_energy_meV_per_atom": 263.0729675292969,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5047607421875002,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 53.71246337890625,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001940228984082637,
+          "minimum_relative_energy_meV_per_atom": -1.0989213627567551,
+          "endpoint_relative_energy_meV_per_atom": 27.336834842071767,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003084378874341098,
+          "minimum_relative_energy_meV_per_atom": -2.9593447964572306,
+          "endpoint_relative_energy_meV_per_atom": 17.979526253361655,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007237555728792699,
+          "minimum_relative_energy_meV_per_atom": -2.4215443070247034,
+          "endpoint_relative_energy_meV_per_atom": 270.92106211562026,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.3404071184331771,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 43.12140294078404,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00016837640790328122,
+          "minimum_relative_energy_meV_per_atom": -0.8715446995964271,
+          "endpoint_relative_energy_meV_per_atom": 30.96946013012456,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00030044649648317543,
+          "minimum_relative_energy_meV_per_atom": -2.719135528958816,
+          "endpoint_relative_energy_meV_per_atom": 19.916406462898806,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000674115853957602,
+          "minimum_relative_energy_meV_per_atom": -1.8020157304349027,
+          "endpoint_relative_energy_meV_per_atom": 284.7413645278877,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.4750863682909314,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 50.286718745216774,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00020115960630917584,
+          "minimum_relative_energy_meV_per_atom": -1.138128270940797,
+          "endpoint_relative_energy_meV_per_atom": 28.359605671164445,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003215772628216484,
+          "minimum_relative_energy_meV_per_atom": -3.08364618060466,
+          "endpoint_relative_energy_meV_per_atom": 18.631501536707162,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007521184228124866,
+          "minimum_relative_energy_meV_per_atom": -2.4851222433014186,
+          "endpoint_relative_energy_meV_per_atom": 277.32604064526356,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.3747989408509513,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 44.95099330566603,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00019396701160445673,
+          "minimum_relative_energy_meV_per_atom": -1.0986362003905015,
+          "endpoint_relative_energy_meV_per_atom": 27.33611030671028,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00030838669136059595,
+          "minimum_relative_energy_meV_per_atom": -2.959100953427196,
+          "endpoint_relative_energy_meV_per_atom": 17.977840088576613,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007235727484193432,
+          "minimum_relative_energy_meV_per_atom": -2.4200283133779976,
+          "endpoint_relative_energy_meV_per_atom": 270.92210942234516,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.34047065307049723,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 43.108649897919804,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001696266745298658,
+          "minimum_relative_energy_meV_per_atom": -0.8811361608252355,
+          "endpoint_relative_energy_meV_per_atom": 30.920270320031307,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003002714161333131,
+          "minimum_relative_energy_meV_per_atom": -2.714982054288839,
+          "endpoint_relative_energy_meV_per_atom": 19.944791411901974,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0006749804475767007,
+          "minimum_relative_energy_meV_per_atom": -1.807559359768618,
+          "endpoint_relative_energy_meV_per_atom": 284.89874356361753,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.4725697843718992,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 50.10890673031696,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00020133002159070657,
+          "minimum_relative_energy_meV_per_atom": -1.1394913058850875,
+          "endpoint_relative_energy_meV_per_atom": 28.35061098895153,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00032162001820807974,
+          "minimum_relative_energy_meV_per_atom": -3.0843457228598936,
+          "endpoint_relative_energy_meV_per_atom": 18.629552685062833,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007523184835399377,
+          "minimum_relative_energy_meV_per_atom": -2.4856401064511147,
+          "endpoint_relative_energy_meV_per_atom": 277.3144240232668,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.37382799380225173,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 44.86443112979117,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00017038664468316256,
+          "minimum_relative_energy_meV_per_atom": -0.8951508645921535,
+          "endpoint_relative_energy_meV_per_atom": 29.903383484111146,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0002906680273007112,
+          "minimum_relative_energy_meV_per_atom": -2.555749453694034,
+          "endpoint_relative_energy_meV_per_atom": 20.171218633163335,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0006597444900535265,
+          "minimum_relative_energy_meV_per_atom": -1.7735656508676811,
+          "endpoint_relative_energy_meV_per_atom": 279.8158048830601,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.4230226025026697,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 47.32191671989341,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00022635616040318497,
+          "minimum_relative_energy_meV_per_atom": -1.332553312001039,
+          "endpoint_relative_energy_meV_per_atom": 26.621841400022106,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003363242339247563,
+          "minimum_relative_energy_meV_per_atom": -3.350579137784848,
+          "endpoint_relative_energy_meV_per_atom": 17.14023581433679,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008067327883878761,
+          "minimum_relative_energy_meV_per_atom": -2.9247443697826725,
+          "endpoint_relative_energy_meV_per_atom": 270.66072257332365,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5627081951075755,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 55.745745719374895,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0002028378785272622,
+          "minimum_relative_energy_meV_per_atom": -1.1501806186146268,
+          "endpoint_relative_energy_meV_per_atom": 28.01940608990776,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003152290667255642,
+          "minimum_relative_energy_meV_per_atom": -2.9810433409764414,
+          "endpoint_relative_energy_meV_per_atom": 18.689228696190696,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007397154224854319,
+          "minimum_relative_energy_meV_per_atom": -2.36874191865013,
+          "endpoint_relative_energy_meV_per_atom": 277.10151088706,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.43022716126984073,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 47.79424482644572,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00017158289522143378,
+          "minimum_relative_energy_meV_per_atom": -0.9042567912345589,
+          "endpoint_relative_energy_meV_per_atom": 29.86433794206107,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0002914178104425957,
+          "minimum_relative_energy_meV_per_atom": -2.567213970968396,
+          "endpoint_relative_energy_meV_per_atom": 20.14945421527159,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0006622714003455598,
+          "minimum_relative_energy_meV_per_atom": -1.7892331299194097,
+          "endpoint_relative_energy_meV_per_atom": 279.90874332385545,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.42183171445913126,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 47.243848646901654,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0002275159761609302,
+          "minimum_relative_energy_meV_per_atom": -1.341417923146082,
+          "endpoint_relative_energy_meV_per_atom": 26.58512638954278,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00033716263885921196,
+          "minimum_relative_energy_meV_per_atom": -3.3637462727043044,
+          "endpoint_relative_energy_meV_per_atom": 17.11430731174346,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008094173122472625,
+          "minimum_relative_energy_meV_per_atom": -2.9419541806191774,
+          "endpoint_relative_energy_meV_per_atom": 270.7936408962681,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5625595773722128,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 55.72888972388483,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00020336904409035128,
+          "minimum_relative_energy_meV_per_atom": -1.1542199248765428,
+          "endpoint_relative_energy_meV_per_atom": 28.009266311541126,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00031578817277519986,
+          "minimum_relative_energy_meV_per_atom": -2.9899111086635344,
+          "endpoint_relative_energy_meV_per_atom": 18.672439921225248,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007412186912176821,
+          "minimum_relative_energy_meV_per_atom": -2.377175483331939,
+          "endpoint_relative_energy_meV_per_atom": 277.2054612206432,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.4306697988681665,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 47.83302253052142,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001825625311695944,
+          "minimum_relative_energy_meV_per_atom": -0.9927924180615834,
+          "endpoint_relative_energy_meV_per_atom": 29.24117839322804,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00030970482008143565,
+          "minimum_relative_energy_meV_per_atom": -2.9010790959588917,
+          "endpoint_relative_energy_meV_per_atom": 18.927582653255115,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007092126887236816,
+          "minimum_relative_energy_meV_per_atom": -2.146158669930287,
+          "endpoint_relative_energy_meV_per_atom": 277.46785475335685,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.3532691725729366,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 42.53350912795639,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00016629825985887693,
+          "minimum_relative_energy_meV_per_atom": -0.8542062504801606,
+          "endpoint_relative_energy_meV_per_atom": 31.13297912333337,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00029752426488229846,
+          "minimum_relative_energy_meV_per_atom": -2.6594704737277652,
+          "endpoint_relative_energy_meV_per_atom": 20.19307495242373,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0006667940893919422,
+          "minimum_relative_energy_meV_per_atom": -1.7521499005056285,
+          "endpoint_relative_energy_meV_per_atom": 285.17465727468476,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.48883452792892995,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 51.03969340057404,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001999461490960641,
+          "minimum_relative_energy_meV_per_atom": -1.1278657772891165,
+          "endpoint_relative_energy_meV_per_atom": 28.45832112298865,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -6.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00032039133783001716,
+          "minimum_relative_energy_meV_per_atom": -3.057533184025374,
+          "endpoint_relative_energy_meV_per_atom": 18.75954097907737,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0007489762409740308,
+          "minimum_relative_energy_meV_per_atom": -2.4672266293620737,
+          "endpoint_relative_energy_meV_per_atom": 276.78395100814157,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.38450287900332136,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 45.50975899807099,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001194000244140625,
+          "minimum_relative_energy_meV_per_atom": -0.238800048828125,
+          "endpoint_relative_energy_meV_per_atom": 26.50604248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000266265869140625,
+          "minimum_relative_energy_meV_per_atom": -1.422119140625,
+          "endpoint_relative_energy_meV_per_atom": 16.50238037109375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0005504608154296875,
+          "minimum_relative_energy_meV_per_atom": -1.100921630859375,
+          "endpoint_relative_energy_meV_per_atom": 263.0729675292969,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5047607421875002,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 53.71246337890625,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001194000244140625,
+          "minimum_relative_energy_meV_per_atom": -0.238800048828125,
+          "endpoint_relative_energy_meV_per_atom": 26.50604248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000266265869140625,
+          "minimum_relative_energy_meV_per_atom": -1.422119140625,
+          "endpoint_relative_energy_meV_per_atom": 16.50238037109375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0005504608154296875,
+          "minimum_relative_energy_meV_per_atom": -1.100921630859375,
+          "endpoint_relative_energy_meV_per_atom": 263.0729675292969,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5047607421875002,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 53.71246337890625,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0001194000244140625,
+          "minimum_relative_energy_meV_per_atom": -0.238800048828125,
+          "endpoint_relative_energy_meV_per_atom": 26.50604248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -4.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000266265869140625,
+          "minimum_relative_energy_meV_per_atom": -1.422119140625,
+          "endpoint_relative_energy_meV_per_atom": 16.50238037109375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -2.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0005504608154296875,
+          "minimum_relative_energy_meV_per_atom": -1.100921630859375,
+          "endpoint_relative_energy_meV_per_atom": 263.0729675292969,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.5053710937500002,
+          "minimum_relative_energy_meV_per_atom": -0.000762939453125,
+          "endpoint_relative_energy_meV_per_atom": 53.71246337890625,
+          "attribution_passed": true
+        }
+      }
+    },
+    "LaMnO3": {
+      "frozen_mace": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010582729662118595,
+          "minimum_relative_energy_meV_per_atom": -39.676929695825436,
+          "endpoint_relative_energy_meV_per_atom": -39.676929695825436,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0013334712567480977,
+          "minimum_relative_energy_meV_per_atom": -54.14131774547286,
+          "endpoint_relative_energy_meV_per_atom": -54.14131774547286,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003651147711473257,
+          "minimum_relative_energy_meV_per_atom": -60.99385798155197,
+          "endpoint_relative_energy_meV_per_atom": 4.619046476476285,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": -0.09999999999999998,
+          "central_curvature_eV_per_atom_per_parameter2": -0.04839342252978442,
+          "minimum_relative_energy_meV_per_atom": -0.1676312900841026,
+          "endpoint_relative_energy_meV_per_atom": 16.547052620498448,
+          "attribution_passed": true
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00137176513671875,
+          "minimum_relative_energy_meV_per_atom": -45.384979248046875,
+          "endpoint_relative_energy_meV_per_atom": -45.384979248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00154876708984375,
+          "minimum_relative_energy_meV_per_atom": -54.803466796875,
+          "endpoint_relative_energy_meV_per_atom": -54.803466796875,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.004277420043945312,
+          "minimum_relative_energy_meV_per_atom": -60.064697265625,
+          "endpoint_relative_energy_meV_per_atom": -3.271484375,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.09582519531250004,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 25.677490234375,
+          "attribution_passed": false
+        }
+      },
+      "efs_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000905263666709999,
+          "minimum_relative_energy_meV_per_atom": -36.36870145958113,
+          "endpoint_relative_energy_meV_per_atom": -36.36870145957971,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011665606766911197,
+          "minimum_relative_energy_meV_per_atom": -49.79070989690655,
+          "endpoint_relative_energy_meV_per_atom": -49.79070989690655,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0031839600610531703,
+          "minimum_relative_energy_meV_per_atom": -56.18995400312201,
+          "endpoint_relative_energy_meV_per_atom": 2.330891766241905,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": -0.09999999999999998,
+          "central_curvature_eV_per_atom_per_parameter2": -0.026835134664793273,
+          "minimum_relative_energy_meV_per_atom": -0.0701012861441086,
+          "endpoint_relative_energy_meV_per_atom": 15.474206465846407,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0009126796695330342,
+          "minimum_relative_energy_meV_per_atom": -36.24463359873715,
+          "endpoint_relative_energy_meV_per_atom": -36.24463359873715,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012363527438314038,
+          "minimum_relative_energy_meV_per_atom": -52.29475337471996,
+          "endpoint_relative_energy_meV_per_atom": -52.29475337471854,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003329384405327573,
+          "minimum_relative_energy_meV_per_atom": -58.104358470328066,
+          "endpoint_relative_energy_meV_per_atom": 9.592166129603186,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.0688349424922308,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 22.615921710890063,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008849901494020429,
+          "minimum_relative_energy_meV_per_atom": -35.20694828476394,
+          "endpoint_relative_energy_meV_per_atom": -35.20694828476394,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011602967330446746,
+          "minimum_relative_energy_meV_per_atom": -49.26130808401439,
+          "endpoint_relative_energy_meV_per_atom": -49.26130808401439,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0031508742815297805,
+          "minimum_relative_energy_meV_per_atom": -54.88115813558494,
+          "endpoint_relative_energy_meV_per_atom": 8.742365225542414,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.07756408036186717,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 22.61674170816832,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0009060108570174919,
+          "minimum_relative_energy_meV_per_atom": -36.40077725534496,
+          "endpoint_relative_energy_meV_per_atom": -36.40077725534496,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001167316815389441,
+          "minimum_relative_energy_meV_per_atom": -49.82339948217742,
+          "endpoint_relative_energy_meV_per_atom": -49.82339948217742,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0031861827726256562,
+          "minimum_relative_energy_meV_per_atom": -56.221589967196905,
+          "endpoint_relative_energy_meV_per_atom": 2.34464482257124,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": -0.09999999999999998,
+          "central_curvature_eV_per_atom_per_parameter2": -0.025945980084429728,
+          "minimum_relative_energy_meV_per_atom": -0.06570087783046574,
+          "endpoint_relative_energy_meV_per_atom": 15.519612673935512,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000911899485365808,
+          "minimum_relative_energy_meV_per_atom": -36.21670909194847,
+          "endpoint_relative_energy_meV_per_atom": -36.21670909194847,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012358748564579968,
+          "minimum_relative_energy_meV_per_atom": -52.279319792040724,
+          "endpoint_relative_energy_meV_per_atom": -52.279319792040724,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003327709631692599,
+          "minimum_relative_energy_meV_per_atom": -58.078583027932495,
+          "endpoint_relative_energy_meV_per_atom": 9.620918414748303,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.0690257218803936,
+          "minimum_relative_energy_meV_per_atom": 1.4210854715202004e-12,
+          "endpoint_relative_energy_meV_per_atom": 22.606027987477262,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008846269242283711,
+          "minimum_relative_energy_meV_per_atom": -35.191862036141686,
+          "endpoint_relative_energy_meV_per_atom": -35.191862036141686,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011600997454657147,
+          "minimum_relative_energy_meV_per_atom": -49.25088489744098,
+          "endpoint_relative_energy_meV_per_atom": -49.25088489744098,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0031501112679666932,
+          "minimum_relative_energy_meV_per_atom": -54.858563172943775,
+          "endpoint_relative_energy_meV_per_atom": 8.7467893778026,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.07783154544029007,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 22.614466878030726,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008485597696246572,
+          "minimum_relative_energy_meV_per_atom": -32.826149935863214,
+          "endpoint_relative_energy_meV_per_atom": -32.826149935863214,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011495493346593832,
+          "minimum_relative_energy_meV_per_atom": -47.8369481239568,
+          "endpoint_relative_energy_meV_per_atom": -47.83694812395538,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003094141409609108,
+          "minimum_relative_energy_meV_per_atom": -52.49830607522057,
+          "endpoint_relative_energy_meV_per_atom": 16.28965917619354,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.03918444536395784,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 19.52319191134677,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0009021630251417889,
+          "minimum_relative_energy_meV_per_atom": -35.14648804237197,
+          "endpoint_relative_energy_meV_per_atom": -35.14648804237197,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012570365865041567,
+          "minimum_relative_energy_meV_per_atom": -52.545949448415286,
+          "endpoint_relative_energy_meV_per_atom": -52.545949448415286,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003362144193982175,
+          "minimum_relative_energy_meV_per_atom": -58.59892799884818,
+          "endpoint_relative_energy_meV_per_atom": 11.905709104988205,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15631895933552195,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 28.10907551045574,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008952012472647653,
+          "minimum_relative_energy_meV_per_atom": -35.55458956944335,
+          "endpoint_relative_energy_meV_per_atom": -35.55458956944335,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012055471771063252,
+          "minimum_relative_energy_meV_per_atom": -51.12177589766844,
+          "endpoint_relative_energy_meV_per_atom": -51.12177589766844,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.003252441490605662,
+          "minimum_relative_energy_meV_per_atom": -57.017475146327,
+          "endpoint_relative_energy_meV_per_atom": 7.364080642811643,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.03555315708695163,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 19.782033719513947,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008473041916669643,
+          "minimum_relative_energy_meV_per_atom": -32.77009339130217,
+          "endpoint_relative_energy_meV_per_atom": -32.77009339130217,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011486961083374324,
+          "minimum_relative_energy_meV_per_atom": -47.793238475621536,
+          "endpoint_relative_energy_meV_per_atom": -47.793238475621536,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0030912448096760414,
+          "minimum_relative_energy_meV_per_atom": -52.426679800856846,
+          "endpoint_relative_energy_meV_per_atom": 16.42662291063175,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.039846667852430094,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 19.518693734838166,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0009019611234378999,
+          "minimum_relative_energy_meV_per_atom": -35.14510460243088,
+          "endpoint_relative_energy_meV_per_atom": -35.14510460243088,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001256817009881317,
+          "minimum_relative_energy_meV_per_atom": -52.5391449003223,
+          "endpoint_relative_energy_meV_per_atom": -52.5391449003223,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0033615730333849568,
+          "minimum_relative_energy_meV_per_atom": -58.59675007057632,
+          "endpoint_relative_energy_meV_per_atom": 11.918435599179134,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15695794223859147,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 28.11333136787937,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008950080780500969,
+          "minimum_relative_energy_meV_per_atom": -35.55290086339937,
+          "endpoint_relative_energy_meV_per_atom": -35.55290086339937,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012057421847046612,
+          "minimum_relative_energy_meV_per_atom": -51.13367523349979,
+          "endpoint_relative_energy_meV_per_atom": -51.13367523349979,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0032526526453356295,
+          "minimum_relative_energy_meV_per_atom": -57.01786061078735,
+          "endpoint_relative_energy_meV_per_atom": 7.354924158653375,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.035379907058654694,
+          "minimum_relative_energy_meV_per_atom": -1.4210854715202004e-12,
+          "endpoint_relative_energy_meV_per_atom": 19.75038622634031,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008932423736613515,
+          "minimum_relative_energy_meV_per_atom": -35.78845772299957,
+          "endpoint_relative_energy_meV_per_atom": -35.78845772299957,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0011947949032929729,
+          "minimum_relative_energy_meV_per_atom": -50.92184000847766,
+          "endpoint_relative_energy_meV_per_atom": -50.92184000847766,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0032282852456440025,
+          "minimum_relative_energy_meV_per_atom": -56.57323874325613,
+          "endpoint_relative_energy_meV_per_atom": 8.211107348033408,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.027372889593380037,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 19.247244416712306,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0009079088386773292,
+          "minimum_relative_energy_meV_per_atom": -36.01089521975496,
+          "endpoint_relative_energy_meV_per_atom": -36.01089521975496,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0012412289385896004,
+          "minimum_relative_energy_meV_per_atom": -52.53407317003678,
+          "endpoint_relative_energy_meV_per_atom": -52.53407317003678,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0033348537255445624,
+          "minimum_relative_energy_meV_per_atom": -58.18432588121141,
+          "endpoint_relative_energy_meV_per_atom": 10.662006004214675,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.06777876897785977,
+          "minimum_relative_energy_meV_per_atom": -1.4210854715202004e-12,
+          "endpoint_relative_energy_meV_per_atom": 22.703925856684748,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0008940184670070295,
+          "minimum_relative_energy_meV_per_atom": -35.61231377110374,
+          "endpoint_relative_energy_meV_per_atom": -35.61231377110374,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001175830723914828,
+          "minimum_relative_energy_meV_per_atom": -50.005141914064666,
+          "endpoint_relative_energy_meV_per_atom": -50.005141914064666,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0031908840939561143,
+          "minimum_relative_energy_meV_per_atom": -55.80269629251262,
+          "endpoint_relative_energy_meV_per_atom": 7.554571915774488,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.07977548503504298,
+          "minimum_relative_energy_meV_per_atom": 1.4210854715202004e-12,
+          "endpoint_relative_energy_meV_per_atom": 22.852331035419127,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00137176513671875,
+          "minimum_relative_energy_meV_per_atom": -45.384979248046875,
+          "endpoint_relative_energy_meV_per_atom": -45.384979248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00154876708984375,
+          "minimum_relative_energy_meV_per_atom": -54.803466796875,
+          "endpoint_relative_energy_meV_per_atom": -54.803466796875,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.004277420043945312,
+          "minimum_relative_energy_meV_per_atom": -60.064697265625,
+          "endpoint_relative_energy_meV_per_atom": -3.271484375,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.09582519531250004,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 25.677490234375,
+          "attribution_passed": false
+        }
+      },
+      "chgnet_efsm_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00137176513671875,
+          "minimum_relative_energy_meV_per_atom": -45.384979248046875,
+          "endpoint_relative_energy_meV_per_atom": -45.384979248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00154876708984375,
+          "minimum_relative_energy_meV_per_atom": -54.803466796875,
+          "endpoint_relative_energy_meV_per_atom": -54.803466796875,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.004277420043945312,
+          "minimum_relative_energy_meV_per_atom": -60.064697265625,
+          "endpoint_relative_energy_meV_per_atom": -3.271484375,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.09582519531250004,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 25.677490234375,
+          "attribution_passed": false
+        }
+      },
+      "chgnet_efsm_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00137176513671875,
+          "minimum_relative_energy_meV_per_atom": -45.384979248046875,
+          "endpoint_relative_energy_meV_per_atom": -45.384979248046875,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00154876708984375,
+          "minimum_relative_energy_meV_per_atom": -54.803466796875,
+          "endpoint_relative_energy_meV_per_atom": -54.803466796875,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.004277420043945312,
+          "minimum_relative_energy_meV_per_atom": -60.064697265625,
+          "endpoint_relative_energy_meV_per_atom": -3.271484375,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.09582519531250004,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 25.677490234375,
+          "attribution_passed": false
+        }
+      }
+    },
+    "CsPbI3_black": {
+      "frozen_mace": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00036033330009290767,
+          "minimum_relative_energy_meV_per_atom": -18.63378413683421,
+          "endpoint_relative_energy_meV_per_atom": -18.633784136833853,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035220070571240214,
+          "minimum_relative_energy_meV_per_atom": -18.26730831055059,
+          "endpoint_relative_energy_meV_per_atom": -18.26730831055059,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010561683341037134,
+          "minimum_relative_energy_meV_per_atom": -20.638372987544784,
+          "endpoint_relative_energy_meV_per_atom": 6.136280857923282,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.23152996958046415,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.82917213426154,
+          "attribution_passed": true
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0014479637145996093,
+          "minimum_relative_energy_meV_per_atom": -27.40802764892578,
+          "endpoint_relative_energy_meV_per_atom": -3.1026840209960938,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15670776367187508,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 11.21978759765625,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035893528478911916,
+          "minimum_relative_energy_meV_per_atom": -18.327211418764477,
+          "endpoint_relative_energy_meV_per_atom": -18.327211418764477,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003524197861690226,
+          "minimum_relative_energy_meV_per_atom": -18.065654470342807,
+          "endpoint_relative_energy_meV_per_atom": -18.065654470342807,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010551116404319493,
+          "minimum_relative_energy_meV_per_atom": -20.60690292631584,
+          "endpoint_relative_energy_meV_per_atom": 5.418874409428298,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.2230737232768832,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.16551347486275,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00034425760108742766,
+          "minimum_relative_energy_meV_per_atom": -17.825230392580238,
+          "endpoint_relative_energy_meV_per_atom": -17.825230392579883,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003460011928058115,
+          "minimum_relative_energy_meV_per_atom": -18.12097102464847,
+          "endpoint_relative_energy_meV_per_atom": -18.12097102464847,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001030850885632706,
+          "minimum_relative_energy_meV_per_atom": -21.5899175735494,
+          "endpoint_relative_energy_meV_per_atom": 0.04352802545994905,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.21942562564731827,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 17.95566420312369,
+          "attribution_passed": true
+        }
+      },
+      "efs_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003594081686196127,
+          "minimum_relative_energy_meV_per_atom": -18.46300866806203,
+          "endpoint_relative_energy_meV_per_atom": -18.46300866806203,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003546243716113118,
+          "minimum_relative_energy_meV_per_atom": -18.315459916567534,
+          "endpoint_relative_energy_meV_per_atom": -18.315459916567534,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010610785746147044,
+          "minimum_relative_energy_meV_per_atom": -21.287938142300433,
+          "endpoint_relative_energy_meV_per_atom": 2.942911268512205,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22169575554130472,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.073444691856366,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003593226624413859,
+          "minimum_relative_energy_meV_per_atom": -18.344009001113548,
+          "endpoint_relative_energy_meV_per_atom": -18.344009001113548,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003528051245403674,
+          "minimum_relative_energy_meV_per_atom": -18.082456327248053,
+          "endpoint_relative_energy_meV_per_atom": -18.082456327248053,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001056231473936009,
+          "minimum_relative_energy_meV_per_atom": -20.624089975280313,
+          "endpoint_relative_energy_meV_per_atom": 5.406001080639555,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22317935274145395,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.17387153045651,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00034506838287535753,
+          "minimum_relative_energy_meV_per_atom": -17.862723444222794,
+          "endpoint_relative_energy_meV_per_atom": -17.86272344422244,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000346839851449321,
+          "minimum_relative_energy_meV_per_atom": -18.160813381024,
+          "endpoint_relative_energy_meV_per_atom": -18.160813381024,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010332504439546143,
+          "minimum_relative_energy_meV_per_atom": -21.630827020722876,
+          "endpoint_relative_energy_meV_per_atom": -0.021507466646397688,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.21939467422441808,
+          "minimum_relative_energy_meV_per_atom": -3.552713678800501e-13,
+          "endpoint_relative_energy_meV_per_atom": 17.9533239330695,
+          "attribution_passed": true
+        }
+      },
+      "magnetic_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003599925000586701,
+          "minimum_relative_energy_meV_per_atom": -18.491032263227325,
+          "endpoint_relative_energy_meV_per_atom": -18.491032263227325,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000355214127510628,
+          "minimum_relative_energy_meV_per_atom": -18.344046070080466,
+          "endpoint_relative_energy_meV_per_atom": -18.344046070080466,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010627917037266954,
+          "minimum_relative_energy_meV_per_atom": -21.31917676028401,
+          "endpoint_relative_energy_meV_per_atom": 2.9014091735444225,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22173384615598488,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.076374657408678,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035776632713178106,
+          "minimum_relative_energy_meV_per_atom": -18.4915994288378,
+          "endpoint_relative_energy_meV_per_atom": -18.491599428837446,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035649108453590373,
+          "minimum_relative_energy_meV_per_atom": -18.606598842204747,
+          "endpoint_relative_energy_meV_per_atom": -18.606598842204747,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010639274582506355,
+          "minimum_relative_energy_meV_per_atom": -21.803105566919356,
+          "endpoint_relative_energy_meV_per_atom": 0.7837971910607422,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.2228135348474326,
+          "minimum_relative_energy_meV_per_atom": -3.552713678800501e-13,
+          "endpoint_relative_energy_meV_per_atom": 18.175552023652486,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035204130651518285,
+          "minimum_relative_energy_meV_per_atom": -18.249843463102877,
+          "endpoint_relative_energy_meV_per_atom": -18.249843463102522,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": 12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035729120834719906,
+          "minimum_relative_energy_meV_per_atom": -18.81156798050192,
+          "endpoint_relative_energy_meV_per_atom": -18.81156798050192,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010613627614427302,
+          "minimum_relative_energy_meV_per_atom": -22.5487858127444,
+          "endpoint_relative_energy_meV_per_atom": -2.7278823694246057,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.217995340869095,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 17.83522089646077,
+          "attribution_passed": true
+        }
+      },
+      "auxiliary_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003603977043795226,
+          "minimum_relative_energy_meV_per_atom": -18.625989610128357,
+          "endpoint_relative_energy_meV_per_atom": -18.625989610128002,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035841730196981556,
+          "minimum_relative_energy_meV_per_atom": -18.688121698144045,
+          "endpoint_relative_energy_meV_per_atom": -18.68812169814369,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010702103726346834,
+          "minimum_relative_energy_meV_per_atom": -21.8692705418551,
+          "endpoint_relative_energy_meV_per_atom": 0.9133952994670125,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.2220615353853362,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.117369897302993,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003587652377864181,
+          "minimum_relative_energy_meV_per_atom": -18.541271707636398,
+          "endpoint_relative_energy_meV_per_atom": -18.541271707636398,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035755263246821655,
+          "minimum_relative_energy_meV_per_atom": -18.661179972356834,
+          "endpoint_relative_energy_meV_per_atom": -18.66117997235648,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010669608406644216,
+          "minimum_relative_energy_meV_per_atom": -21.86360177827744,
+          "endpoint_relative_energy_meV_per_atom": 0.6822926868469636,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22290545543995685,
+          "minimum_relative_energy_meV_per_atom": 3.552713678800501e-13,
+          "endpoint_relative_energy_meV_per_atom": 18.183023219255645,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003530887244120429,
+          "minimum_relative_energy_meV_per_atom": -18.306725113674815,
+          "endpoint_relative_energy_meV_per_atom": -18.306725113674815,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003583818161484231,
+          "minimum_relative_energy_meV_per_atom": -18.872052038636866,
+          "endpoint_relative_energy_meV_per_atom": -18.872052038636866,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001064530402891428,
+          "minimum_relative_energy_meV_per_atom": -22.62134790022614,
+          "endpoint_relative_energy_meV_per_atom": -2.86054152897961,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.21794559297319446,
+          "minimum_relative_energy_meV_per_atom": 3.552713678800501e-13,
+          "endpoint_relative_energy_meV_per_atom": 17.83134313729704,
+          "attribution_passed": true
+        }
+      },
+      "fusion_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003613605173852008,
+          "minimum_relative_energy_meV_per_atom": -18.678473360668946,
+          "endpoint_relative_energy_meV_per_atom": -18.678473360668235,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035939927933652526,
+          "minimum_relative_energy_meV_per_atom": -18.742534978747827,
+          "endpoint_relative_energy_meV_per_atom": -18.74253497874747,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": 8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.001073080521301062,
+          "minimum_relative_energy_meV_per_atom": -21.933402363624666,
+          "endpoint_relative_energy_meV_per_atom": 0.8091462033146257,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22209843241213903,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.1202875950504,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003553232177749166,
+          "minimum_relative_energy_meV_per_atom": -18.359570160874128,
+          "endpoint_relative_energy_meV_per_atom": -18.359570160873773,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003544655720910228,
+          "minimum_relative_energy_meV_per_atom": -18.483136497165376,
+          "endpoint_relative_energy_meV_per_atom": -18.483136497165376,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010576973613765084,
+          "minimum_relative_energy_meV_per_atom": -21.793056292069934,
+          "endpoint_relative_energy_meV_per_atom": 0.6292195466468087,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.2215464960022474,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.079890949908872,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.000345326171478888,
+          "minimum_relative_energy_meV_per_atom": -17.925909982294996,
+          "endpoint_relative_energy_meV_per_atom": -17.925909982294996,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0003473176132267497,
+          "minimum_relative_energy_meV_per_atom": -18.24118775310062,
+          "endpoint_relative_energy_meV_per_atom": -18.241187753100263,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010346822654534018,
+          "minimum_relative_energy_meV_per_atom": -21.75253652951099,
+          "endpoint_relative_energy_meV_per_atom": -0.4604514379064284,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.2200643092768929,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.001119217521833,
+          "attribution_passed": true
+        }
+      },
+      "capacity_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00036064544187421884,
+          "minimum_relative_energy_meV_per_atom": -18.559008016152134,
+          "endpoint_relative_energy_meV_per_atom": -18.559008016152134,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.00035574871486447894,
+          "minimum_relative_energy_meV_per_atom": -18.406784733499748,
+          "endpoint_relative_energy_meV_per_atom": -18.406784733499393,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0010646171796633297,
+          "minimum_relative_energy_meV_per_atom": -21.40575687889985,
+          "endpoint_relative_energy_meV_per_atom": 2.6514686908761576,
+          "attribution_passed": true
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.22177990869181494,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 18.077629824239594,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed17": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53577423095703,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0014479637145996093,
+          "minimum_relative_energy_meV_per_atom": -27.40802764892578,
+          "endpoint_relative_energy_meV_per_atom": -3.1026840209960938,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15670776367187508,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 11.21978759765625,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed29": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0014479637145996093,
+          "minimum_relative_energy_meV_per_atom": -27.4078369140625,
+          "endpoint_relative_energy_meV_per_atom": -3.1026840209960938,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15670776367187508,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 11.21978759765625,
+          "attribution_passed": true
+        }
+      },
+      "chgnet_efsm_seed43": {
+        "M_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_z": {
+          "sampled_minimum_amplitude": -12.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0004828453063964844,
+          "minimum_relative_energy_meV_per_atom": -25.53558349609375,
+          "endpoint_relative_energy_meV_per_atom": -25.53558349609375,
+          "attribution_passed": true
+        },
+        "R_xy_M_z": {
+          "sampled_minimum_amplitude": -8.0,
+          "central_curvature_eV_per_atom_per_parameter2": -0.0014479637145996093,
+          "minimum_relative_energy_meV_per_atom": -27.40802764892578,
+          "endpoint_relative_energy_meV_per_atom": -3.1026840209960938,
+          "attribution_passed": false
+        },
+        "Q2_xy": {
+          "sampled_minimum_amplitude": 0.0,
+          "central_curvature_eV_per_atom_per_parameter2": 0.15670776367187508,
+          "minimum_relative_energy_meV_per_atom": 0.0,
+          "endpoint_relative_energy_meV_per_atom": 11.21978759765625,
+          "attribution_passed": true
+        }
+      }
+    }
+  },
+  "seed_aggregates": {
+    "SrMnO3": {
+      "auxiliary": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00019986022787120322,
+            "sample_std": 2.8103317865611618e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.1259615984026066,
+            "sample_std": 0.21970467895528173,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 28.18154365801367,
+            "sample_std": 1.6467683673350462,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003140737759836772,
+            "sample_std": 2.2850018016362538e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.9624573108184413,
+            "sample_std": 0.39774066559223165,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.666894381230275,
+            "sample_std": 1.5156148350501157,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0007353975669756115,
+            "sample_std": 7.358921706989217e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.355683979766828,
+            "sample_std": 0.5757004368997823,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 275.85934611448124,
+            "sample_std": 4.70224552912637,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.47198598629336197,
+            "sample_std": 0.0786502752433501,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 50.28730242190468,
+            "sample_std": 4.733046152725853,
+            "n": 3
+          }
+        }
+      },
+      "capacity": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0001829356467081785,
+            "sample_std": 1.6827047392021985e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.9916214819436201,
+            "sample_std": 0.1368335210095453,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 29.610826213183355,
+            "sample_std": 1.3751103547716788,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003092068075979171,
+            "sample_std": 1.1441668087493946e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.8726942512373435,
+            "sample_std": 0.20054364834062752,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 19.29339952825207,
+            "sample_std": 0.7836589836841996,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0007083276730298849,
+            "sample_std": 4.109822318846703e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.1218450665993296,
+            "sample_std": 0.35815785000221606,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 279.80882101206106,
+            "sample_std": 4.659515015658335,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.40886885983506266,
+            "sample_std": 0.07099131749459772,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 46.36098717553381,
+            "sample_std": 4.316507242842521,
+            "n": 3
+          }
+        }
+      },
+      "chgnet_efsm": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0001194000244140625,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.238800048828125,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 26.50604248046875,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.000266265869140625,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.422119140625,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 16.50238037109375,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0005504608154296875,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.100921630859375,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 263.0729675292969,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.5049641927083336,
+            "sample_std": 0.0003523866389096837,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.0002543131510416667,
+            "sample_std": 0.0004404832986371046,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 53.71246337890625,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "efs": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00018785297087357358,
+            "sample_std": 1.7240519968016e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.036198111097993,
+            "sample_std": 0.14393524534201474,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 28.888633547786924,
+            "sample_std": 1.873204337901481,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00031015388224631124,
+            "sample_std": 1.0669386119145396e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.9207088353402355,
+            "sample_std": 0.18530125986996132,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.84247808432254,
+            "sample_std": 0.9855250195996789,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0007166632832164528,
+            "sample_std": 3.9481965712034025e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.2362274269203417,
+            "sample_std": 0.3773796318283138,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 277.6628224295905,
+            "sample_std": 6.916303649300118,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.3967641425250199,
+            "sample_std": 0.06997483582687948,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 46.11970499722228,
+            "sample_std": 3.7228823386992227,
+            "n": 3
+          }
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0001194000244140625,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.238800048828125,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 26.50604248046875,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.000266265869140625,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.422119140625,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 16.50238037109375,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0005504608154296875,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.100921630859375,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 263.0729675292969,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.5047607421875002,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 53.71246337890625,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "frozen_mace": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00011426179173312789,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.4739361460522673,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 32.087731372300254,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00022996834733604032,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.6205379543407616,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 22.65178996772761,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0004894545994716282,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.9789091989432565,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 283.62490512267726,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.3816427009485326,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 47.921878182282285,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "fusion": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0002008226384909051,
+            "sample_std": 2.8053351349771618e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.1332982130857279,
+            "sample_std": 0.21933023579008545,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 28.15291021438166,
+            "sample_std": 1.6443181807849112,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00031478954069233585,
+            "sample_std": 2.2888758840184176e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.9736237841120783,
+            "sample_std": 0.3985158524236638,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.645400482746766,
+            "sample_std": 1.5177541072005116,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0007376358012701682,
+            "sample_std": 7.363835734607278e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.3694542646235086,
+            "sample_std": 0.576399313059403,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 275.9692818135889,
+            "sample_std": 4.681599909344149,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.4716870302331702,
+            "sample_std": 0.07882190559519894,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 50.268586967102635,
+            "sample_std": 4.7379279345593,
+            "n": 3
+          }
+        }
+      },
+      "magnetic": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0001883079025750097,
+            "sample_std": 1.6592006809617902e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.0397545557002748,
+            "sample_std": 0.1388781167275603,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 28.86899720523104,
+            "sample_std": 1.8474560758496485,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00031009270856732963,
+            "sample_std": 1.0776064850813403e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.9194762435253097,
+            "sample_std": 0.1878429347651208,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.85072806184714,
+            "sample_std": 1.0019547332861936,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0007169572265119939,
+            "sample_std": 3.909113453511805e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -2.2377425931992434,
+            "sample_std": 0.37399122662328377,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 277.71175900307645,
+            "sample_std": 6.9967836749738375,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.39562281041488273,
+            "sample_std": 0.06869356335225246,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 46.027329252675976,
+            "sample_std": 3.6421350830299417,
+            "n": 3
+          }
+        }
+      }
+    },
+    "LaMnO3": {
+      "auxiliary": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0008819746806770705,
+            "sample_std": 2.9146763084136307e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -34.50907584922618,
+            "sample_std": 1.471671307222141,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -34.50907584922618,
+            "sample_std": 1.471671307222141,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.001204044366089955,
+            "sample_std": 5.375938204628685e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -50.50155782334684,
+            "sample_std": 2.414989899197165,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -50.50155782334637,
+            "sample_std": 2.414989899197949,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0032362423647323154,
+            "sample_std": 0.0001347337443524249,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -56.03823640679858,
+            "sample_std": 3.166003528978825,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 11.853149641331129,
+            "sample_std": 4.463021388230944,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.07701885392881047,
+            "sample_std": 0.06869990248737143,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 22.471433713772154,
+            "sample_std": 4.884056054264644,
+            "n": 3
+          }
+        }
+      },
+      "capacity": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0008983898931152367,
+            "sample_std": 8.25277672549437e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -35.80388890461942,
+            "sample_std": 0.1997382883346701,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -35.80388890461942,
+            "sample_std": 0.1997382883346701,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.001203951521932467,
+            "sample_std": 3.364690727754567e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -51.1536850308597,
+            "sample_std": 1.2803075451471286,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -51.1536850308597,
+            "sample_std": 1.2803075451471286,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.003251341021714893,
+            "sample_std": 7.470267942049772e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -56.85342030566005,
+            "sample_std": 1.2152843927964827,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 8.80922842267419,
+            "sample_std": 1.6377876139619283,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.05830904786876093,
+            "sample_std": 0.027454775826233447,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 1.4210854715202004e-12,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 21.601167102938728,
+            "sample_std": 2.0399068689078317,
+            "n": 3
+          }
+        }
+      },
+      "chgnet_efsm": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0013717651367187503,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -45.384979248046875,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -45.384979248046875,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00154876708984375,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -54.803466796875,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -54.803466796875,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.004277420043945312,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -60.064697265625,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -3.271484375,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.09582519531250004,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 25.677490234375,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "efs": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0009009778285483587,
+            "sample_std": 1.4333655773457495e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -35.94009444769407,
+            "sample_std": 0.6379464559725885,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -35.9400944476936,
+            "sample_std": 0.6379464559721111,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0011877367178557325,
+            "sample_std": 4.221904468071025e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -50.44892378521363,
+            "sample_std": 1.6203029732109364,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -50.44892378521316,
+            "sample_std": 1.6203029732101268,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.003221406249303508,
+            "sample_std": 9.496382909000457e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -56.39182353634501,
+            "sample_std": 1.6210547741531753,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 6.888474373795835,
+            "sample_std": 3.969787124348633,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.039854629396434894,
+            "sample_std": 0.05791971110851202,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.023367095381369534,
+            "sample_std": 0.04047299642584008,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 20.235623294968264,
+            "sample_std": 4.123507952409272,
+            "n": 3
+          }
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00137176513671875,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -45.384979248046875,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -45.384979248046875,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00154876708984375,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -54.803466796875,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -54.803466796875,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.004277420043945312,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -60.064697265625,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -3.271484375,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.09582519531250004,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 25.677490234375,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "frozen_mace": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0010582729662118595,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -39.676929695825436,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -39.676929695825436,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0013334712567480977,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -54.14131774547286,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -54.14131774547286,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.003651147711473257,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -60.99385798155197,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 4.619046476476285,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.04839342252978442,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.1676312900841026,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 16.547052620498448,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "fusion": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0008814244643849871,
+            "sample_std": 2.975283125696438e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -34.48936628571081,
+            "sample_std": 1.502830300366998,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -34.48936628571081,
+            "sample_std": 1.502830300366998,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.001203751767641137,
+            "sample_std": 5.4087925248900756e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -50.48868620314787,
+            "sample_std": 2.43780948495975,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -50.48868620314787,
+            "sample_std": 2.43780948495975,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0032351568294655426,
+            "sample_std": 0.0001360107158025585,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -56.01376349407351,
+            "sample_std": 3.205245707923783,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 11.89999422282142,
+            "sample_std": 4.535877492275665,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.07739483904989208,
+            "sample_std": 0.06893985443674015,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -4.736951571734002e-13,
+            "sample_std": 8.204640795236539e-13,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 22.460803776352616,
+            "sample_std": 4.89660305542353,
+            "n": 3
+          }
+        }
+      },
+      "magnetic": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0009008457555372235,
+            "sample_std": 1.4351196909139978e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -35.93644946114504,
+            "sample_std": 0.6513663311063017,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -35.93644946114504,
+            "sample_std": 0.6513663311063017,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.001187763805771051,
+            "sample_std": 4.18213632396459e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -50.451201390553045,
+            "sample_std": 1.6088678953933382,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -50.451201390553045,
+            "sample_std": 1.6088678953933382,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0032213345574283164,
+            "sample_std": 9.387241703844201e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -56.386245389357725,
+            "sample_std": 1.616312322128868,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 6.904117538374048,
+            "sample_std": 3.972734445935265,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.040303762412084644,
+            "sample_std": 0.05754265303045085,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -0.021900292609681554,
+            "sample_std": 0.03793241950182434,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 20.246702513147834,
+            "sample_std": 4.093782061212678,
+            "n": 3
+          }
+        }
+      }
+    },
+    "CsPbI3_black": {
+      "auxiliary": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00035673511267549546,
+            "sample_std": 4.2725751904354626e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.455810834023012,
+            "sample_std": 0.1906098072493685,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.455810834022657,
+            "sample_std": 0.1906098072493685,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003573998649509728,
+            "sample_std": 9.676947317383695e-07,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.702096173616905,
+            "sample_std": 0.10319666364339287,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.702096173616784,
+            "sample_std": 0.10319666364341692,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0010651668641093496,
+            "sample_std": 4.55215895075677e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -22.073720640506284,
+            "sample_std": 0.4127464589578971,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -0.343563292965617,
+            "sample_std": 2.0658973864159624,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.2209568037006213,
+            "sample_std": 0.0025921173535609875,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.1842378929335004e-13,
+            "sample_std": 2.0511601988091348e-13,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.042714272472082,
+            "sample_std": 0.18203410607099565,
+            "n": 3
+          }
+        }
+      },
+      "capacity": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003537649437093412,
+            "sample_std": 7.777607274020628e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.281496053107087,
+            "sample_std": 0.32368959644412143,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.281496053106967,
+            "sample_std": 0.3236895964440786,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003525106333940838,
+            "sample_std": 4.5428193545443115e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.377036327921914,
+            "sample_std": 0.12368720392363079,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.377036327921676,
+            "sample_std": 0.12368720392378317,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00105233226883108,
+            "sample_std": 1.5672043124771422e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -21.650449900160257,
+            "sample_std": 0.21287665156051772,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 0.9400789332055126,
+            "sample_std": 1.5790778608540166,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.22113023799031842,
+            "sample_std": 0.0009304694446845122,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.05287999722343,
+            "sample_std": 0.04484040486894898,
+            "n": 3
+          }
+        }
+      },
+      "chgnet_efsm": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0004828453063964844,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -25.53564707438151,
+            "sample_std": 0.00011012082465927615,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0004828453063964844,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0014479637145996093,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -27.40796407063802,
+            "sample_std": 0.00011012082465927615,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -3.1026840209960938,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.15670776367187508,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 11.21978759765625,
+            "sample_std": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "efs": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003542003514987199,
+            "sample_std": 8.613920076551892e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.205150159802248,
+            "sample_std": 0.3359531148444908,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.20515015980213,
+            "sample_std": 0.33595311484469165,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003510151168620486,
+            "sample_std": 4.479913511930064e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.167361803852938,
+            "sample_std": 0.1312050629254906,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.167361803852938,
+            "sample_std": 0.1312050629254906,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.001049013700226453,
+            "sample_std": 1.6009901666170803e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -21.161586214055223,
+            "sample_std": 0.5035405212069748,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 2.8017712344668175,
+            "sample_std": 2.6904511831323297,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.22139836815516875,
+            "sample_std": 0.0018421410157162066,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": 0.0,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.064874123280934,
+            "sample_std": 0.10518683471154115,
+            "n": 3
+          }
+        }
+      },
+      "frozen_chgnet": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0004828453063964844,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0004828453063964844,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -25.53558349609375,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0014479637145996093,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -27.40802764892578,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -3.1026840209960938,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.15670776367187508,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 11.21978759765625,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "frozen_mace": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00036033330009290767,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.63378413683421,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.633784136833853,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.00035220070571240214,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.26730831055059,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.26730831055059,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0010561683341037134,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -20.638372987544784,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 6.136280857923282,
+            "sample_std": null,
+            "n": 1
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.23152996958046415,
+            "sample_std": null,
+            "n": 1
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 0.0,
+            "sample_std": null,
+            "n": 1
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.82917213426154,
+            "sample_std": null,
+            "n": 1
+          }
+        }
+      },
+      "fusion": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003577381598612206,
+            "sample_std": 4.2304617414671366e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.508823393993385,
+            "sample_std": 0.18798632817178126,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.50882339399315,
+            "sample_std": 0.18798632817146063,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003584445759843883,
+            "sample_std": 9.249217598350551e-07,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.75858899658051,
+            "sample_std": 0.10634874564719436,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.758588996580272,
+            "sample_std": 0.10634874564738388,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0010681905882856371,
+            "sample_std": 4.4057168104184764e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -22.139450680709416,
+            "sample_std": 0.41879198662601774,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -0.4563675462726735,
+            "sample_std": 2.0830416121632696,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.2209831602750968,
+            "sample_std": 0.002661378003412266,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": 2.368475785867001e-13,
+            "sample_std": 2.0511601988091348e-13,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.04488465053436,
+            "sample_std": 0.18757378026491162,
+            "n": 3
+          }
+        }
+      },
+      "magnetic": {
+        "M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003547945151251379,
+            "sample_std": 8.42973350786042e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.23258823618789,
+            "sample_std": 0.32863951854909534,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.23258823618777,
+            "sample_std": 0.32863951854929524,
+            "n": 3
+          }
+        },
+        "R_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0003516197011667721,
+            "sample_std": 4.311153710869571e-06,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -18.195771926117505,
+            "sample_std": 0.1342530196869817,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": -18.195771926117505,
+            "sample_std": 0.1342530196869817,
+            "n": 3
+          }
+        },
+        "R_xy_M_z": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": -0.0010507578738724397,
+            "sample_std": 1.5512631320067065e-05,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -21.191364585429067,
+            "sample_std": 0.5153948328199149,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 2.76196759584586,
+            "sample_std": 2.716439806605112,
+            "n": 3
+          }
+        },
+        "Q2_xy": {
+          "central_curvature_eV_per_atom_per_parameter2": {
+            "mean": 0.22143595770728564,
+            "sample_std": 0.0019098431912671632,
+            "n": 3
+          },
+          "minimum_relative_energy_meV_per_atom": {
+            "mean": -1.1842378929335004e-13,
+            "sample_std": 2.0511601988091348e-13,
+            "n": 3
+          },
+          "endpoint_relative_energy_meV_per_atom": {
+            "mean": 18.06785670697823,
+            "sample_std": 0.11052025736464538,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "completion": "73934817f498ac4f0ae4e52f6bda4483e8a1d68a5be68bbb3ecaaf48eae6034e",
+    "protocol": "94a712106bece9b8cecde2661357fd38e2f570fa543bb8dc57dcfaa9668ad327",
+    "structures": "37991f7507e18041f60fab1961fcee9b9542cdd962a22e070cb3e0ab0d6951b7"
+  },
+  "scope": "Not yet computed for these geometries; do not label these curves DFT-validated.",
+  "geometry": "Common ideal cubic supercell at each published source volume; fixed cell and A/B atoms. Linear tangential X displacements are not exact finite rigid rotations.",
+  "attribution_scope": "Only X atoms move: zero A/B coordinate attribution is imposed by this path and does not show A/B interactions are irrelevant.",
+  "minima": "Sampled points within finite parameter windows, not unconstrained relaxed phases or transition temperatures.",
+  "numerical_followup": {
+    "original_failed_cases": 12,
+    "refined_cases": 12,
+    "passed_at_256": 12,
+    "passed_by_quadrature": {
+      "64": 8,
+      "128": 8,
+      "256": 12
+    },
+    "maximum_relative_residual_at_256": 0.00014550977095505242,
+    "maximum_128_to_256_atom_attribution_difference_eV": 1.0281461231967989e-05,
+    "completion_sha256": "da6fe0b802725d6de11e5d849045e6ed478ae0834ad71c03543dc4ca518247bc",
+    "scope": "Post-benchmark numerical follow-up; original 32-point failures above are retained, not relabeled as initial passes."
+  },
+  "script_sha256": "df7d1c3d4ce39b6cbd5a2f06530890672cec8a1f73b9aca4463e2cff2b277af6"
+}

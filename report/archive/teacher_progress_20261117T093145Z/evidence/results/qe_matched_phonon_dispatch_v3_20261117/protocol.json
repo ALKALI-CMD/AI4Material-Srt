@@ -1,0 +1,26 @@
+{
+  "at_utc": "2026-11-17T09:07:18.866250+00:00",
+  "dependency": {
+    "pid": 4094612,
+    "command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "scripts/validate_qe_phonon_io_v3.py"
+    ],
+    "at_utc": "2026-11-17T08:47:44.159922+00:00",
+    "source_sha256": "220b945f70a80566378ae05551ba3e3167c07adc670b1e31f9d582ecba897d99"
+  },
+  "source_sha256": {
+    "scripts/matched_phonon_core.py": "b0dc35c416ff9f6491681e1cad6a8fe387d132e4774348ad51a0d392a4573838",
+    "scripts/qe_matched_phonons.py": "64ddf20faa399a276ab9902226c40eda97d7b9987194130be2a9a698cc87ce09",
+    "scripts/test_matched_phonon_core.py": "e96bd25cda859aadf2934911d2386fd80933cd3d75b2ad97ec587415435537b6",
+    "scripts/test_qe_matched_phonons.py": "8de01207e6b3de746bcd713a98e532f52bc579ef9d5c7ed74eb6b10c6177715f",
+    "scripts/validate_matched_phonon_runtime.py": "c75b2a5f92f63fd6eabf12f6d56ec940f12438af4c8397a399d2c4f478ff422e",
+    "scripts/launch_matched_phonons_after_io_v3.py": "0c03fa4d1b146b5d44a8f0dd9f8c6d97ba648e360936055229342e98a2ea371f",
+    "scripts/validate_qe_phonon_io_v3.py": "220b945f70a80566378ae05551ba3e3167c07adc670b1e31f9d582ecba897d99",
+    "results/matched_phonon_preflight_v2_20261117.json": "eae257d2b9ad741f74c004cea65d356ad54e2db6dce6a7e3fc909eee2c68cff9",
+    "results/qe_phonon_io_preflight_v3_20261117/launch.json": "8a45ba7453eb130baee159d1c7ed16a4fa1276404713812fc0a76bc5210d277a",
+    "results/qe_relaxed_references_20261117/protocol.json": "cc30e0fb070bb099d49c2abb4d7af4de1f97984d2bbc019e1b0bd16171997a7d"
+  },
+  "action": "Wait for exact live I/O preflight handle to exit; require three passed single-thread low/low-repeat/minimal triples; replay all nine raw SCFs without recomputing; then register and launch three independently gated DFT phonon workers.",
+  "failure_policy": "Missing/incomplete/failed evidence halts dispatch. Never restart missing I/O or DFT workers automatically."
+}

@@ -1,0 +1,1 @@
+../phonons/precheck_qe_phonon_fftw_inputs.py

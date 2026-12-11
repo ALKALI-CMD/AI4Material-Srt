@@ -1,0 +1,1 @@
+../dft/prepare_qe_pseudopotentials.py

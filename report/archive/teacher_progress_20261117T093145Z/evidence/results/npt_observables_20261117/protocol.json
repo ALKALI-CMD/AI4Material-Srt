@@ -1,0 +1,14 @@
+{
+  "registered_at_utc": "2026-11-17T03:36:03.397879+00:00",
+  "md_protocol_sha256": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+  "scripts_sha256": {
+    "analyze_npt_heating_cooling.py": "2d61406114facc38f48c70d8b4f8f9f363ba7cb8bc814e02232c3ae0149dde28",
+    "perovskite_geometry.py": "361dbab223c800e5c28a37e0b067007778d1bd29b584338393046d9112097bd9",
+    "npt_heating_cooling.py": "972233bd7889d5035adf6d2903847ebd9c872e44aee1ca317816cce76c5d59cd"
+  },
+  "frame_interval_ps": 0.02,
+  "geometry": "Every saved frame; same periodic BX6 definitions, fixed B-grid labels and validity thresholds as structural analysis. Preserve invalid frames.",
+  "correlation": "Connected site fields after subtracting each site temporal mean, both binned real-space and q=0/three smallest cell reciprocal vectors. xi(q)=sqrt(S0/Sq-1)/|q| is a finite-q Lorentzian diagnostic, unavailable for negative ratios or vanishing Sq. Flag xi>=one-quarter box height.",
+  "uncertainty": "Uniform 20 fs samples, initial-positive monotone paired autocorrelation estimate, blocks at least 0.5 ps and five integrated autocorrelation times, Student t 95 percent intervals only with >=4 complete blocks.",
+  "limitations": "5/10 ps dwell budgets can fail stationarity or effective-sample checks. No inference of phase transitions from completed integration or isolated geometry frames."
+}

@@ -1,0 +1,14 @@
+{
+  "original_failed_cases": 12,
+  "refined_cases": 12,
+  "passed_at_256": 12,
+  "passed_by_quadrature": {
+    "64": 8,
+    "128": 8,
+    "256": 12
+  },
+  "maximum_relative_residual_at_256": 0.00014550977095505242,
+  "maximum_128_to_256_atom_attribution_difference_eV": 1.0281461231967989e-05,
+  "completion_sha256": "da6fe0b802725d6de11e5d849045e6ed478ae0834ad71c03543dc4ca518247bc",
+  "scope": "Post-benchmark numerical follow-up; original 32-point failures above are retained, not relabeled as initial passes."
+}

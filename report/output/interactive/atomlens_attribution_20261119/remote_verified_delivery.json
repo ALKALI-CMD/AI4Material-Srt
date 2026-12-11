@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-11-18T21:30:14.653413+00:00",
+  "files_sha256": {
+    "index.html": "7661b8b7eff2a077decde5238a1472720dfaabb2340288764ed56c615acb5ecf",
+    "AtomLens_归因浏览器_源码与核验_20261119.zip": "9b9b1daf94750974117e72ad508a9487c1890660135b1235120d35d3a6f9848f",
+    "阅读说明.txt": "57f4b6ae5f59467550528717daefb6996724682b3e810cbbdbeebbfd78767a8f",
+    "build_checks.json": "b9c87887bfea340d16af856be134fbbf8fd012b1a8566943a65b0a22c7c14a1f",
+    "browser_checks.json": "f92b7de539ba7c4560e1d62324b4b13fb095a45bba1bfa13a6482a4afd4c35c5",
+    "delivery_receipt.json": "883487d00212d9cdfc637b693b25282b2bde4dd1d323874ef029438d076bb500"
+  },
+  "zip_members": 16,
+  "embedded_cases": 672,
+  "remote_frozen_readme_unchanged": true
+}

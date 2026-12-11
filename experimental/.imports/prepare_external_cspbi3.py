@@ -1,0 +1,1 @@
+../training/prepare_external_cspbi3.py

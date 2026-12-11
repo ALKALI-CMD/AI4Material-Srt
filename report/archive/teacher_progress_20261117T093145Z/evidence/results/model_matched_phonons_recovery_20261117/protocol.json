@@ -1,0 +1,983 @@
+{
+  "at_utc": "2026-11-17T09:07:21.945789+00:00",
+  "primary_runs": [
+    {
+      "variant": "efs",
+      "seed": 17,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed17",
+      "best_epoch": 3,
+      "retained_initialization": false,
+      "score": 0.05731203183108166,
+      "best_checkpoint_sha256": "358b31c38e3498d03347bdd3f36870b6b410b262a3b011a2d997c49ab406bec8"
+    },
+    {
+      "variant": "efs",
+      "seed": 29,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed29",
+      "best_epoch": 19,
+      "retained_initialization": false,
+      "score": 0.05644214900564936,
+      "best_checkpoint_sha256": "33fde00bf4131c3e00b80b68371cc5e14720890d11990ad5d8ba0fa11a85fa65"
+    },
+    {
+      "variant": "efs",
+      "seed": 43,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/efs_lr1e-04_seed43",
+      "best_epoch": 6,
+      "retained_initialization": false,
+      "score": 0.05071731323747061,
+      "best_checkpoint_sha256": "ade063a9aa96964265d4f9e8ea02a7f8f22efa192cd5fe64aeba8ae3d64ea631"
+    },
+    {
+      "variant": "magnetic",
+      "seed": 17,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed17",
+      "best_epoch": 3,
+      "retained_initialization": false,
+      "score": 0.05715106080740871,
+      "best_checkpoint_sha256": "706aaf4edf75008a7724824b6f0d1c73177a7f018403a71152458b1b2074e8a4"
+    },
+    {
+      "variant": "magnetic",
+      "seed": 29,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed29",
+      "best_epoch": 19,
+      "retained_initialization": false,
+      "score": 0.056494991682589556,
+      "best_checkpoint_sha256": "ae019d342a26577c477bf64176a56a4ab4825b21eff0414b63c17afd390935fe"
+    },
+    {
+      "variant": "magnetic",
+      "seed": 43,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed43",
+      "best_epoch": 6,
+      "retained_initialization": false,
+      "score": 0.05064334891671475,
+      "best_checkpoint_sha256": "6262eabda968721434406f4897d931ef88cd18f582569c685a3eee2f8ab95eb5"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 17,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed17",
+      "best_epoch": 9,
+      "retained_initialization": false,
+      "score": 0.05038926606009407,
+      "best_checkpoint_sha256": "bfdab6abbaae839c58fba11029965663dde1795474569a76325733fe8f49cd57"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 29,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed29",
+      "best_epoch": 20,
+      "retained_initialization": false,
+      "score": 0.04947164900567389,
+      "best_checkpoint_sha256": "5bad167d1a97b708ea3cd43292b3974ee0f5a4e24fc317a30c389380f4cfc06f"
+    },
+    {
+      "variant": "auxiliary",
+      "seed": 43,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed43",
+      "best_epoch": 9,
+      "retained_initialization": false,
+      "score": 0.05050311644761801,
+      "best_checkpoint_sha256": "8a2aa9a6fda6b7c54bcaa93ad274b3d580331797a7c92ee1af8419fa635c01ac"
+    },
+    {
+      "variant": "fusion",
+      "seed": 17,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed17",
+      "best_epoch": 9,
+      "retained_initialization": false,
+      "score": 0.050351507981048774,
+      "best_checkpoint_sha256": "63918752ac040f556dc897d50dc4390cce8212bd4492aca224dad57c84fdfd42"
+    },
+    {
+      "variant": "fusion",
+      "seed": 29,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed29",
+      "best_epoch": 20,
+      "retained_initialization": false,
+      "score": 0.04952520246730106,
+      "best_checkpoint_sha256": "ef97d516b923f41640c11edc4890952dfa8ae19c9b058335f0c108bf13b249b4"
+    },
+    {
+      "variant": "fusion",
+      "seed": 43,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/fusion_lr1e-04_seed43",
+      "best_epoch": 9,
+      "retained_initialization": false,
+      "score": 0.05059521611597676,
+      "best_checkpoint_sha256": "e3a77b9592797b7121b185cedc95c8b13ee1a69b6b3d3443f58830ec818d72a7"
+    },
+    {
+      "variant": "capacity",
+      "seed": 17,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/capacity_lr1e-04_seed17",
+      "best_epoch": 11,
+      "retained_initialization": false,
+      "score": 0.05612790242429961,
+      "best_checkpoint_sha256": "78da22c9ad7e78cb5bce59fa20e94dbd5c1fac82f9f0d32565354389a18c3924"
+    },
+    {
+      "variant": "capacity",
+      "seed": 29,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/capacity_lr1e-04_seed29",
+      "best_epoch": 19,
+      "retained_initialization": false,
+      "score": 0.05440838130523544,
+      "best_checkpoint_sha256": "c4e255563358cbbfbc0be0b9d248be3ac89ab2a3b6876ee1382148950bf0bc5e"
+    },
+    {
+      "variant": "capacity",
+      "seed": 43,
+      "learning_rate": 0.0001,
+      "output": "results/bounded_training_20261116/capacity_lr1e-04_seed43",
+      "best_epoch": 6,
+      "retained_initialization": false,
+      "score": 0.050150298885395656,
+      "best_checkpoint_sha256": "7965110c8d8f34606bf7938f6c2667f9d6ff98ffec82606af7be36f90b724f7f"
+    },
+    {
+      "variant": "chgnet_efsm",
+      "seed": 17,
+      "learning_rate": 1e-05,
+      "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed17",
+      "best_epoch": 0,
+      "retained_initialization": true,
+      "score": 0.06292814066656581,
+      "best_checkpoint_sha256": "b2efc760133846aac8ada1432104fa6bdeac3f64a8ae1d397e07dda8e0609482"
+    },
+    {
+      "variant": "chgnet_efsm",
+      "seed": 29,
+      "learning_rate": 1e-05,
+      "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+      "best_epoch": 0,
+      "retained_initialization": true,
+      "score": 0.06292806810313296,
+      "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+    },
+    {
+      "variant": "chgnet_efsm",
+      "seed": 43,
+      "learning_rate": 1e-05,
+      "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed43",
+      "best_epoch": 0,
+      "retained_initialization": true,
+      "score": 0.0629281446721495,
+      "best_checkpoint_sha256": "06412fecfe2cce74f0799c74d08645fa553c4a29be2aba0c94202a17876172d8"
+    },
+    {
+      "variant": "frozen_mace",
+      "seed": null
+    },
+    {
+      "variant": "frozen_chgnet",
+      "seed": null
+    }
+  ],
+  "primary_registration": {
+    "variants": [
+      "efs",
+      "magnetic",
+      "auxiliary",
+      "fusion",
+      "capacity",
+      "chgnet_efsm"
+    ],
+    "learning_rates": [
+      1e-05,
+      0.0001
+    ],
+    "epochs": 20,
+    "search_seed": 17,
+    "replication_seeds": [
+      29,
+      43
+    ],
+    "search_runs": 12,
+    "replication_runs": 12,
+    "optimizer": "Adam",
+    "optimizer_steps_per_run": 5200,
+    "gradient_clip": 10.0,
+    "loss_weights": {
+      "energy": 1.0,
+      "forces": 1.0,
+      "stress": 0.1,
+      "magnetic": 0.1
+    },
+    "magnetic_disabled_for": [
+      "efs",
+      "auxiliary",
+      "capacity"
+    ],
+    "data_sha256": {
+      "train": "9009d64cc759720081a6c977a43e6112941162be636a9806fc03dda3c3b9e4e9",
+      "validation": "b51722a41c00dedae53977e3135beebf9f72bf48c67a165b5f7d8d6ec5033db9",
+      "test": "ccdc7666a29e9dd73206e2641b33df92b8af1b744cd06eac6b61c7ee5b6ed6a4"
+    },
+    "source_sha256": {
+      "src/atomlens/__init__.py": "962560fb380a40a10cb05bcc5f21d15e4d40aa106b84ec158eb99e229c757ab1",
+      "src/atomlens/attribution.py": "8b872c306b07697b2b4645940e9bea037281a5635cd8ab1adeae6e08d94ef613",
+      "src/atomlens/channel_gating.py": "3bb5868adadc3665966e15343e2f3c52d3819dd23bfeb9db85104c5ac1e9c3af",
+      "src/atomlens/channels.py": "917498b34745d17906d69e1e8a37eea13543663836255faafd26efe80af1bf48",
+      "src/atomlens/chgnet_gating.py": "b59b64e41c872c44d4eb5dd42fafceeb0add75ed226e80a560a1ddfc1575a320",
+      "src/atomlens/cli.py": "cfd3faa825766f7de7e51e11dccd7498a14b8495d4e3aef288d0c1bad86544be",
+      "src/atomlens/compare.py": "a6b0ce4bcb6d8310e526244c5c4e151da4d9ac5253fae2d35f41c6ce4feaeb13",
+      "src/atomlens/correlation.py": "2ab21e88aa34c9d8d128862a0ee31243340d8434c61bd4c42ee5693def5c997e",
+      "src/atomlens/differential.py": "6c644e63eb5e2f19207f663e6ba49045ac19568325637ab15de75d80aec7b1f5",
+      "src/atomlens/environment.py": "9942e73efb2891fe87d4fd3dd7a0e4560dfd802b0beaca1cbfee473cf75a4264",
+      "src/atomlens/export.py": "d80d38b09f73a86d6f19522e0da6725c8f9d10a0159510ba9aa690c74162d878",
+      "src/atomlens/gating.py": "118b367e4b23b25172168a7cc83300a4e52d287cfe1171235793d64d5422c4b3",
+      "src/atomlens/invariance.py": "50434791289b0588b5bb1fcd40d5784f7dbb8c3299e0c0f760352c7a9edf0e49",
+      "src/atomlens/metrics.py": "df753f1dde3701779bd4f087ae572d8ce464c8229af612f2e2b5b76005c70f30",
+      "src/atomlens/models.py": "22bd92ff93c36936a5aee9b8f900645144bb30f5f43e06d205617fb62c69dd6d",
+      "src/atomlens/plotting.py": "df7d8e820f5f4a13be87b73d0b7b6f52ecbabd2815a30d43d0bebdd6d96fbc19",
+      "src/atomlens/reporting.py": "cdfae34d9732661177126c7e4d25859a25da86961e8d5924796ffd3e79c4746c",
+      "src/atomlens/stability.py": "726f82e5c4f9679914013286d791fef8a2d3253ebd682247878296f63b8bedfc",
+      "src/atomlens/structures.py": "25bb33f0212d8590df3d0c1b51e587c67faa33082fa83479401ff88a73fea374",
+      "src/atomlens/symmetry.py": "8f77c65617c07ebd46267498907bb827e6593b8d552e0f5a5958fe6d9509ff2c",
+      "src/atomlens/testing.py": "c72cb5f3216c2540fdbfca83061adf3644481683587dd0cc2ae69037c451591b",
+      "src/atomlens/training/__init__.py": "da2c3f49fbc07b37037ba2511adb93310afb3dfb8c4778b924b54a6f7443b410",
+      "src/atomlens/training/capacity_mace.py": "a3bc911688b8d35e66401f1487fcf52a55739f48b9cf96ff5aeca5c035ee5614",
+      "src/atomlens/training/checkpoint.py": "585406002f735011ab0474a08ca68f5707c3158650531ba447d43ccffbda2975",
+      "src/atomlens/training/chgnet_training.py": "59f542c2317c7aaec0deab5ac787ebe6bc0f94f8f4170f05694bc3065ec75809",
+      "src/atomlens/training/data_loss.py": "7232b463f4c070e688bd27feac334982be7a60c7356b44d3fcaddfa7604e2ee6",
+      "src/atomlens/training/magnetic_mace.py": "3e1f5bd66b3547a795e99c6ddc1087504d1a1d4b91dd724edaeaec76d54eff51",
+      "src/atomlens/validation.py": "cff42278b23d3c21e18fe47f46d0d9c90579a6627d3ad8a48a02a4168d979ba1",
+      "scripts/train_magnetic_mace.py": "5883de655a5c3807d2a8e66ccf2abf7e6ffaa164aa17574955213e9708e4d15e",
+      "scripts/train_chgnet_pilot.py": "eab76cec14c9f6d120f30e800b47a4216ccbe6d16208879c0076aa8db24079a2",
+      "scripts/run_bounded_training_study.py": "1240306e2a17da0191ce93829f4cb430f232be978249c9a7fc813bf5921d96dd"
+    },
+    "selection": "Minimum validation normalized E/F/S score over epochs 0..20, then LR; smaller LR resolves exact tie",
+    "test_policy": "No predictions or test metrics; assess after this selection is locked",
+    "max_concurrent_jobs": 2,
+    "cuda_visible_devices": "0",
+    "limitations": "Single-seed hyperparameter selection; replications quantify optimizer variability on one fixed split; MPtrj overlaps pretraining",
+    "stopping": "Exactly the registered candidates; no expanded search based on results"
+  },
+  "auxiliary_models": 9,
+  "cohorts": [
+    "primary",
+    "auxiliary_selection"
+  ],
+  "systems": [
+    "SrMnO3",
+    "LaMnO3",
+    "CsPbI3_black"
+  ],
+  "cases": [
+    {
+      "name": "sc1_d010",
+      "repeats": [
+        1,
+        1,
+        1
+      ],
+      "distance_A": 0.01,
+      "kmesh": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "name": "sc1_d005",
+      "repeats": [
+        1,
+        1,
+        1
+      ],
+      "distance_A": 0.005,
+      "kmesh": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "name": "sc2_d005",
+      "repeats": [
+        2,
+        2,
+        2
+      ],
+      "distance_A": 0.005,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "sc3_d005",
+      "repeats": [
+        3,
+        3,
+        3
+      ],
+      "distance_A": 0.005,
+      "kmesh": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "sc3_d0025",
+      "repeats": [
+        3,
+        3,
+        3
+      ],
+      "distance_A": 0.0025,
+      "kmesh": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "sc3_d00125",
+      "repeats": [
+        3,
+        3,
+        3
+      ],
+      "distance_A": 0.00125,
+      "kmesh": [
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      "sc1_d010",
+      "sc1_d005",
+      "displacement"
+    ],
+    [
+      "sc1_d005",
+      "sc2_d005",
+      "supercell"
+    ],
+    [
+      "sc2_d005",
+      "sc3_d005",
+      "supercell"
+    ],
+    [
+      "sc3_d005",
+      "sc3_d0025",
+      "displacement"
+    ],
+    [
+      "sc3_d0025",
+      "sc3_d00125",
+      "displacement"
+    ]
+  ],
+  "required_pairs": [
+    2,
+    3,
+    4
+  ],
+  "qpoints": [
+    [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.5,
+      -0.25
+    ],
+    [
+      -0.5,
+      -0.5,
+      0.0
+    ],
+    [
+      -0.5,
+      -0.5,
+      0.25
+    ],
+    [
+      -0.5,
+      -0.25,
+      -0.5
+    ],
+    [
+      -0.5,
+      -0.25,
+      -0.25
+    ],
+    [
+      -0.5,
+      -0.25,
+      0.0
+    ],
+    [
+      -0.5,
+      -0.25,
+      0.25
+    ],
+    [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.0,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.0,
+      0.0
+    ],
+    [
+      -0.5,
+      0.0,
+      0.25
+    ],
+    [
+      -0.5,
+      0.25,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.25,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.25,
+      0.0
+    ],
+    [
+      -0.5,
+      0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.25
+    ],
+    [
+      -0.25,
+      -0.5,
+      0.0
+    ],
+    [
+      -0.25,
+      -0.5,
+      0.25
+    ],
+    [
+      -0.25,
+      -0.25,
+      -0.5
+    ],
+    [
+      -0.25,
+      -0.25,
+      -0.25
+    ],
+    [
+      -0.25,
+      -0.25,
+      0.0
+    ],
+    [
+      -0.25,
+      -0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      0.0,
+      -0.5
+    ],
+    [
+      -0.25,
+      0.0,
+      -0.25
+    ],
+    [
+      -0.25,
+      0.0,
+      0.0
+    ],
+    [
+      -0.25,
+      0.0,
+      0.25
+    ],
+    [
+      -0.25,
+      0.25,
+      -0.5
+    ],
+    [
+      -0.25,
+      0.25,
+      -0.25
+    ],
+    [
+      -0.25,
+      0.25,
+      0.0
+    ],
+    [
+      -0.25,
+      0.25,
+      0.25
+    ],
+    [
+      0.0,
+      -0.5,
+      -0.5
+    ],
+    [
+      0.0,
+      -0.5,
+      -0.25
+    ],
+    [
+      0.0,
+      -0.5,
+      0.0
+    ],
+    [
+      0.0,
+      -0.5,
+      0.25
+    ],
+    [
+      0.0,
+      -0.25,
+      -0.5
+    ],
+    [
+      0.0,
+      -0.25,
+      -0.25
+    ],
+    [
+      0.0,
+      -0.25,
+      0.0
+    ],
+    [
+      0.0,
+      -0.25,
+      0.25
+    ],
+    [
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      0.0,
+      -0.25
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.25
+    ],
+    [
+      0.0,
+      0.25,
+      -0.5
+    ],
+    [
+      0.0,
+      0.25,
+      -0.25
+    ],
+    [
+      0.0,
+      0.25,
+      0.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.5
+    ],
+    [
+      0.25,
+      -0.5,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.5,
+      0.0
+    ],
+    [
+      0.25,
+      -0.5,
+      0.25
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.5
+    ],
+    [
+      0.25,
+      -0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.25,
+      0.0
+    ],
+    [
+      0.25,
+      -0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.0,
+      -0.5
+    ],
+    [
+      0.25,
+      0.0,
+      -0.25
+    ],
+    [
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.0,
+      0.25
+    ],
+    [
+      0.25,
+      0.25,
+      -0.5
+    ],
+    [
+      0.25,
+      0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.25,
+      0.25
+    ]
+  ],
+  "expected_model_precision_variants": 36,
+  "expected_model_material_jobs": 108,
+  "expected_cases": 648,
+  "source_sha256": {
+    "results/auxiliary_selection_evaluation_20261117/launch.json": "6ebc61aaa5b0d0edc9ca07bad10c198a7b209adbe47504ef0d7677b4f252a831",
+    "results/auxiliary_selection_evaluation_20261117/protocol.json": "9cc38d10365bd6d0ee3a41c4d31f07af7c7b9e7091cac8c8d73bdda269442455",
+    "results/bounded_test_20261116/protocol.json": "afd2a1f5ed5f8a0e7a916df11c509b5db26f870e0fbcc6f0e11ba2b0fc35e996",
+    "results/npt_remaining_dispatch_20261117/launch.json": "d902e8e692ef0fb3b41f7a36108a36871360026e592d8d7e578a0df157ecd3ef",
+    "results/npt_remaining_dispatch_20261117/protocol.json": "8a8e12a4c189e7c0aaad15968bbfbde3783e96085b7b082f48d19efc09e14694",
+    "results/qe_matched_phonon_dispatch_v3_20261117/launch.json": "c9127c08cad34d76391873a26de11f4d4a8184d07c24fe5ce9fb6f3d19e825cb",
+    "results/qe_matched_phonon_dispatch_v3_20261117/protocol.json": "1f49c481c10a3b29d5f635f82e96839aa4bd000e32d82d5cdf5e0fe2e41482e1",
+    "results/qe_relaxed_references_20261117/launch.json": "7888f4488d754bb875ce395a7e775d8769b6c246fd39cc7f52ecc96c59aa22e0",
+    "results/qe_relaxed_references_20261117/protocol.json": "cc30e0fb070bb099d49c2abb4d7af4de1f97984d2bbc019e1b0bd16171997a7d",
+    "scripts/chgnet_force_precision.py": "e2098c727ce2de1944148a0df2b677accf51ec6b0c0c54cb29f6ed09f3cb12b6",
+    "scripts/dispatch_npt_remaining.py": "8bc5cd47bb6ceec022576240aa9b310a0f2e945bc65dff2f381135ff864fb545",
+    "scripts/evaluate_auxiliary_selection.py": "2ba800e85adde17e4c2d820fe82343180d209e1f88f03cceda96bbe42f2b8533",
+    "scripts/evaluate_bounded_test.py": "bab413eecd0809ede4c02e652cedf8aded7550842849919824e183e1e2817c2c",
+    "scripts/evaluate_matched_model_phonons.py": "13902283da6e169477f593d2c5d2dda77a9ed55012bdf5731da70c198d1c52af",
+    "scripts/matched_model_phonon_case.py": "cd8041b29a9f337d404755f5007817c0ed11a65930aab24f34258e9422ff2652",
+    "scripts/matched_phonon_core.py": "b0dc35c416ff9f6491681e1cad6a8fe387d132e4774348ad51a0d392a4573838",
+    "scripts/qe_matched_phonons.py": "64ddf20faa399a276ab9902226c40eda97d7b9987194130be2a9a698cc87ce09",
+    "scripts/recover_matched_model_phonons.py": "9f19b0679ccf6efc108193c2351be5152dcb5a45e2aab0839003d45924327aa2",
+    "scripts/run_bounded_training_study.py": "1240306e2a17da0191ce93829f4cb430f232be978249c9a7fc813bf5921d96dd",
+    "scripts/test_evaluate_matched_model_phonons.py": "a46753978571648be495d914dd6ef5e06c20f204ba8cbd982670434faae057fb",
+    "scripts/test_matched_model_phonon_case.py": "d8be949539efcb7096f411692460266e0672a19462371a1619cedc69404c6674",
+    "scripts/test_matched_phonon_recovery.py": "f5d471d0105aa3e16983eb419534ecf65108d9e5f393e3695fecbfbde3fc3ac9",
+    "scripts/train_chgnet_pilot.py": "eab76cec14c9f6d120f30e800b47a4216ccbe6d16208879c0076aa8db24079a2",
+    "scripts/train_magnetic_mace.py": "5883de655a5c3807d2a8e66ccf2abf7e6ffaa164aa17574955213e9708e4d15e",
+    "src/atomlens/__init__.py": "962560fb380a40a10cb05bcc5f21d15e4d40aa106b84ec158eb99e229c757ab1",
+    "src/atomlens/attribution.py": "8b872c306b07697b2b4645940e9bea037281a5635cd8ab1adeae6e08d94ef613",
+    "src/atomlens/channel_gating.py": "3bb5868adadc3665966e15343e2f3c52d3819dd23bfeb9db85104c5ac1e9c3af",
+    "src/atomlens/channels.py": "917498b34745d17906d69e1e8a37eea13543663836255faafd26efe80af1bf48",
+    "src/atomlens/chgnet_gating.py": "b59b64e41c872c44d4eb5dd42fafceeb0add75ed226e80a560a1ddfc1575a320",
+    "src/atomlens/cli.py": "cfd3faa825766f7de7e51e11dccd7498a14b8495d4e3aef288d0c1bad86544be",
+    "src/atomlens/compare.py": "a6b0ce4bcb6d8310e526244c5c4e151da4d9ac5253fae2d35f41c6ce4feaeb13",
+    "src/atomlens/correlation.py": "2ab21e88aa34c9d8d128862a0ee31243340d8434c61bd4c42ee5693def5c997e",
+    "src/atomlens/differential.py": "6c644e63eb5e2f19207f663e6ba49045ac19568325637ab15de75d80aec7b1f5",
+    "src/atomlens/environment.py": "9942e73efb2891fe87d4fd3dd7a0e4560dfd802b0beaca1cbfee473cf75a4264",
+    "src/atomlens/export.py": "d80d38b09f73a86d6f19522e0da6725c8f9d10a0159510ba9aa690c74162d878",
+    "src/atomlens/gating.py": "118b367e4b23b25172168a7cc83300a4e52d287cfe1171235793d64d5422c4b3",
+    "src/atomlens/invariance.py": "50434791289b0588b5bb1fcd40d5784f7dbb8c3299e0c0f760352c7a9edf0e49",
+    "src/atomlens/metrics.py": "df753f1dde3701779bd4f087ae572d8ce464c8229af612f2e2b5b76005c70f30",
+    "src/atomlens/models.py": "22bd92ff93c36936a5aee9b8f900645144bb30f5f43e06d205617fb62c69dd6d",
+    "src/atomlens/plotting.py": "df7d8e820f5f4a13be87b73d0b7b6f52ecbabd2815a30d43d0bebdd6d96fbc19",
+    "src/atomlens/reporting.py": "cdfae34d9732661177126c7e4d25859a25da86961e8d5924796ffd3e79c4746c",
+    "src/atomlens/stability.py": "726f82e5c4f9679914013286d791fef8a2d3253ebd682247878296f63b8bedfc",
+    "src/atomlens/structures.py": "25bb33f0212d8590df3d0c1b51e587c67faa33082fa83479401ff88a73fea374",
+    "src/atomlens/symmetry.py": "8f77c65617c07ebd46267498907bb827e6593b8d552e0f5a5958fe6d9509ff2c",
+    "src/atomlens/testing.py": "c72cb5f3216c2540fdbfca83061adf3644481683587dd0cc2ae69037c451591b",
+    "src/atomlens/training/__init__.py": "da2c3f49fbc07b37037ba2511adb93310afb3dfb8c4778b924b54a6f7443b410",
+    "src/atomlens/training/capacity_mace.py": "a3bc911688b8d35e66401f1487fcf52a55739f48b9cf96ff5aeca5c035ee5614",
+    "src/atomlens/training/checkpoint.py": "585406002f735011ab0474a08ca68f5707c3158650531ba447d43ccffbda2975",
+    "src/atomlens/training/chgnet_training.py": "59f542c2317c7aaec0deab5ac787ebe6bc0f94f8f4170f05694bc3065ec75809",
+    "src/atomlens/training/data_loss.py": "7232b463f4c070e688bd27feac334982be7a60c7356b44d3fcaddfa7604e2ee6",
+    "src/atomlens/training/magnetic_mace.py": "3e1f5bd66b3547a795e99c6ddc1087504d1a1d4b91dd724edaeaec76d54eff51",
+    "src/atomlens/validation.py": "cff42278b23d3c21e18fe47f46d0d9c90579a6627d3ad8a48a02a4168d979ba1"
+  },
+  "gpu_dependencies": [
+    {
+      "system": "CsPbI3_black",
+      "pid": 4071613,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "dwell_check",
+        "--system",
+        "CsPbI3_black"
+      ],
+      "log": "results/npt_heating_cooling_20261117/dwell_check__CsPbI3_black.log",
+      "cuda_visible_devices": "0",
+      "tier": "dwell_check",
+      "kind": "md",
+      "name": "dwell_check__CsPbI3_black",
+      "completion": "results/npt_heating_cooling_20261117/dwell_check__CsPbI3_black_completed.json"
+    },
+    {
+      "system": "SrMnO3",
+      "pid": 4067209,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "pilot",
+        "--system",
+        "SrMnO3"
+      ],
+      "log": "results/npt_heating_cooling_20261117/pilot__SrMnO3.log",
+      "cuda_visible_devices": "0",
+      "tier": "pilot",
+      "kind": "md",
+      "name": "pilot__SrMnO3",
+      "completion": "results/npt_heating_cooling_20261117/pilot__SrMnO3_completed.json"
+    },
+    {
+      "system": "LaMnO3",
+      "pid": 4067210,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "pilot",
+        "--system",
+        "LaMnO3"
+      ],
+      "log": "results/npt_heating_cooling_20261117/pilot__LaMnO3.log",
+      "cuda_visible_devices": "0",
+      "tier": "pilot",
+      "kind": "md",
+      "name": "pilot__LaMnO3",
+      "completion": "results/npt_heating_cooling_20261117/pilot__LaMnO3_completed.json"
+    },
+    {
+      "system": "CsPbI3_black",
+      "pid": 4067211,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "pilot",
+        "--system",
+        "CsPbI3_black"
+      ],
+      "log": "results/npt_heating_cooling_20261117/pilot__CsPbI3_black.log",
+      "cuda_visible_devices": "0",
+      "tier": "pilot",
+      "kind": "md",
+      "name": "pilot__CsPbI3_black",
+      "completion": "results/npt_heating_cooling_20261117/pilot__CsPbI3_black_completed.json"
+    },
+    {
+      "pid": 4064716,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/refine_equilibrium_phonon_convergence.py",
+        "--resume"
+      ],
+      "CUDA_VISIBLE_DEVICES": "0",
+      "name": "equilibrium_phonon_convergence_followup_20261117",
+      "kind": "gpu_experiment",
+      "count_field": "cases",
+      "expected_count": 49,
+      "completion": "results/equilibrium_phonon_convergence_followup_20261117/completed.json",
+      "expected_protocol_sha256": "93b18292048e3b4d8ed6ffbcb8bc8ab61382ba982b4b4ffcc8b930e430055e62",
+      "protocol_sha256": "93b18292048e3b4d8ed6ffbcb8bc8ab61382ba982b4b4ffcc8b930e430055e62"
+    },
+    {
+      "at_utc": "2026-11-17T04:13:58.879756+00:00",
+      "pid": 4074910,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/diagnose_chgnet_phonon_precision.py",
+        "--resume"
+      ],
+      "cuda_visible_devices": "0",
+      "protocol_sha256": "a6ef15bc1199ca00f2cbeb5b14b8ab6cb9879c08109ecfd8d4c2a87edffb3e7f",
+      "name": "chgnet_phonon_precision_diagnostic_20261117",
+      "kind": "gpu_experiment",
+      "count_field": "cases",
+      "expected_count": 32,
+      "completion": "results/chgnet_phonon_precision_diagnostic_20261117/completed.json",
+      "expected_protocol_sha256": "a6ef15bc1199ca00f2cbeb5b14b8ab6cb9879c08109ecfd8d4c2a87edffb3e7f"
+    },
+    {
+      "at_utc": "2026-11-17T04:59:28.080598+00:00",
+      "pid": 4077416,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/auxiliary_weight_study.py",
+        "--resume"
+      ],
+      "cuda_visible_devices": "0",
+      "protocol_sha256": "d5a100fa29eef241f3c9b7ff923ae16fc575ce8e0b68e3c5db0bb0642b7dded2",
+      "name": "auxiliary_weight_study_20261117",
+      "kind": "gpu_experiment",
+      "count_field": "search_candidates",
+      "expected_count": 30,
+      "completion": "results/auxiliary_weight_study_20261117/completed.json",
+      "expected_protocol_sha256": "d5a100fa29eef241f3c9b7ff923ae16fc575ce8e0b68e3c5db0bb0642b7dded2"
+    },
+    {
+      "at_utc": "2026-11-17T05:11:15.675729+00:00",
+      "pid": 4077868,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/chgnet_large_cell_float64.py",
+        "--resume"
+      ],
+      "cuda_visible_devices": "0",
+      "protocol_sha256": "ba634eb174dbd2a8ade1525dd31a254cb30f155b84d0f6952a26f6c60853a39e",
+      "name": "chgnet_large_cell_float64_20261117",
+      "kind": "gpu_experiment",
+      "count_field": "cases",
+      "expected_count": 40,
+      "completion": "results/chgnet_large_cell_float64_20261117/completed.json",
+      "expected_protocol_sha256": "ba634eb174dbd2a8ade1525dd31a254cb30f155b84d0f6952a26f6c60853a39e"
+    },
+    {
+      "at_utc": "2026-11-17T06:10:24.312312+00:00",
+      "pid": 4081259,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/external_attribution_panel.py",
+        "--resume"
+      ],
+      "protocol_sha256": "5eb58510643f40239f1a56ecc37e3223883d886855a44454fcc9da0e59f709de",
+      "name": "attribution_external_panel_20261117",
+      "kind": "gpu_experiment",
+      "count_field": "cases",
+      "expected_count": 672,
+      "completion": "results/attribution_external_panel_20261117/completed.json",
+      "expected_protocol_sha256": "5eb58510643f40239f1a56ecc37e3223883d886855a44454fcc9da0e59f709de"
+    },
+    {
+      "at_utc": "2026-11-17T06:33:50.175992+00:00",
+      "pid": 4082167,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/dispatch_npt_remaining.py",
+        "--resume"
+      ],
+      "protocol_sha256": "8a8e12a4c189e7c0aaad15968bbfbde3783e96085b7b082f48d19efc09e14694",
+      "cuda_visible_devices": "0",
+      "name": "npt_remaining_dispatch_20261117"
+    },
+    {
+      "at_utc": "2026-11-17T06:50:46.004061+00:00",
+      "pid": 4082753,
+      "command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/evaluate_auxiliary_selection.py",
+        "--resume"
+      ],
+      "cuda_visible_devices": "0",
+      "protocol_sha256": "9cc38d10365bd6d0ee3a41c4d31f07af7c7b9e7091cac8c8d73bdda269442455",
+      "name": "auxiliary_selection_evaluation_20261117"
+    }
+  ],
+  "DFT_dispatch_dependency": {
+    "pid": 4096645,
+    "command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "scripts/launch_matched_phonons_after_io_v3.py",
+      "--run"
+    ],
+    "at_utc": "2026-11-17T09:07:18.869197+00:00"
+  },
+  "minimum_free_GPU_MiB": 65536,
+  "cuda_visible_devices": "0",
+  "workers": 1,
+  "CHGNet": "Native float32 is the primary implementation. All four primary and three selected CHGNet weights additionally get separate promoted64 diagnostics with unchanged stored weights; verify native/first-derivative float64 parity for baseline and first +/- displacement in every case.",
+  "geometry": "Unchanged independently relaxed DFT reference; exact same original atom order, masses, explicit Cartesian displacements and q points. Do not relax a model here. Report residual model forces.",
+  "numerical_validation": "All six cases per model/material/precision, original maximum and RMS size/displacement gates. Preserve failed numerical convergence and raw spectra; only jointly converged model/DFT results enter final frequency/mode comparisons.",
+  "model_selection": "All original fixed-0.1 primary models plus all nine independently locked post-test weight-search models; no selection using phonons. Cohorts and precision paths stay separate.",
+  "scheduling": "Wait for known GPU workers/controllers to actually exit and the remaining MD dispatcher to complete, then one GPU inference worker. Model forces may run while CPU DFT displacement calculations continue; comparisons wait for actual DFT worker exit and audit.",
+  "limits": "Finite-q analytic harmonic spectra; no LO-TO correction, global magnetic-ground-state search, phase-transition temperature or whole-Brillouin-zone stability claim."
+}

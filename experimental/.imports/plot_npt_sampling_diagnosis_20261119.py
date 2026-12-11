@@ -1,0 +1,1 @@
+../dynamics/plot_npt_sample_diagnosis.py

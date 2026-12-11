@@ -1,0 +1,69 @@
+{
+  "cases": 80,
+  "geometries": 5,
+  "completion_checks": {
+    "cases": 80,
+    "all_integrals_pass": true,
+    "all_channel_sums_pass": true,
+    "all_derivatives_pass": true,
+    "max_relative_residual": 0.00027879708770770585,
+    "max_channel_sum_error_eV": 1.7763568394002505e-15
+  },
+  "by_variant": {
+    "efs": {
+      "cases": 15,
+      "top_exceeds_random_mean": 15,
+      "nearest_comparison": {
+        "top_better": 2,
+        "equal_within_tolerance": 8,
+        "nearest_better": 5
+      }
+    },
+    "magnetic": {
+      "cases": 15,
+      "top_exceeds_random_mean": 15,
+      "nearest_comparison": {
+        "top_better": 2,
+        "equal_within_tolerance": 7,
+        "nearest_better": 6
+      }
+    },
+    "auxiliary": {
+      "cases": 15,
+      "top_exceeds_random_mean": 15,
+      "nearest_comparison": {
+        "top_better": 1,
+        "equal_within_tolerance": 4,
+        "nearest_better": 10
+      }
+    },
+    "fusion": {
+      "cases": 15,
+      "top_exceeds_random_mean": 15,
+      "nearest_comparison": {
+        "top_better": 1,
+        "equal_within_tolerance": 5,
+        "nearest_better": 9
+      }
+    },
+    "capacity": {
+      "cases": 15,
+      "top_exceeds_random_mean": 15,
+      "nearest_comparison": {
+        "top_better": 2,
+        "equal_within_tolerance": 7,
+        "nearest_better": 6
+      }
+    },
+    "frozen_mace": {
+      "cases": 5,
+      "top_exceeds_random_mean": 5,
+      "nearest_comparison": {
+        "top_better": 1,
+        "equal_within_tolerance": 1,
+        "nearest_better": 3
+      }
+    }
+  },
+  "comparison_tolerance": "max(1e-10 eV, 1e-8 * maximum absolute response); paired seed/panel counts are descriptive, not independent structure trials"
+}

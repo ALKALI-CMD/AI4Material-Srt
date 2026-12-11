@@ -1,0 +1,1 @@
+../phonons/diag_chgnet_phonon_prec.py

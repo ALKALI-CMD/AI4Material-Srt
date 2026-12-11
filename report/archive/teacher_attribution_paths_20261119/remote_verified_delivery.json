@@ -1,0 +1,92 @@
+{
+  "at_utc": "2026-11-18T21:01:18.085577+00:00",
+  "files_verified": [
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/AtomLens_归因路径实测核验_20261119.pdf",
+      "sha256": "0216b06db347da9f48cf1285ec100229ed163137541c86cdf5a3891f3ae9d24a",
+      "bytes": 360040
+    },
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/attribution_path_measured_delivery_20261119.zip",
+      "sha256": "a78ea8126cb91560c8aecae7ec7d8572b9db992461d21ff8c0cb92ec4623ee9c",
+      "bytes": 33571062
+    },
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/delivery_receipt.json",
+      "sha256": "19e3313283146bd22f27daf3e9c049d6290431b623841b47dfb635dd9c869a9f",
+      "bytes": 573
+    },
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/build_checks.json",
+      "sha256": "6f9abeaea7f06add190ec07649383c6fa98e4f718dac27606b880749d6b893e1",
+      "bytes": 1623
+    },
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/qa_checks.json",
+      "sha256": "f3171e874182b8d7e51f27949c4d36b14d47d30e8fd4034ee4b9bb0f99f4143f",
+      "bytes": 1533
+    },
+    {
+      "remote": "reports/teacher_attribution_paths_20261119/阅读说明.txt",
+      "sha256": "5102b3f5d0d4488debcb579641337d1ed9d08e47baea0a96cfd7911d03893778",
+      "bytes": 2214
+    },
+    {
+      "remote": "reports/teacher_complete_20261119/AtomLens_导师汇报_图文与深入推导完整版_20261119.pdf",
+      "sha256": "ce6891a36ff62acfdbc17f275d9dba876374e9894e7d5a34c8f87d88d556140a",
+      "bytes": 2262482
+    },
+    {
+      "remote": "reports/teacher_complete_20261119/AtomLens_完整版_源码图表与核验证据_20261119.zip",
+      "sha256": "99538d41913b353cfcd48973dfc0b0dedac89072c735c9d0bc9b491fd1de20a0",
+      "bytes": 60047066
+    },
+    {
+      "remote": "reports/teacher_complete_20261119/assembly_checks.json",
+      "sha256": "7e850045968f00b37c296aa18d6cf0e28d7df979384ddb25470d14464ab755f5",
+      "bytes": 5888
+    },
+    {
+      "remote": "reports/teacher_complete_20261119/delivery_receipt.json",
+      "sha256": "f4b4421ca8f530fc54c5f57eddc75a779df805cc091baf87edd31bd7c1cc5f9e",
+      "bytes": 1391
+    },
+    {
+      "remote": "reports/teacher_complete_20261119/阅读说明.txt",
+      "sha256": "ef33156ac6efacb8fe77709db8097fd37f5f8e43787e8f34a5f07448c67d873c",
+      "bytes": 2791
+    }
+  ],
+  "archives_verified": [
+    {
+      "sha256": "a78ea8126cb91560c8aecae7ec7d8572b9db992461d21ff8c0cb92ec4623ee9c",
+      "members": 43
+    },
+    {
+      "sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+      "members": 1361
+    },
+    {
+      "sha256": "99538d41913b353cfcd48973dfc0b0dedac89072c735c9d0bc9b491fd1de20a0",
+      "members": 11
+    },
+    {
+      "sha256": "d709c48a20bd7042ccbefe736178c30e25b38e146458dc27f6e024283319c9f9",
+      "members": 42
+    },
+    {
+      "sha256": "c5d07ca831bedcdfb2dd77be2893652a8d402941635b04d577a2a76fd8b49161",
+      "members": 43
+    },
+    {
+      "sha256": "c6511618c841ce13191a63b51c9751638cb125d3850577fbb8f5991f59dd91e4",
+      "members": 680
+    },
+    {
+      "sha256": "2fd41dfcf082d169762ff4d3c26443d6e83f010c97acff20c5619b95ecb046bc",
+      "members": 53
+    }
+  ],
+  "total_archive_members": 2233,
+  "frozen_remote_readme_unchanged": true
+}

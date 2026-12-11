@@ -1,0 +1,230 @@
+{
+  "registered_at_utc": "2026-11-17T07:25:54.567084+00:00",
+  "grid_protocol_sha256": "81d6e2c12e4caa8c981fd5c3ec27296a038b34973c9e4e4a2db6651dd81c9e49",
+  "preflight_sha256": "e0e42b10d66a08cd47376a4f4efec3850b49b930654949c88196662d5e06eff7",
+  "profiles": {
+    "SrMnO3": {
+      "functional": "PBEsol",
+      "U_eV": 3.0,
+      "order": "G-AFM",
+      "initial_Mn_muB": 3.0,
+      "cutoffs_Ry": [
+        [
+          65,
+          780
+        ],
+        [
+          80,
+          960
+        ],
+        [
+          95,
+          1140
+        ]
+      ]
+    },
+    "LaMnO3": {
+      "functional": "PBE",
+      "U_eV": 3.5,
+      "order": "A-AFM-z",
+      "initial_Mn_muB": 4.0,
+      "cutoffs_Ry": [
+        [
+          65,
+          780
+        ],
+        [
+          80,
+          960
+        ],
+        [
+          95,
+          1140
+        ]
+      ]
+    },
+    "CsPbI3_black": {
+      "functional": "PBE",
+      "U_eV": 0.0,
+      "order": "nonspin",
+      "initial_Mn_muB": 0.0,
+      "cutoffs_Ry": [
+        [
+          40,
+          320
+        ],
+        [
+          60,
+          480
+        ],
+        [
+          80,
+          640
+        ]
+      ]
+    }
+  },
+  "levels": {
+    "SrMnO3": {
+      "base": {
+        "name": "cut2_k4",
+        "ecutwfc_Ry": 95,
+        "ecutrho_Ry": 1140,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "higher_cutoff": {
+        "name": "cut_plus20pct_k4",
+        "ecutwfc_Ry": 114.0,
+        "ecutrho_Ry": 1368.0,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "denser_kmesh": {
+        "name": "cut2_k5",
+        "ecutwfc_Ry": 95,
+        "ecutrho_Ry": 1140,
+        "kmesh": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "LaMnO3": {
+      "base": {
+        "name": "cut2_k4",
+        "ecutwfc_Ry": 95,
+        "ecutrho_Ry": 1140,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "higher_cutoff": {
+        "name": "cut_plus20pct_k4",
+        "ecutwfc_Ry": 114.0,
+        "ecutrho_Ry": 1368.0,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "denser_kmesh": {
+        "name": "cut2_k5",
+        "ecutwfc_Ry": 95,
+        "ecutrho_Ry": 1140,
+        "kmesh": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "CsPbI3_black": {
+      "base": {
+        "name": "cut2_k4",
+        "ecutwfc_Ry": 80,
+        "ecutrho_Ry": 640,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "higher_cutoff": {
+        "name": "cut_plus20pct_k4",
+        "ecutwfc_Ry": 96.0,
+        "ecutrho_Ry": 768.0,
+        "kmesh": [
+          4,
+          4,
+          4
+        ]
+      },
+      "denser_kmesh": {
+        "name": "cut2_k5",
+        "ecutwfc_Ry": 80,
+        "ecutrho_Ry": 640,
+        "kmesh": [
+          5,
+          5,
+          5
+        ]
+      }
+    }
+  },
+  "branches": [
+    "grid_minimum",
+    "cubic_rattle"
+  ],
+  "rattle_seed": 74291,
+  "rattle_sigma_A": 0.01,
+  "selection": "First start: minimum fresh-replayed total energy among all 17 complete signed grid geometries; exact ties by grid key. Second: cubic zero geometry plus fixed Gaussian rattle on all atoms with mean displacement removed. After both branches pass, choose lower fresh-SCF energy; exact ties by branch name.",
+  "dependency": "Wait for actual per-material grid worker to exit, then verify all 17 input/output/receipt hashes and independently replay energies, forces, stress and final magnetic order. Re-audit parent cutoff/kmesh convergence.",
+  "optimization": {
+    "method": "QE vc-relax BFGS ions and cell",
+    "space_group_constraints": false,
+    "nosym": true,
+    "noinv": true,
+    "cell_dofree": "all",
+    "pressure_kbar": 0.0,
+    "pressure_convergence_kbar": 0.1,
+    "force_convergence_Ry_per_Bohr": 2e-05,
+    "energy_convergence_Ry": 1e-08,
+    "maximum_ionic_steps": 200,
+    "SCF_convergence_Ry": 1e-10,
+    "maximum_electronic_steps": 200
+  },
+  "acceptance": {
+    "maximum_force_eV_per_A": 0.002,
+    "maximum_stress_component_GPa": 0.02
+  },
+  "convergence_thresholds": {
+    "absolute_energy_eV_per_atom": 0.001,
+    "relative_energy_eV_per_atom": 0.0005,
+    "force_max_component_eV_per_A": 0.01,
+    "stress_max_component_GPa": 0.05
+  },
+  "units": "E/F/S use the existing ASE CODATA-2006 reporting convention. XML geometry uses the QE 7.5 internal Bohr-to-angstrom constant 0.529177210903 to reverse the actual input conversion exactly.",
+  "verification": "Require explicit BFGS success, XML electronic and ionic convergence, matching printed/XML geometry and preserved magnetic species. Fresh from-scratch SCF after each relaxation must independently match XML/text/ASE E/F/S and pass the full force-vector and stress-tensor limits. Selected geometry additionally gets +20% cutoffs and 5x5x5 k-mesh SCFs; both must pass E/F/S convergence, magnetic and stationarity gates.",
+  "cpu_only": true,
+  "mpi_ranks_per_case": 1,
+  "openmp_threads_per_worker": 8,
+  "maximum_seconds_per_case": 86400,
+  "recovery": "No automatic restart, threshold relaxation or dropping failed starts. Preserve incomplete raw outputs; diagnose actual process before a separately recorded continuation.",
+  "phonon_route": {
+    "method": "Finite displacements with unchanged ortho-atomic projectors",
+    "reason": "QE 7.5 PH phq_readin rejects Hubbard_projectors other than atomic. Switching projectors changes the reference Hamiltonian.",
+    "source": "https://github.com/QEF/q-e/blob/qe-7.5/PHonon/PH/phq_readin.f90#L760-L778"
+  },
+  "scope": "Independent zero-pressure local stationary references for the three specified collinear/nonspin energy surfaces. Two starts are not a global-minimum or magnetic-ground-state search. No phonon, spin-transition, or thermal stability claim before separate checks.",
+  "ase_version": "3.29.0",
+  "numpy_version": "2.4.2",
+  "ase_espresso_sha256": "bcb79c90545823d9eaec59453e5fa4c9a8ec1260c633a4b5128bc3187dc396be",
+  "scripts_sha256": {
+    "continue_qe_distortion_convergence.py": "3575968c70b310d437c4c285e3eae89f9c0bf26e003f0e5980b4b0b63487bbae",
+    "qe_distortion_convergence.py": "22442597f35e9523cdaa65617729387713297a380ae3a521340851419fc2f3d7",
+    "qe_distortion_grid.py": "473b9b459b717df7b45f3cf2cde9078bded04de587f789bc777bce848e3efb33",
+    "qe_hubbard_audit.py": "1396ad846b33c8a32fd6da7679218194139a68b0ed8d1eca640cab2e570a44ed",
+    "qe_identity_reference.py": "8acdfabec7647c41a6df5df471a0f1dca1c974499f02dbb6f6fc00d3a623cbde",
+    "qe_reference_io.py": "191131a5f8b875684feaab0c3433cf7e0e147f19a007762a5125259316c3ed48",
+    "qe_relaxed_references.py": "b6fc20b4f9f21b7c5b14a8379bb28a6eac8d145a42b992bf3a2b18eb219d5cea",
+    "run_qe_smoke.py": "f838b1ecb86799567624388d5c6d9d4f9a2d0b706f2d383cfa1b78c9a9f26668",
+    "test_qe_relaxed_references.py": "366e0f9bb34a408f5ac639215cba2819af356ca474405c646d5e84319bb9f580"
+  },
+  "documentation": [
+    "https://www.quantum-espresso.org/Doc/INPUT_PW.html",
+    "https://github.com/QEF/q-e/blob/qe-7.5/Modules/bfgs_module.f90#L1095-L1148",
+    "https://github.com/QEF/q-e/blob/qe-7.5/Modules/constants.f90",
+    "https://github.com/QEF/q-e/blob/qe-7.5/PW/src/pw_restart_new.f90"
+  ]
+}

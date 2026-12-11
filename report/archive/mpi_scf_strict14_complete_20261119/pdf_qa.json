@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-19T04:00:33.718322+00:00",
+  "pages": 1,
+  "out_of_bounds_text": [],
+  "pdf_sha256": "af94ddd21bfe69429bdba6dfd8c1535bc02d4f3fc6b82a7fdd210c0b58cbfe31",
+  "renderer": "pdftoppm 120 dpi",
+  "visual_review": "Final image inspected; shortened cell labels fit inside heatmap cells. Headers, color bar, counts and footnotes readable."
+}

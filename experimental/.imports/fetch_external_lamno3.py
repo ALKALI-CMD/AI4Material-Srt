@@ -1,0 +1,1 @@
+../training/fetch_external_lamno3.py

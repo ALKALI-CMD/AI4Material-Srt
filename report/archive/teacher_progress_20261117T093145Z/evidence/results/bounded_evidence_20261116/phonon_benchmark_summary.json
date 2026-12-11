@@ -1,0 +1,2777 @@
+{
+  "models": {
+    "efs_seed17": {
+      "run": {
+        "variant": "efs",
+        "seed": 17,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/efs_lr1e-04_seed17",
+        "best_epoch": 3,
+        "retained_initialization": false,
+        "score": 0.05731203183108166,
+        "best_checkpoint_sha256": "358b31c38e3498d03347bdd3f36870b6b410b262a3b011a2d997c49ab406bec8"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.060240321748237714,
+        "sorted_frequency_RMSE_THz": 0.0741000869041892,
+        "sorted_frequency_max_error_THz": 0.2602223679122246,
+        "overlap_matched_frequency_RMSE_THz": 0.08367755071936621,
+        "mean_matched_mode_squared_overlap": 0.6311262822529284,
+        "mean_degenerate_subspace_squared_overlap": 0.7933975028981476,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 2.0930362817329956e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.064239320406151,
+        "sorted_frequency_RMSE_THz": 0.08117947529312455,
+        "sorted_frequency_max_error_THz": 0.32570900947653475,
+        "overlap_matched_frequency_RMSE_THz": 0.08898745296146396,
+        "mean_matched_mode_squared_overlap": 0.6641188288061796,
+        "mean_degenerate_subspace_squared_overlap": 0.7945374266941019,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 2.9070428586029246e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03642133626322552,
+        "absolute_force_RMSE_eV_per_A": 0.05322175009381699,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.02233412887783407
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.07389553082744849,
+        "minimum_frequency_THz": -2.9074400517323167e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.14192909047840455,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00020841749378641694,
+          "RMS_frequency_difference_THz": 6.801594349120638e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.000833479950398619,
+          "RMS_frequency_difference_THz": 0.00027202986989210927,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.05436889007030832,
+          "RMS_frequency_difference_THz": 0.01255422880394528,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005245109851163665,
+          "RMS_frequency_difference_THz": 0.0006718267513073167,
+          "passed": true
+        }
+      }
+    },
+    "efs_seed29": {
+      "run": {
+        "variant": "efs",
+        "seed": 29,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/efs_lr1e-04_seed29",
+        "best_epoch": 19,
+        "retained_initialization": false,
+        "score": 0.05644214900564936,
+        "best_checkpoint_sha256": "33fde00bf4131c3e00b80b68371cc5e14720890d11990ad5d8ba0fa11a85fa65"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.08084481301880987,
+        "sorted_frequency_RMSE_THz": 0.09360318407975092,
+        "sorted_frequency_max_error_THz": 0.27249316085410324,
+        "overlap_matched_frequency_RMSE_THz": 0.10203991335316297,
+        "mean_matched_mode_squared_overlap": 0.6167431605944849,
+        "mean_degenerate_subspace_squared_overlap": 0.7769977313355894,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.9705533283960488e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08363672296258139,
+        "sorted_frequency_RMSE_THz": 0.09827952810253746,
+        "sorted_frequency_max_error_THz": 0.2636425191092446,
+        "overlap_matched_frequency_RMSE_THz": 0.10847899429617443,
+        "mean_matched_mode_squared_overlap": 0.6379742416370142,
+        "mean_degenerate_subspace_squared_overlap": 0.7774461753644993,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 1.2223811552317895e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03935808420028022,
+        "absolute_force_RMSE_eV_per_A": 0.05527132580356742,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.022606121762786736
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09283876270936077,
+        "minimum_frequency_THz": -5.669822744573068e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13564973824637563,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00023496408906331645,
+          "RMS_frequency_difference_THz": 7.648641327673034e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009396402433001771,
+          "RMS_frequency_difference_THz": 0.0003058720890684002,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.07544825406418565,
+          "RMS_frequency_difference_THz": 0.012926616290005305,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0053567719582851,
+          "RMS_frequency_difference_THz": 0.0006412209946373463,
+          "passed": true
+        }
+      }
+    },
+    "efs_seed43": {
+      "run": {
+        "variant": "efs",
+        "seed": 43,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/efs_lr1e-04_seed43",
+        "best_epoch": 6,
+        "retained_initialization": false,
+        "score": 0.05071731323747061,
+        "best_checkpoint_sha256": "ade063a9aa96964265d4f9e8ea02a7f8f22efa192cd5fe64aeba8ae3d64ea631"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07197134709713854,
+        "sorted_frequency_RMSE_THz": 0.08386483855201271,
+        "sorted_frequency_max_error_THz": 0.2673611485925682,
+        "overlap_matched_frequency_RMSE_THz": 0.09318516278176119,
+        "mean_matched_mode_squared_overlap": 0.6303304098994421,
+        "mean_degenerate_subspace_squared_overlap": 0.7903822294640872,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 8.165756687476365e-09,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.07562650575806848,
+        "sorted_frequency_RMSE_THz": 0.09010062058916074,
+        "sorted_frequency_max_error_THz": 0.3172714094406826,
+        "overlap_matched_frequency_RMSE_THz": 0.09935831526203692,
+        "mean_matched_mode_squared_overlap": 0.6591883755653731,
+        "mean_degenerate_subspace_squared_overlap": 0.7897164238490142,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -6.983871596614271e-09,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03568873472498022,
+        "absolute_force_RMSE_eV_per_A": 0.05112998010051573,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.023195008409789632
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08363221444841747,
+        "minimum_frequency_THz": -5.431485163554244e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.130890564430833,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00021966860831890145,
+          "RMS_frequency_difference_THz": 7.046802293513853e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0008774691952413427,
+          "RMS_frequency_difference_THz": 0.0002818337515612568,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.05341054303224246,
+          "RMS_frequency_difference_THz": 0.012518228074212408,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005206320902958472,
+          "RMS_frequency_difference_THz": 0.0006534634164508231,
+          "passed": true
+        }
+      }
+    },
+    "magnetic_seed17": {
+      "run": {
+        "variant": "magnetic",
+        "seed": 17,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed17",
+        "best_epoch": 3,
+        "retained_initialization": false,
+        "score": 0.05715106080740871,
+        "best_checkpoint_sha256": "706aaf4edf75008a7724824b6f0d1c73177a7f018403a71152458b1b2074e8a4"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.060079466434135025,
+        "sorted_frequency_RMSE_THz": 0.07395107486862688,
+        "sorted_frequency_max_error_THz": 0.2602271249305997,
+        "overlap_matched_frequency_RMSE_THz": 0.08304805146765759,
+        "mean_matched_mode_squared_overlap": 0.6332987264682359,
+        "mean_degenerate_subspace_squared_overlap": 0.7934123659539468,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.955776436885444e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.06408353985917575,
+        "sorted_frequency_RMSE_THz": 0.08104302718691395,
+        "sorted_frequency_max_error_THz": 0.32575255348344795,
+        "overlap_matched_frequency_RMSE_THz": 0.08885987660638255,
+        "mean_matched_mode_squared_overlap": 0.664144900111964,
+        "mean_degenerate_subspace_squared_overlap": 0.7946811186418383,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.4702990428962998e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.036476776749271383,
+        "absolute_force_RMSE_eV_per_A": 0.053306579740404474,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.0223032483581164
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.07374499754089825,
+        "minimum_frequency_THz": -4.4383671364794485e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.14214111350021494,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00020844846491852032,
+          "RMS_frequency_difference_THz": 6.800077392382337e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.000833603475436151,
+          "RMS_frequency_difference_THz": 0.0002719697167795249,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.054261229676287215,
+          "RMS_frequency_difference_THz": 0.01255612641650269,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0052494356138131915,
+          "RMS_frequency_difference_THz": 0.0006717353317264428,
+          "passed": true
+        }
+      }
+    },
+    "magnetic_seed29": {
+      "run": {
+        "variant": "magnetic",
+        "seed": 29,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed29",
+        "best_epoch": 19,
+        "retained_initialization": false,
+        "score": 0.056494991682589556,
+        "best_checkpoint_sha256": "ae019d342a26577c477bf64176a56a4ab4825b21eff0414b63c17afd390935fe"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.08078095079465752,
+        "sorted_frequency_RMSE_THz": 0.09358595168186791,
+        "sorted_frequency_max_error_THz": 0.2728110564601556,
+        "overlap_matched_frequency_RMSE_THz": 0.10198627578784343,
+        "mean_matched_mode_squared_overlap": 0.6160159475459771,
+        "mean_degenerate_subspace_squared_overlap": 0.7775594989051621,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.2833576060140793e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08356823735067342,
+        "sorted_frequency_RMSE_THz": 0.09826121020608615,
+        "sorted_frequency_max_error_THz": 0.2636252978621207,
+        "overlap_matched_frequency_RMSE_THz": 0.10850580581315303,
+        "mean_matched_mode_squared_overlap": 0.6381041971830764,
+        "mean_degenerate_subspace_squared_overlap": 0.7775172845136697,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -9.561673825353162e-09,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.039392327064281356,
+        "absolute_force_RMSE_eV_per_A": 0.055324778396634036,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.02259187690256691
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09282203964403885,
+        "minimum_frequency_THz": -4.4002010932884695e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.1357587696765819,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0002351185886064755,
+          "RMS_frequency_difference_THz": 7.649843548787235e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009402572683856469,
+          "RMS_frequency_difference_THz": 0.00030596116374654843,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.07551048291438178,
+          "RMS_frequency_difference_THz": 0.012917872433857124,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005343212922481078,
+          "RMS_frequency_difference_THz": 0.0006401879174911518,
+          "passed": true
+        }
+      }
+    },
+    "magnetic_seed43": {
+      "run": {
+        "variant": "magnetic",
+        "seed": 43,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed43",
+        "best_epoch": 6,
+        "retained_initialization": false,
+        "score": 0.05064334891671475,
+        "best_checkpoint_sha256": "6262eabda968721434406f4897d931ef88cd18f582569c685a3eee2f8ab95eb5"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07180532466215435,
+        "sorted_frequency_RMSE_THz": 0.08371976907657809,
+        "sorted_frequency_max_error_THz": 0.26717908177838323,
+        "overlap_matched_frequency_RMSE_THz": 0.09319269655414003,
+        "mean_matched_mode_squared_overlap": 0.6285316257721213,
+        "mean_degenerate_subspace_squared_overlap": 0.7903690621871777,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.366023871234522e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.07547158206735097,
+        "sorted_frequency_RMSE_THz": 0.08996560354578477,
+        "sorted_frequency_max_error_THz": 0.3173148120802041,
+        "overlap_matched_frequency_RMSE_THz": 0.09924100135221846,
+        "mean_matched_mode_squared_overlap": 0.6593182523055432,
+        "mean_degenerate_subspace_squared_overlap": 0.7896637924977394,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 1.2118978920916488e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03571777923907864,
+        "absolute_force_RMSE_eV_per_A": 0.05117787490440446,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.023171579665692048
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08348697150483356,
+        "minimum_frequency_THz": -4.818988567125782e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.1310162771812169,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00021964218602676944,
+          "RMS_frequency_difference_THz": 7.046438235695986e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0008773583435384147,
+          "RMS_frequency_difference_THz": 0.0002818194318226138,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.05323898238091851,
+          "RMS_frequency_difference_THz": 0.01251874880449174,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005202308979594394,
+          "RMS_frequency_difference_THz": 0.0006534908384708961,
+          "passed": true
+        }
+      }
+    },
+    "auxiliary_seed17": {
+      "run": {
+        "variant": "auxiliary",
+        "seed": 17,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed17",
+        "best_epoch": 9,
+        "retained_initialization": false,
+        "score": 0.05038926606009407,
+        "best_checkpoint_sha256": "bfdab6abbaae839c58fba11029965663dde1795474569a76325733fe8f49cd57"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07773672024509987,
+        "sorted_frequency_RMSE_THz": 0.08849766249008187,
+        "sorted_frequency_max_error_THz": 0.2655690790953722,
+        "overlap_matched_frequency_RMSE_THz": 0.09652235559629647,
+        "mean_matched_mode_squared_overlap": 0.6267043688142437,
+        "mean_degenerate_subspace_squared_overlap": 0.7881326700175616,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.6447679741109786e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08106007049043683,
+        "sorted_frequency_RMSE_THz": 0.09392596024991944,
+        "sorted_frequency_max_error_THz": 0.29101872429328074,
+        "overlap_matched_frequency_RMSE_THz": 0.10292166599312721,
+        "mean_matched_mode_squared_overlap": 0.6571867492765308,
+        "mean_degenerate_subspace_squared_overlap": 0.7893441939477701,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.079557568967612e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.037104373310695944,
+        "absolute_force_RMSE_eV_per_A": 0.05303131072780945,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.023599073758395577
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.0881098654556816,
+        "minimum_frequency_THz": -5.979071763011404e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.1337990653040747,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0002371363960158579,
+          "RMS_frequency_difference_THz": 7.28968698374459e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009472929034781696,
+          "RMS_frequency_difference_THz": 0.0002915347897824427,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0557116340194348,
+          "RMS_frequency_difference_THz": 0.012465175772713022,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005366219596912636,
+          "RMS_frequency_difference_THz": 0.0006548967413290704,
+          "passed": true
+        }
+      }
+    },
+    "auxiliary_seed29": {
+      "run": {
+        "variant": "auxiliary",
+        "seed": 29,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed29",
+        "best_epoch": 20,
+        "retained_initialization": false,
+        "score": 0.04947164900567389,
+        "best_checkpoint_sha256": "5bad167d1a97b708ea3cd43292b3974ee0f5a4e24fc317a30c389380f4cfc06f"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.08407878950271361,
+        "sorted_frequency_RMSE_THz": 0.0950274006844644,
+        "sorted_frequency_max_error_THz": 0.25656617628306444,
+        "overlap_matched_frequency_RMSE_THz": 0.10213712797704155,
+        "mean_matched_mode_squared_overlap": 0.629294211934488,
+        "mean_degenerate_subspace_squared_overlap": 0.7875253878320339,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.5008984162544134e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08680110714389307,
+        "sorted_frequency_RMSE_THz": 0.09954067306017306,
+        "sorted_frequency_max_error_THz": 0.2697986659007698,
+        "overlap_matched_frequency_RMSE_THz": 0.10823295882921052,
+        "mean_matched_mode_squared_overlap": 0.6520503449610822,
+        "mean_degenerate_subspace_squared_overlap": 0.7868262925449113,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.5341024679957968e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.037825237257245174,
+        "absolute_force_RMSE_eV_per_A": 0.05314912002729159,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.0222726284243649
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09435680417385889,
+        "minimum_frequency_THz": -4.285073213697948e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.12679534048605984,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00024261200616360057,
+          "RMS_frequency_difference_THz": 7.529147585643066e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009701529295820244,
+          "RMS_frequency_difference_THz": 0.00030113067247060956,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.07183752583268843,
+          "RMS_frequency_difference_THz": 0.012701461865119988,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005322879923539026,
+          "RMS_frequency_difference_THz": 0.0006430571555780535,
+          "passed": true
+        }
+      }
+    },
+    "auxiliary_seed43": {
+      "run": {
+        "variant": "auxiliary",
+        "seed": 43,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed43",
+        "best_epoch": 9,
+        "retained_initialization": false,
+        "score": 0.05050311644761801,
+        "best_checkpoint_sha256": "8a2aa9a6fda6b7c54bcaa93ad274b3d580331797a7c92ee1af8419fa635c01ac"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07547827055211591,
+        "sorted_frequency_RMSE_THz": 0.0865182471802692,
+        "sorted_frequency_max_error_THz": 0.2603836050054156,
+        "overlap_matched_frequency_RMSE_THz": 0.09405048802772446,
+        "mean_matched_mode_squared_overlap": 0.6280212409937529,
+        "mean_degenerate_subspace_squared_overlap": 0.7908482979963632,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -5.0303093290999066e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.07885466315340985,
+        "sorted_frequency_RMSE_THz": 0.09206931988283332,
+        "sorted_frequency_max_error_THz": 0.29474942197758075,
+        "overlap_matched_frequency_RMSE_THz": 0.10070019619457249,
+        "mean_matched_mode_squared_overlap": 0.6588850282488898,
+        "mean_degenerate_subspace_squared_overlap": 0.7916450576792803,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -4.877921025801021e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03781814178212799,
+        "absolute_force_RMSE_eV_per_A": 0.05398992386533716,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.023001836158470953
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08608331305008296,
+        "minimum_frequency_THz": 3.492931750987292e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13543943204931264,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00022979148267787686,
+          "RMS_frequency_difference_THz": 7.24533473981598e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009183013456164346,
+          "RMS_frequency_difference_THz": 0.0002897685521979093,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0555834904820276,
+          "RMS_frequency_difference_THz": 0.012462533633159117,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0053044442207541564,
+          "RMS_frequency_difference_THz": 0.0006532412511888149,
+          "passed": true
+        }
+      }
+    },
+    "fusion_seed17": {
+      "run": {
+        "variant": "fusion",
+        "seed": 17,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/fusion_lr1e-04_seed17",
+        "best_epoch": 9,
+        "retained_initialization": false,
+        "score": 0.050351507981048774,
+        "best_checkpoint_sha256": "63918752ac040f556dc897d50dc4390cce8212bd4492aca224dad57c84fdfd42"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07737614543668835,
+        "sorted_frequency_RMSE_THz": 0.08817582137997176,
+        "sorted_frequency_max_error_THz": 0.2649310867727319,
+        "overlap_matched_frequency_RMSE_THz": 0.09645343076754762,
+        "mean_matched_mode_squared_overlap": 0.6260400849416569,
+        "mean_degenerate_subspace_squared_overlap": 0.7885398392755337,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 2.3510584671722208e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08071293550884626,
+        "sorted_frequency_RMSE_THz": 0.09361150983460567,
+        "sorted_frequency_max_error_THz": 0.2907910048717239,
+        "overlap_matched_frequency_RMSE_THz": 0.10257608174605008,
+        "mean_matched_mode_squared_overlap": 0.6575319155433711,
+        "mean_degenerate_subspace_squared_overlap": 0.7895947782640802,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 8.319197422014752e-09,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03720366821194897,
+        "absolute_force_RMSE_eV_per_A": 0.05317737357269173,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.0235350067008879
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08778545895603514,
+        "minimum_frequency_THz": -2.7280835919218728e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.1341584872497694,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0002368642616452643,
+          "RMS_frequency_difference_THz": 7.290221857561231e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009461775477705991,
+          "RMS_frequency_difference_THz": 0.000291560222248994,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.056292117307253475,
+          "RMS_frequency_difference_THz": 0.01245934588426216,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0053638770699370175,
+          "RMS_frequency_difference_THz": 0.0006543682366919104,
+          "passed": true
+        }
+      }
+    },
+    "fusion_seed29": {
+      "run": {
+        "variant": "fusion",
+        "seed": 29,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/fusion_lr1e-04_seed29",
+        "best_epoch": 20,
+        "retained_initialization": false,
+        "score": 0.04952520246730106,
+        "best_checkpoint_sha256": "ef97d516b923f41640c11edc4890952dfa8ae19c9b058335f0c108bf13b249b4"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.08378329821937622,
+        "sorted_frequency_RMSE_THz": 0.09478623957899217,
+        "sorted_frequency_max_error_THz": 0.2566181675813941,
+        "overlap_matched_frequency_RMSE_THz": 0.10200912814372054,
+        "mean_matched_mode_squared_overlap": 0.6263367165247546,
+        "mean_degenerate_subspace_squared_overlap": 0.787171062916505,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 2.28667755569909e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08650708040373675,
+        "sorted_frequency_RMSE_THz": 0.09930543421400351,
+        "sorted_frequency_max_error_THz": 0.2699144500448673,
+        "overlap_matched_frequency_RMSE_THz": 0.10801188092895221,
+        "mean_matched_mode_squared_overlap": 0.6521597479251884,
+        "mean_degenerate_subspace_squared_overlap": 0.7871134173691029,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.844144996028614e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03785905143438636,
+        "absolute_force_RMSE_eV_per_A": 0.053195030622142515,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.0222455003844348
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09411669807158614,
+        "minimum_frequency_THz": -6.300514722777047e-09,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.12684877313391968,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0002426141800624393,
+          "RMS_frequency_difference_THz": 7.528254010898166e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009701607739538431,
+          "RMS_frequency_difference_THz": 0.0003010956399904907,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.07188828376149403,
+          "RMS_frequency_difference_THz": 0.01269518174960315,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.00531517693878325,
+          "RMS_frequency_difference_THz": 0.0006406211911740221,
+          "passed": true
+        }
+      }
+    },
+    "fusion_seed43": {
+      "run": {
+        "variant": "fusion",
+        "seed": 43,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/fusion_lr1e-04_seed43",
+        "best_epoch": 9,
+        "retained_initialization": false,
+        "score": 0.05059521611597676,
+        "best_checkpoint_sha256": "e3a77b9592797b7121b185cedc95c8b13ee1a69b6b3d3443f58830ec818d72a7"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07509241776642359,
+        "sorted_frequency_RMSE_THz": 0.08618681959024863,
+        "sorted_frequency_max_error_THz": 0.25989203697594876,
+        "overlap_matched_frequency_RMSE_THz": 0.09379948455313966,
+        "mean_matched_mode_squared_overlap": 0.6287987915553856,
+        "mean_degenerate_subspace_squared_overlap": 0.7915374824020298,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.63241112572086e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.07848573755289888,
+        "sorted_frequency_RMSE_THz": 0.0917528546691503,
+        "sorted_frequency_max_error_THz": 0.2947576247974311,
+        "overlap_matched_frequency_RMSE_THz": 0.10040701021079526,
+        "mean_matched_mode_squared_overlap": 0.6587245177543456,
+        "mean_degenerate_subspace_squared_overlap": 0.791819915263503,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -4.126854460686703e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.037866912372926956,
+        "absolute_force_RMSE_eV_per_A": 0.05406451882547528,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.02295464148021002
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08575174390881708,
+        "minimum_frequency_THz": -2.8145326809133447e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13563702771527048,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00022970249096077033,
+          "RMS_frequency_difference_THz": 7.244619313574307e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009185877849098301,
+          "RMS_frequency_difference_THz": 0.00028972880818182095,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.055974616319305115,
+          "RMS_frequency_difference_THz": 0.01246176125056496,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005304047401773815,
+          "RMS_frequency_difference_THz": 0.000653337279026843,
+          "passed": true
+        }
+      }
+    },
+    "capacity_seed17": {
+      "run": {
+        "variant": "capacity",
+        "seed": 17,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/capacity_lr1e-04_seed17",
+        "best_epoch": 11,
+        "retained_initialization": false,
+        "score": 0.05612790242429961,
+        "best_checkpoint_sha256": "78da22c9ad7e78cb5bce59fa20e94dbd5c1fac82f9f0d32565354389a18c3924"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.07969880479158227,
+        "sorted_frequency_RMSE_THz": 0.09133706678764014,
+        "sorted_frequency_max_error_THz": 0.27981913567481964,
+        "overlap_matched_frequency_RMSE_THz": 0.0986622921967098,
+        "mean_matched_mode_squared_overlap": 0.6239851373445816,
+        "mean_degenerate_subspace_squared_overlap": 0.784322337149028,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.8799787166390055e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08287077438611913,
+        "sorted_frequency_RMSE_THz": 0.0964121541601814,
+        "sorted_frequency_max_error_THz": 0.2802894416216058,
+        "overlap_matched_frequency_RMSE_THz": 0.1051540104330428,
+        "mean_matched_mode_squared_overlap": 0.6519031729596634,
+        "mean_degenerate_subspace_squared_overlap": 0.784897886848218,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -4.750368821007944e-09,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.039805960661608866,
+        "absolute_force_RMSE_eV_per_A": 0.05635580230037145,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.02336358574683965
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09080102567453129,
+        "minimum_frequency_THz": -4.695094632126523e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.14005519512491346,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00022576819873187937,
+          "RMS_frequency_difference_THz": 7.268328238037162e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009028602738230251,
+          "RMS_frequency_difference_THz": 0.00029069203268752836,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.06813991034702749,
+          "RMS_frequency_difference_THz": 0.012503728851648823,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005275073582331535,
+          "RMS_frequency_difference_THz": 0.0006521154121277082,
+          "passed": true
+        }
+      }
+    },
+    "capacity_seed29": {
+      "run": {
+        "variant": "capacity",
+        "seed": 29,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/capacity_lr1e-04_seed29",
+        "best_epoch": 19,
+        "retained_initialization": false,
+        "score": 0.05440838130523544,
+        "best_checkpoint_sha256": "c4e255563358cbbfbc0be0b9d248be3ac89ab2a3b6876ee1382148950bf0bc5e"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.08182147481353082,
+        "sorted_frequency_RMSE_THz": 0.09405452826128484,
+        "sorted_frequency_max_error_THz": 0.26966019371364425,
+        "overlap_matched_frequency_RMSE_THz": 0.10212817069574437,
+        "mean_matched_mode_squared_overlap": 0.6173083360464819,
+        "mean_degenerate_subspace_squared_overlap": 0.779416239584431,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 2.3272289562124033e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.08456794731341478,
+        "sorted_frequency_RMSE_THz": 0.0986150106435731,
+        "sorted_frequency_max_error_THz": 0.26131937125177224,
+        "overlap_matched_frequency_RMSE_THz": 0.10824469372857982,
+        "mean_matched_mode_squared_overlap": 0.6407226772799516,
+        "mean_degenerate_subspace_squared_overlap": 0.7790842393430921,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -1.8133410733294626e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03953932205821004,
+        "absolute_force_RMSE_eV_per_A": 0.055467378840814006,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.022568327455103947
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.09331258949347558,
+        "minimum_frequency_THz": -5.0289891361086927e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13505868650498645,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00023600665277800914,
+          "RMS_frequency_difference_THz": 7.59369068675121e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0009437877915237092,
+          "RMS_frequency_difference_THz": 0.00030386239521004325,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.07465456138315019,
+          "RMS_frequency_difference_THz": 0.012823064443444948,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0053376989585055545,
+          "RMS_frequency_difference_THz": 0.0006387450477315978,
+          "passed": true
+        }
+      }
+    },
+    "capacity_seed43": {
+      "run": {
+        "variant": "capacity",
+        "seed": 43,
+        "learning_rate": 0.0001,
+        "output": "results/bounded_training_20261116/capacity_lr1e-04_seed43",
+        "best_epoch": 6,
+        "retained_initialization": false,
+        "score": 0.050150298885395656,
+        "best_checkpoint_sha256": "7965110c8d8f34606bf7938f6c2667f9d6ff98ffec82606af7be36f90b724f7f"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.0723065418947954,
+        "sorted_frequency_RMSE_THz": 0.08404446764219918,
+        "sorted_frequency_max_error_THz": 0.2665085118705157,
+        "overlap_matched_frequency_RMSE_THz": 0.09290020180727153,
+        "mean_matched_mode_squared_overlap": 0.6294415374286435,
+        "mean_degenerate_subspace_squared_overlap": 0.7905476087190434,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -4.721216019073651e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.07594241036086592,
+        "sorted_frequency_RMSE_THz": 0.09028168325993223,
+        "sorted_frequency_max_error_THz": 0.3179261604589371,
+        "overlap_matched_frequency_RMSE_THz": 0.09906502087038327,
+        "mean_matched_mode_squared_overlap": 0.6620269694276942,
+        "mean_degenerate_subspace_squared_overlap": 0.791610458601356,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -4.518063368237631e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03553824511299748,
+        "absolute_force_RMSE_eV_per_A": 0.05089671548722249,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.023262507234453778
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.08384293515577142,
+        "minimum_frequency_THz": -5.2096472381334667e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.12993243971782212,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00021966795870165257,
+          "RMS_frequency_difference_THz": 7.020664810937178e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.000877461899812193,
+          "RMS_frequency_difference_THz": 0.0002807869540430553,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.05630094217583381,
+          "RMS_frequency_difference_THz": 0.012495365362632746,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.0052045981765072025,
+          "RMS_frequency_difference_THz": 0.0006523831179889327,
+          "passed": true
+        }
+      }
+    },
+    "chgnet_efsm_seed17": {
+      "run": {
+        "variant": "chgnet_efsm",
+        "seed": 17,
+        "learning_rate": 1e-05,
+        "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed17",
+        "best_epoch": 0,
+        "retained_initialization": true,
+        "score": 0.06292814066656581,
+        "best_checkpoint_sha256": "b2efc760133846aac8ada1432104fa6bdeac3f64a8ae1d397e07dda8e0609482"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.2641571015748262,
+        "sorted_frequency_RMSE_THz": 0.2739428241477809,
+        "sorted_frequency_max_error_THz": 0.5996545289133661,
+        "overlap_matched_frequency_RMSE_THz": 0.33056828819726547,
+        "mean_matched_mode_squared_overlap": 0.45677776597601505,
+        "mean_degenerate_subspace_squared_overlap": 0.5860964594272422,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.1501305534976329,
+        "model_modes_below_minus_0p1_THz": 6,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9984375
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.269020531042274,
+        "sorted_frequency_RMSE_THz": 0.28082251488003945,
+        "sorted_frequency_max_error_THz": 0.6538344704516579,
+        "overlap_matched_frequency_RMSE_THz": 0.33686157136168837,
+        "mean_matched_mode_squared_overlap": 0.475312902745969,
+        "mean_degenerate_subspace_squared_overlap": 0.592095193647836,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.338804528236605,
+        "model_modes_below_minus_0p1_THz": 62,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9838541666666667
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03769444199200175,
+        "absolute_force_RMSE_eV_per_A": 0.05390223029252042,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.051057003972163416
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.27206407470088684,
+        "minimum_frequency_THz": -0.06869529392946257,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13528232276439667,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.029876091535068202,
+          "RMS_frequency_difference_THz": 0.00317801851542688,
+          "passed": false
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.045409130639669115,
+          "RMS_frequency_difference_THz": 0.013778974149937102,
+          "passed": false
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.16778069000739146,
+          "RMS_frequency_difference_THz": 0.015033843629574417,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.01554619698560955,
+          "RMS_frequency_difference_THz": 0.0022856493350437773,
+          "passed": true
+        }
+      }
+    },
+    "chgnet_efsm_seed29": {
+      "run": {
+        "variant": "chgnet_efsm",
+        "seed": 29,
+        "learning_rate": 1e-05,
+        "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+        "best_epoch": 0,
+        "retained_initialization": true,
+        "score": 0.06292806810313296,
+        "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.264156149190675,
+        "sorted_frequency_RMSE_THz": 0.2739418565671398,
+        "sorted_frequency_max_error_THz": 0.5996817858683214,
+        "overlap_matched_frequency_RMSE_THz": 0.3312220977380638,
+        "mean_matched_mode_squared_overlap": 0.4569493471853844,
+        "mean_degenerate_subspace_squared_overlap": 0.5859727689084643,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.15003200381646967,
+        "model_modes_below_minus_0p1_THz": 6,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9984375
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.26902007296012215,
+        "sorted_frequency_RMSE_THz": 0.2808226788717834,
+        "sorted_frequency_max_error_THz": 0.6537831434265977,
+        "overlap_matched_frequency_RMSE_THz": 0.3368614727508475,
+        "mean_matched_mode_squared_overlap": 0.4752358024274026,
+        "mean_degenerate_subspace_squared_overlap": 0.5921025661289455,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.33875320123501546,
+        "model_modes_below_minus_0p1_THz": 62,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9838541666666667
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03769444193823972,
+        "absolute_force_RMSE_eV_per_A": 0.05390223178372339,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.051057192014099494
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.2720615529053739,
+        "minimum_frequency_THz": -0.06752221258186959,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13528235256671906,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.029215092523988403,
+          "RMS_frequency_difference_THz": 0.0031758226699370837,
+          "passed": false
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.04541614276732586,
+          "RMS_frequency_difference_THz": 0.013778301037930653,
+          "passed": false
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.1678783004211098,
+          "RMS_frequency_difference_THz": 0.015039521234633431,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.015434121882643037,
+          "RMS_frequency_difference_THz": 0.0022839920878962466,
+          "passed": true
+        }
+      }
+    },
+    "chgnet_efsm_seed43": {
+      "run": {
+        "variant": "chgnet_efsm",
+        "seed": 43,
+        "learning_rate": 1e-05,
+        "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed43",
+        "best_epoch": 0,
+        "retained_initialization": true,
+        "score": 0.0629281446721495,
+        "best_checkpoint_sha256": "06412fecfe2cce74f0799c74d08645fa553c4a29be2aba0c94202a17876172d8"
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.26415686589163,
+        "sorted_frequency_RMSE_THz": 0.273942767382061,
+        "sorted_frequency_max_error_THz": 0.5996724642140232,
+        "overlap_matched_frequency_RMSE_THz": 0.33103014334314945,
+        "mean_matched_mode_squared_overlap": 0.45779744898456426,
+        "mean_degenerate_subspace_squared_overlap": 0.5867902612654063,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.1499916159600593,
+        "model_modes_below_minus_0p1_THz": 6,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9984375
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.26902071219361817,
+        "sorted_frequency_RMSE_THz": 0.2808230649696803,
+        "sorted_frequency_max_error_THz": 0.6538318983900997,
+        "overlap_matched_frequency_RMSE_THz": 0.33686179928733795,
+        "mean_matched_mode_squared_overlap": 0.4750725144239604,
+        "mean_degenerate_subspace_squared_overlap": 0.5920856627912101,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.33880195620267406,
+        "model_modes_below_minus_0p1_THz": 62,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9838541666666667
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.03769444217481552,
+        "absolute_force_RMSE_eV_per_A": 0.05390223195612886,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.051057249196385324
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.27205938740258034,
+        "minimum_frequency_THz": -0.06753704050659975,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13528238236904144,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.03342869020589806,
+          "RMS_frequency_difference_THz": 0.003201101167574617,
+          "passed": false
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.04543265353692982,
+          "RMS_frequency_difference_THz": 0.013779752559037288,
+          "passed": false
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.16764969949532282,
+          "RMS_frequency_difference_THz": 0.015036732079375547,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.015536513139815078,
+          "RMS_frequency_difference_THz": 0.0022850052102421432,
+          "passed": true
+        }
+      }
+    },
+    "frozen_mace": {
+      "run": {
+        "variant": "frozen_mace",
+        "seed": null
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.0540257487165265,
+        "sorted_frequency_RMSE_THz": 0.06958709530472439,
+        "sorted_frequency_max_error_THz": 0.27822835817454844,
+        "overlap_matched_frequency_RMSE_THz": 0.07563678522696402,
+        "mean_matched_mode_squared_overlap": 0.6640052810510156,
+        "mean_degenerate_subspace_squared_overlap": 0.8312027445326142,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -2.9631034649341724e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.056867307461967505,
+        "sorted_frequency_RMSE_THz": 0.07667527780019391,
+        "sorted_frequency_max_error_THz": 0.349039419000222,
+        "overlap_matched_frequency_RMSE_THz": 0.08322658105086704,
+        "mean_matched_mode_squared_overlap": 0.7012835931760895,
+        "mean_degenerate_subspace_squared_overlap": 0.8373451286286044,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": 1.2078807660262012e-08,
+        "model_modes_below_minus_0p1_THz": 0,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 1.0
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.04918463599973395,
+        "absolute_force_RMSE_eV_per_A": 0.06936042634619884,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.0181957093174316
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.06901385909524707,
+        "minimum_frequency_THz": -4.2009225862212014e-08,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.1657683345880414,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.00017818945239267414,
+          "RMS_frequency_difference_THz": 6.305820862726544e-05,
+          "passed": true
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.0007125161669241376,
+          "RMS_frequency_difference_THz": 0.0002522114377858227,
+          "passed": true
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.062136860805706684,
+          "RMS_frequency_difference_THz": 0.01272365749803983,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.005382555538307798,
+          "RMS_frequency_difference_THz": 0.000695880012535186,
+          "passed": true
+        }
+      }
+    },
+    "frozen_chgnet": {
+      "run": {
+        "variant": "frozen_chgnet",
+        "seed": null
+      },
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": 0.2641581809579593,
+        "sorted_frequency_RMSE_THz": 0.27394512933121684,
+        "sorted_frequency_max_error_THz": 0.5996897266515302,
+        "overlap_matched_frequency_RMSE_THz": 0.3315422964169263,
+        "mean_matched_mode_squared_overlap": 0.4567322610338605,
+        "mean_degenerate_subspace_squared_overlap": 0.5862839596405922,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.1502475439773458,
+        "model_modes_below_minus_0p1_THz": 6,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9984375
+      },
+      "shared_dft_nac": {
+        "sorted_frequency_MAE_THz": 0.2690204757112652,
+        "sorted_frequency_RMSE_THz": 0.2808232755998415,
+        "sorted_frequency_max_error_THz": 0.6538919115134763,
+        "overlap_matched_frequency_RMSE_THz": 0.3368615161443811,
+        "mean_matched_mode_squared_overlap": 0.47538372422081665,
+        "mean_degenerate_subspace_squared_overlap": 0.5920949174305915,
+        "dft_degeneracy_gap_THz": 0.05,
+        "model_minimum_frequency_THz": -0.3388619693248707,
+        "model_modes_below_minus_0p1_THz": 62,
+        "reference_modes_below_minus_0p1_THz": 0,
+        "imaginary_mode_agreement_fraction": 0.9838541666666667
+      },
+      "source_forces": {
+        "displacements": 25,
+        "absolute_force_MAE_eV_per_A": 0.0376944400332953,
+        "absolute_force_RMSE_eV_per_A": 0.053902230361383266,
+        "central_source_pairs": 10,
+        "paired_force_derivative_RMSE_eV_per_A2": 0.05105704749477186
+      },
+      "largest_supercell": {
+        "sorted_frequency_RMSE_vs_reference_THz": 0.27206527298396094,
+        "minimum_frequency_THz": -0.06821024219811908,
+        "modes_below_minus_0p1_THz": 0
+      },
+      "source_geometry_max_residual_force_eV_per_A": 0.13528233766555786,
+      "convergence": {
+        "sc231_d010__sc231_d005": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.03295847179080151,
+          "RMS_frequency_difference_THz": 0.003196562970037307,
+          "passed": false
+        },
+        "sc231_d010__sc231_d020": {
+          "kind": "displacement",
+          "max_frequency_difference_THz": 0.045481779651996665,
+          "RMS_frequency_difference_THz": 0.013786531873782813,
+          "passed": false
+        },
+        "sc231_d010__sc242_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.1681159061216197,
+          "RMS_frequency_difference_THz": 0.015052296231872972,
+          "passed": false
+        },
+        "sc242_d010__sc352_d010": {
+          "kind": "supercell",
+          "max_frequency_difference_THz": 0.015438435585369725,
+          "RMS_frequency_difference_THz": 0.002281930038893482,
+          "passed": true
+        }
+      }
+    }
+  },
+  "seed_aggregates": {
+    "frozen_mace": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.0540257487165265,
+          "sample_std": null,
+          "n": 1
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.06958709530472439,
+          "sample_std": null,
+          "n": 1
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.27822835817454844,
+          "sample_std": null,
+          "n": 1
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.07563678522696402,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6640052810510156,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.8312027445326142,
+          "sample_std": null,
+          "n": 1
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05,
+          "sample_std": null,
+          "n": 1
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -2.9631034649341724e-08,
+          "sample_std": null,
+          "n": 1
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": null,
+          "n": 1
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": null,
+          "n": 1
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.06901385909524707,
+        "sample_std": null,
+        "n": 1
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.1657683345880414,
+        "sample_std": null,
+        "n": 1
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.06900335360382273,
+        "sample_std": null,
+        "n": 1
+      }
+    },
+    "efs": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.07101882728806204,
+          "sample_std": 0.010335218218295316,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.08385603651198427,
+          "sample_std": 0.009751551567149831,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.2666922257862987,
+          "sample_std": 0.0061626847352574685,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.09296754228476345,
+          "sample_std": 0.009183115450885881,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6260666175822851,
+          "sample_std": 0.008084150595658292,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.7869258212326081,
+          "sample_std": 0.008729157761376583,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": 3.130195406948611e-09,
+          "sample_std": 2.078068023540569e-08,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.08345550266174225,
+        "sample_std": 0.009472852201139685,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13615646438520437,
+        "sample_std": 0.005536681574784496,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.08351181783222983,
+        "sample_std": 0.009477189880158766,
+        "n": 3
+      }
+    },
+    "magnetic": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.07088858063031563,
+          "sample_std": 0.010381145331666123,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.08375226520902429,
+          "sample_std": 0.009817478742872606,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.26673908772304616,
+          "sample_std": 0.006303493417279556,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.09274234126988035,
+          "sample_std": 0.009477140919705957,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6259487665954447,
+          "sample_std": 0.008926196444389124,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.7871136423487622,
+          "sample_std": 0.008412886969398395,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -2.5350526380446818e-08,
+          "sample_std": 3.6669444232852198e-09,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.08335133622992356,
+        "sample_std": 0.009539244285953666,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13630538678600457,
+        "sample_std": 0.005582525277986632,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.08340746871981608,
+        "sample_std": 0.00954363628342759,
+        "n": 3
+      }
+    },
+    "auxiliary": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.07909792676664312,
+          "sample_std": 0.004458911745102886,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.09001443678493848,
+          "sample_std": 0.004452738094211553,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.26083962012795076,
+          "sample_std": 0.004518741761370115,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.09756999053368749,
+          "sample_std": 0.004143861802594832,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6280066072474949,
+          "sample_std": 0.0012949835739368522,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.7888354519486529,
+          "sample_std": 0.001769423584688589,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -2.7253252398217664e-08,
+          "sample_std": 1.9974704882146556e-08,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.08951666089320781,
+        "sample_std": 0.004312420306055893,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13201127927981574,
+        "sample_std": 0.004590992691115544,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.08957751615001243,
+        "sample_std": 0.004312073667850303,
+        "n": 3
+      }
+    },
+    "fusion": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.07875062047416272,
+          "sample_std": 0.004505522942274145,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.08971629351640419,
+          "sample_std": 0.004501921460670321,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.2604804304433583,
+          "sample_std": 0.004187578241035711,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.09742068115480261,
+          "sample_std": 0.004189420240895525,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6270585310072657,
+          "sample_std": 0.001514390192628633,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.7890827948646896,
+          "sample_std": 0.0022332723433874783,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": 6.684416323834836e-09,
+          "sample_std": 2.8588035825243953e-08,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.08921796697881279,
+        "sample_std": 0.004362587989118223,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13221476269965318,
+        "sample_std": 0.004705518408390478,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.08927854543330727,
+        "sample_std": 0.004362319707561169,
+        "n": 3
+      }
+    },
+    "capacity": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.07794227383330284,
+          "sample_std": 0.0049947510315884866,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.08981202089704139,
+          "sample_std": 0.005176355100431819,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.2719959470863265,
+          "sample_std": 0.00695593159673261,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.0978968882332419,
+          "sample_std": 0.004661355475838004,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.6235783369399024,
+          "sample_std": 0.0060768214447980305,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.7847620618175007,
+          "sample_std": 0.0055786972530151,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -1.4246552598334177e-08,
+          "sample_std": 3.5462139994854866e-08,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 1.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.0893188501079261,
+        "sample_std": 0.0049057335462274025,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13501544044924066,
+        "sample_std": 0.005061516267281222,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.08937910054143157,
+        "sample_std": 0.004905488327129616,
+        "n": 3
+      }
+    },
+    "chgnet_efsm": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.2641567055523771,
+          "sample_std": 4.960245960593457e-07,
+          "n": 3
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.2739424826989939,
+          "sample_std": 5.429884075779538e-07,
+          "n": 3
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.5996695929985703,
+          "sample_std": 1.3853458304406259e-05,
+          "n": 3
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.3309401764261596,
+          "sample_std": 0.0003360613984441471,
+          "n": 3
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.4571748540486546,
+          "sample_std": 0.0005459655378478205,
+          "n": 3
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.5862864965337042,
+          "sample_std": 0.0004406347861767503,
+          "n": 3
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05000000000000001,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -0.1500513910913873,
+          "sample_std": 7.146894191397234e-05,
+          "n": 3
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 6.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 0.9984375,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.2720616716696137,
+        "sample_std": 2.3459049558757e-06,
+        "n": 3
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13528235256671906,
+        "sample_std": 2.9802322387695312e-08,
+        "n": 3
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.2739325883323641,
+        "sample_std": 3.354703975999121e-06,
+        "n": 3
+      }
+    },
+    "frozen_chgnet": {
+      "matched_supercell": {
+        "sorted_frequency_MAE_THz": {
+          "mean": 0.2641581809579593,
+          "sample_std": null,
+          "n": 1
+        },
+        "sorted_frequency_RMSE_THz": {
+          "mean": 0.27394512933121684,
+          "sample_std": null,
+          "n": 1
+        },
+        "sorted_frequency_max_error_THz": {
+          "mean": 0.5996897266515302,
+          "sample_std": null,
+          "n": 1
+        },
+        "overlap_matched_frequency_RMSE_THz": {
+          "mean": 0.3315422964169263,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_matched_mode_squared_overlap": {
+          "mean": 0.4567322610338605,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_degenerate_subspace_squared_overlap": {
+          "mean": 0.5862839596405922,
+          "sample_std": null,
+          "n": 1
+        },
+        "dft_degeneracy_gap_THz": {
+          "mean": 0.05,
+          "sample_std": null,
+          "n": 1
+        },
+        "model_minimum_frequency_THz": {
+          "mean": -0.1502475439773458,
+          "sample_std": null,
+          "n": 1
+        },
+        "model_modes_below_minus_0p1_THz": {
+          "mean": 6.0,
+          "sample_std": null,
+          "n": 1
+        },
+        "reference_modes_below_minus_0p1_THz": {
+          "mean": 0.0,
+          "sample_std": null,
+          "n": 1
+        },
+        "imaginary_mode_agreement_fraction": {
+          "mean": 0.9984375,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "largest_supercell_RMSE_THz": {
+        "mean": 0.27206527298396094,
+        "sample_std": null,
+        "n": 1
+      },
+      "residual_force_eV_per_A": {
+        "mean": 0.13528233766555786,
+        "sample_std": null,
+        "n": 1
+      },
+      "refined600_RMSE_THz": {
+        "mean": 0.2739395850651418,
+        "sample_std": null,
+        "n": 1
+      }
+    }
+  },
+  "convergence": {
+    "sc231_d010__sc231_d005": {
+      "passed": 16,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.03342869020589806,
+      "max_RMS_frequency_difference_THz": 0.003201101167574617
+    },
+    "sc231_d010__sc231_d020": {
+      "passed": 16,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.045481779651996665,
+      "max_RMS_frequency_difference_THz": 0.013786531873782813
+    },
+    "sc231_d010__sc242_d010": {
+      "passed": 0,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.1681159061216197,
+      "max_RMS_frequency_difference_THz": 0.015052296231872972
+    },
+    "sc242_d010__sc352_d010": {
+      "passed": 20,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.01554619698560955,
+      "max_RMS_frequency_difference_THz": 0.0022856493350437773
+    }
+  },
+  "refinement": {
+    "models": 20,
+    "cases": 40,
+    "results": {
+      "efs_seed17": {
+        "run": {
+          "variant": "efs",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/efs_lr1e-04_seed17",
+          "best_epoch": 3,
+          "retained_initialization": false,
+          "score": 0.05731203183108166,
+          "best_checkpoint_sha256": "358b31c38e3498d03347bdd3f36870b6b410b262a3b011a2d997c49ab406bec8"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00020841504268109823,
+            "RMS_frequency_difference_THz": 6.814503924337364e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.068993986295711e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.0739356343827013
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.210672362121471e-05,
+            "RMS_frequency_difference_THz": 1.7036841887135144e-05,
+            "passed": true,
+            "minimum_frequency_THz": -7.232823898484366e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.07394566692299875
+          }
+        }
+      },
+      "efs_seed29": {
+        "run": {
+          "variant": "efs",
+          "seed": 29,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/efs_lr1e-04_seed29",
+          "best_epoch": 19,
+          "retained_initialization": false,
+          "score": 0.05644214900564936,
+          "best_checkpoint_sha256": "33fde00bf4131c3e00b80b68371cc5e14720890d11990ad5d8ba0fa11a85fa65"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00023496474060702432,
+            "RMS_frequency_difference_THz": 7.655608814238123e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.0855702763693134e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09288572151661188
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.8744551696188196e-05,
+            "RMS_frequency_difference_THz": 1.9139668074933205e-05,
+            "passed": true,
+            "minimum_frequency_THz": 8.28200982436764e-09,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09289746817607279
+          }
+        }
+      },
+      "efs_seed43": {
+        "run": {
+          "variant": "efs",
+          "seed": 43,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/efs_lr1e-04_seed43",
+          "best_epoch": 6,
+          "retained_initialization": false,
+          "score": 0.05071731323747061,
+          "best_checkpoint_sha256": "ade063a9aa96964265d4f9e8ea02a7f8f22efa192cd5fe64aeba8ae3d64ea631"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00021966659058492155,
+            "RMS_frequency_difference_THz": 7.054233682267616e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.754173230836703e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08368029324916089
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.49353776257977e-05,
+            "RMS_frequency_difference_THz": 1.7636210365531518e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.706055796757286e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08369231839761791
+          }
+        }
+      },
+      "magnetic_seed17": {
+        "run": {
+          "variant": "magnetic",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed17",
+          "best_epoch": 3,
+          "retained_initialization": false,
+          "score": 0.05715106080740871,
+          "best_checkpoint_sha256": "706aaf4edf75008a7724824b6f0d1c73177a7f018403a71152458b1b2074e8a4"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00020844601294345289,
+            "RMS_frequency_difference_THz": 6.813076293545444e-05,
+            "passed": true,
+            "minimum_frequency_THz": -2.3886182733845805e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.07378488983311304
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.211447178576911e-05,
+            "RMS_frequency_difference_THz": 1.7033270941626327e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.584577950860943e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.07379486960002647
+          }
+        }
+      },
+      "magnetic_seed29": {
+        "run": {
+          "variant": "magnetic",
+          "seed": 29,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed29",
+          "best_epoch": 19,
+          "retained_initialization": false,
+          "score": 0.056494991682589556,
+          "best_checkpoint_sha256": "ae019d342a26577c477bf64176a56a4ab4825b21eff0414b63c17afd390935fe"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00023511925404839928,
+            "RMS_frequency_difference_THz": 7.657203674281631e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.180002936131316e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09286889338787636
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.878319541863242e-05,
+            "RMS_frequency_difference_THz": 1.9143649777270167e-05,
+            "passed": true,
+            "minimum_frequency_THz": -5.125192142639353e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09288061380233327
+          }
+        }
+      },
+      "magnetic_seed43": {
+        "run": {
+          "variant": "magnetic",
+          "seed": 43,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/magnetic_lr1e-04_seed43",
+          "best_epoch": 6,
+          "retained_initialization": false,
+          "score": 0.05064334891671475,
+          "best_checkpoint_sha256": "6262eabda968721434406f4897d931ef88cd18f582569c685a3eee2f8ab95eb5"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00021964017662368107,
+            "RMS_frequency_difference_THz": 7.053967582192475e-05,
+            "passed": true,
+            "minimum_frequency_THz": -6.108198834556438e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08353492812640521
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.492885420266269e-05,
+            "RMS_frequency_difference_THz": 1.7635542315229006e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.480468696965149e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.0835469227570885
+          }
+        }
+      },
+      "auxiliary_seed17": {
+        "run": {
+          "variant": "auxiliary",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed17",
+          "best_epoch": 9,
+          "retained_initialization": false,
+          "score": 0.05038926606009407,
+          "best_checkpoint_sha256": "bfdab6abbaae839c58fba11029965663dde1795474569a76325733fe8f49cd57"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00023713471988084933,
+            "RMS_frequency_difference_THz": 7.300336398951342e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.113123921104035e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08815960150761593
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.930313433322176e-05,
+            "RMS_frequency_difference_THz": 1.8250390815470338e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.768843010965749e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08817203963324043
+          }
+        }
+      },
+      "auxiliary_seed29": {
+        "run": {
+          "variant": "auxiliary",
+          "seed": 29,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed29",
+          "best_epoch": 20,
+          "retained_initialization": false,
+          "score": 0.04947164900567389,
+          "best_checkpoint_sha256": "5bad167d1a97b708ea3cd43292b3974ee0f5a4e24fc317a30c389380f4cfc06f"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00024261164540839708,
+            "RMS_frequency_difference_THz": 7.535198430982128e-05,
+            "passed": true,
+            "minimum_frequency_THz": 4.099606035862939e-09,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09440493549947251
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 6.065751380734952e-05,
+            "RMS_frequency_difference_THz": 1.883857047772603e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.3758892580314994e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09441697486518177
+          }
+        }
+      },
+      "auxiliary_seed43": {
+        "run": {
+          "variant": "auxiliary",
+          "seed": 43,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/auxiliary_lr1e-04_seed43",
+          "best_epoch": 9,
+          "retained_initialization": false,
+          "score": 0.05050311644761801,
+          "best_checkpoint_sha256": "8a2aa9a6fda6b7c54bcaa93ad274b3d580331797a7c92ee1af8419fa635c01ac"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.0002297898299510326,
+            "RMS_frequency_difference_THz": 7.255292547347706e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.4205760579398894e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08613148490743526
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.7469790377684404e-05,
+            "RMS_frequency_difference_THz": 1.8138909797861714e-05,
+            "passed": true,
+            "minimum_frequency_THz": -2.8930320950515304e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08614353395161509
+          }
+        }
+      },
+      "fusion_seed17": {
+        "run": {
+          "variant": "fusion",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/fusion_lr1e-04_seed17",
+          "best_epoch": 9,
+          "retained_initialization": false,
+          "score": 0.050351507981048774,
+          "best_checkpoint_sha256": "63918752ac040f556dc897d50dc4390cce8212bd4492aca224dad57c84fdfd42"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.0002368625986659545,
+            "RMS_frequency_difference_THz": 7.300866590517806e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.5547281147544204e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08783492062139225
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.923551882802691e-05,
+            "RMS_frequency_difference_THz": 1.8252897657228223e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.9687706135557416e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08784729198857727
+          }
+        }
+      },
+      "fusion_seed29": {
+        "run": {
+          "variant": "fusion",
+          "seed": 29,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/fusion_lr1e-04_seed29",
+          "best_epoch": 20,
+          "retained_initialization": false,
+          "score": 0.04952520246730106,
+          "best_checkpoint_sha256": "ef97d516b923f41640c11edc4890952dfa8ae19c9b058335f0c108bf13b249b4"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00024261383667822933,
+            "RMS_frequency_difference_THz": 7.534250048413158e-05,
+            "passed": true,
+            "minimum_frequency_THz": -2.6650677203531983e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09416468923109472
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 6.065807534794132e-05,
+            "RMS_frequency_difference_THz": 1.883651475008049e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.9700166408442306e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09417669154160317
+          }
+        }
+      },
+      "fusion_seed43": {
+        "run": {
+          "variant": "fusion",
+          "seed": 43,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/fusion_lr1e-04_seed43",
+          "best_epoch": 9,
+          "retained_initialization": false,
+          "score": 0.05059521611597676,
+          "best_checkpoint_sha256": "e3a77b9592797b7121b185cedc95c8b13ee1a69b6b3d3443f58830ec818d72a7"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00022970163238444918,
+            "RMS_frequency_difference_THz": 7.254264810391157e-05,
+            "passed": true,
+            "minimum_frequency_THz": -2.6637992168663534e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08579966609244712
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.742887038295841e-05,
+            "RMS_frequency_difference_THz": 1.813633520305022e-05,
+            "passed": true,
+            "minimum_frequency_THz": -4.337772084506236e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08581165276974133
+          }
+        }
+      },
+      "capacity_seed17": {
+        "run": {
+          "variant": "capacity",
+          "seed": 17,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/capacity_lr1e-04_seed17",
+          "best_epoch": 11,
+          "retained_initialization": false,
+          "score": 0.05612790242429961,
+          "best_checkpoint_sha256": "78da22c9ad7e78cb5bce59fa20e94dbd5c1fac82f9f0d32565354389a18c3924"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00022576797086748535,
+            "RMS_frequency_difference_THz": 7.279766099750922e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.769815958523936e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09085032047632524
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.644530492143751e-05,
+            "RMS_frequency_difference_THz": 1.82000124346165e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.502637371026104e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09086264987256848
+          }
+        }
+      },
+      "capacity_seed29": {
+        "run": {
+          "variant": "capacity",
+          "seed": 29,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/capacity_lr1e-04_seed29",
+          "best_epoch": 19,
+          "retained_initialization": false,
+          "score": 0.05440838130523544,
+          "best_checkpoint_sha256": "c4e255563358cbbfbc0be0b9d248be3ac89ab2a3b6876ee1382148950bf0bc5e"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00023600715500582403,
+            "RMS_frequency_difference_THz": 7.600048885914918e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.1375325954615204e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.09335977524608581
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.900551070925353e-05,
+            "RMS_frequency_difference_THz": 1.9010954993622264e-05,
+            "passed": true,
+            "minimum_frequency_THz": -3.571166047871913e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.0933715762668086
+          }
+        }
+      },
+      "capacity_seed43": {
+        "run": {
+          "variant": "capacity",
+          "seed": 43,
+          "learning_rate": 0.0001,
+          "output": "results/bounded_training_20261116/capacity_lr1e-04_seed43",
+          "best_epoch": 6,
+          "retained_initialization": false,
+          "score": 0.050150298885395656,
+          "best_checkpoint_sha256": "7965110c8d8f34606bf7938f6c2667f9d6ff98ffec82606af7be36f90b724f7f"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00021966587945221328,
+            "RMS_frequency_difference_THz": 7.027859891509419e-05,
+            "passed": true,
+            "minimum_frequency_THz": 1.7036228194188157e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08389104312740915
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 5.4935270810574366e-05,
+            "RMS_frequency_difference_THz": 1.7570283421261232e-05,
+            "passed": true,
+            "minimum_frequency_THz": 2.0243126802332228e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.08390307548491766
+          }
+        }
+      },
+      "chgnet_efsm_seed17": {
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 17,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed17",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292814066656581,
+          "best_checkpoint_sha256": "b2efc760133846aac8ada1432104fa6bdeac3f64a8ae1d397e07dda8e0609482"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.017432601559640284,
+            "RMS_frequency_difference_THz": 0.003117488497626609,
+            "passed": true,
+            "minimum_frequency_THz": -0.0807696056790592,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.27351275020063187
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 0.003700245504538263,
+            "RMS_frequency_difference_THz": 0.0007828543183484154,
+            "passed": true,
+            "minimum_frequency_THz": -0.08240955959756997,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.27393598723575724
+          }
+        }
+      },
+      "chgnet_efsm_seed29": {
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 29,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed29",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.06292806810313296,
+          "best_checkpoint_sha256": "4ad9827a7a4c63f3fef81032ccd2a2484264bdde0c1bca6007357e010170c204"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.016698887846195762,
+            "RMS_frequency_difference_THz": 0.003114069030095344,
+            "passed": true,
+            "minimum_frequency_THz": -0.0796055136787917,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.2735138341184885
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 0.005260142703274601,
+            "RMS_frequency_difference_THz": 0.0007883480602556948,
+            "passed": true,
+            "minimum_frequency_THz": -0.08239457305547174,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.2739292796477572
+          }
+        }
+      },
+      "chgnet_efsm_seed43": {
+        "run": {
+          "variant": "chgnet_efsm",
+          "seed": 43,
+          "learning_rate": 1e-05,
+          "output": "results/bounded_training_20261116/chgnet_efsm_lr1e-05_seed43",
+          "best_epoch": 0,
+          "retained_initialization": true,
+          "score": 0.0629281446721495,
+          "best_checkpoint_sha256": "06412fecfe2cce74f0799c74d08645fa553c4a29be2aba0c94202a17876172d8"
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.021290964820111294,
+            "RMS_frequency_difference_THz": 0.003150940108232307,
+            "passed": false,
+            "minimum_frequency_THz": -0.08191940112508522,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.27352364195736045
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 0.0037457048514238714,
+            "RMS_frequency_difference_THz": 0.0007765492762307276,
+            "passed": true,
+            "minimum_frequency_THz": -0.08480042370420857,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.2739324981135779
+          }
+        }
+      },
+      "frozen_mace": {
+        "run": {
+          "variant": "frozen_mace",
+          "seed": null
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.00017818573497829782,
+            "RMS_frequency_difference_THz": 6.320624655820687e-05,
+            "passed": true,
+            "minimum_frequency_THz": -2.9934287130424423e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.06900544786063867
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 4.455021085014721e-05,
+            "RMS_frequency_difference_THz": 1.5801907944835557e-05,
+            "passed": true,
+            "minimum_frequency_THz": -1.608409765614548e-08,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.06900335360382273
+          }
+        }
+      },
+      "frozen_chgnet": {
+        "run": {
+          "variant": "frozen_chgnet",
+          "seed": null
+        },
+        "comparisons": {
+          "sc352_d010__sc352_d005": {
+            "max_frequency_difference_THz": 0.01863158654692721,
+            "RMS_frequency_difference_THz": 0.0031223974289435095,
+            "passed": true,
+            "minimum_frequency_THz": -0.08208408812192759,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.2735171610477315
+          },
+          "sc352_d005__sc352_d0025": {
+            "max_frequency_difference_THz": 0.004044642807600737,
+            "RMS_frequency_difference_THz": 0.0007949287657567564,
+            "passed": true,
+            "minimum_frequency_THz": -0.08316085793118139,
+            "modes_below_minus_0p1_THz": 0,
+            "sorted_frequency_RMSE_vs_published_DFT_THz": 0.2739395850651418
+          }
+        }
+      }
+    },
+    "scope": "Post-benchmark numerical convergence at 600 atoms; all locked models retained. No retuning and no replacement of parent benchmark results."
+  },
+  "refinement_checks": {
+    "sc352_d010__sc352_d005": {
+      "passed": 19,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.021290964820111294,
+      "max_RMS_frequency_difference_THz": 0.003150940108232307
+    },
+    "sc352_d005__sc352_d0025": {
+      "passed": 20,
+      "cases": 20,
+      "max_frequency_difference_THz": 0.005260142703274601,
+      "max_RMS_frequency_difference_THz": 0.0007949287657567564
+    }
+  },
+  "source_sha256": {
+    "results/external_phonon_cspbi3_20261116/completed.json": "144f9dcb7f180f4dc9022a0743d8db83d8d36b6595237f618d4b03ada594fa48",
+    "results/external_phonon_cspbi3_20261116/protocol.json": "bdc52f4f0f6ce44780936f108502c73f0f9cdff924306e2a1f6561c8a6423996",
+    "data/external/mdr_89f94646_cspbi3_phonon/prepared/manifest.json": "ee43bfbc52e5ca170da72fbe93c29cc241f767453708fc5a0a2795fd8b0bc7b4",
+    "results/phonon_displacement_refinement_20261116/completed.json": "9e038a30f48b09005de387dce3e259c410a2ba79e1759438972dc0ce0358913d"
+  },
+  "scope": "Fixed-geometry delta-CsPbI3 PBEsol reference comparison; no model geometry relaxation; all models have appreciable residual forces at the reference geometry",
+  "convergence_scope": "120-atom results match source supercell but fail model size convergence; 320-to-600 checks pass. DFT supercell convergence remains unverified.",
+  "interpretation": "Negative frequencies at unrelaxed geometries or unconverged settings cannot establish thermodynamic or equilibrium dynamical instability.",
+  "functional_scope": [
+    "PBEsol reference vs MPtrj-derived model training; not a same-functional accuracy claim",
+    "Initial structure mp-540839 overlaps the material ID in this study; global pretraining independence is not established",
+    "Raw SCF histories and reference supercell/functional convergence are not supplied here",
+    "This is the delta phase, not the black corner-sharing perovskite phase"
+  ],
+  "script_sha256": "6b87f53ad05f8dd68a5109b34ac5743f9802f3f77e6e5fcd23d94b112fb690f0"
+}

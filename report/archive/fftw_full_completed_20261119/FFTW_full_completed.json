@@ -1,0 +1,118 @@
+{
+  "at_utc": "2026-11-18T23:07:04.366665+00:00",
+  "cases": 11,
+  "decoded_cases": 11,
+  "comparisons": [
+    {
+      "system": "CsPbI3_black",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "CsPbI3_black",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 0.0,
+        "stress_tension_positive_GPa": 0.0,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": true
+    }
+  ],
+  "initializer_branch_checks": [
+    {
+      "system": "SrMnO3",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 1.9099388737231493e-10,
+        "forces_eV_per_A": 8.528888419297165e-09,
+        "stress_tension_positive_GPa": 2.224932443839478e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "energy_per_atom_eV": 1.9099388737231493e-11,
+      "passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 1.127773430198431e-10,
+        "forces_eV_per_A": 1.2386372752022207e-08,
+        "stress_tension_positive_GPa": 8.609414647864355e-08,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "energy_per_atom_eV": 1.127773430198431e-11,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "protocol_sha256": "cf4990bb4b9c709bf8d6ffe4b115a8ccff18473342063a8c0f1a52a39fca6d16",
+  "scope": "Eleven fresh SCFs: all three materials low/repeat/minimal I/O and two magnetic atomic+random controls. Same binaries, fixture structures, pseudopotentials, functional/U, k meshes, cutoff, mixing, 600-step magnetic budget, 1e-18 Ry magnetic SCF tolerance, 1e-7 E/F/S/moment I/O limits and original branch limits. Only per-process FFTW planning is fixed to ESTIMATE with every outer plan logged. Native failures remain recorded. This evaluates repeatability of the new runtime setting, not equality to native historical outputs, physical convergence, cross-hardware reproducibility or independent phonon accuracy. No automatic production dispatch."
+}

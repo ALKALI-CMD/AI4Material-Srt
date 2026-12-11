@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-19T03:49:02.547920+00:00",
+  "pages": 1,
+  "out_of_bounds_text": [],
+  "pdf_sha256": "89dc3f14c1c25f3f09ba6764d446e7e8e5e4a783b6a38f7e235e1e1c062636bf",
+  "renderer": "pdftoppm 120 dpi",
+  "visual_review": "Final PDF render inspected; readable plots, labels, timestamps and explanatory text; no clipping observed."
+}

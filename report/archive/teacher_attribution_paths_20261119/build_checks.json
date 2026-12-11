@@ -1,0 +1,26 @@
+{
+  "pages": 4,
+  "math_examples": 6,
+  "archive_sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+  "input_sha256": {
+    "figures/signed_paths_and_refinement.pdf": "47de0d72070f1ee6032b8c9782763181a35e613ad23971201bc05b2185b8791d",
+    "figures/signed_gap_full_matrix.pdf": "9d27e4fa6eb6e484eeefeb4ff36f9c40f281d76683649d221d33255694e0f53b",
+    "figures/gate_space_triangle.pdf": "be97049c29a3b750b20b0d3c188b49de420d6a92891eae93127bc91ab381772e",
+    "evidence/plotted_data.json": "f2ec69f1db282f53d3245358ace9e26b5746278812cddca4e97cd91b26bc36c6",
+    "evidence/\u9605\u8bfb\u8bf4\u660e.txt": "da2f612641efd7ea5516e7d6164aadee4b054d462fab78b68433d75c02c1aa98"
+  },
+  "pdf_sha256": "0216b06db347da9f48cf1285ec100229ed163137541c86cdf5a3891f3ae9d24a",
+  "builder_sha256": "36d4ad04074f08e3e7fecdc3a085dc6457814bb93b6a666a68824681db9496b5",
+  "visual_review_complete": true,
+  "wording_revision_changed_pages": [
+    1
+  ],
+  "visual_review": "All four pages inspected. After the wording correction, page 1 was inspected again; pages 2-4 are pixel-identical. No clipping, overlapping text, broken symbols or crowded axis ticks.",
+  "visual_review_at_utc": "2026-11-18T20:57:05.778503+00:00",
+  "reviewed_page_sha256": {
+    "page_1.png": "4d611c009fb6392b07e8215b1bf262aae9b9e08a9f672a3a08f1a016a304e9c6",
+    "page_2.png": "e8c8a92c6cfce5d858f73c234ffe2503d130e3b6c4df6647674795e944879ba0",
+    "page_3.png": "3e97e12eb6c6f7e7c0027d89689641a348d8b540659ecdd2edceef1f7925b6e3",
+    "page_4.png": "1abf934e845e528bc22a296a8d4eaad58e7ef8c9f9b61fcfccdd08bc93d9a01f"
+  }
+}

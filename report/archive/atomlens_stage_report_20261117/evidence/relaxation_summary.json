@@ -1,0 +1,4111 @@
+{
+  "attempts": 160,
+  "accepted": 160,
+  "models": {
+    "SrMnO3": {
+      "frozen_mace": {
+        "accepted": true,
+        "variant": "frozen_mace",
+        "seed": null,
+        "chosen_case": "SrMnO3__frozen_mace__rattled",
+        "volume_change_percent": 7.984687055718087,
+        "volume_per_atom_A3": 11.769406175969745,
+        "mean_rotation_magnitude_degrees": 7.212797488977922,
+        "mean_JT_amplitude_A": 0.06824106452039018,
+        "mean_BXB_angle_degrees": 168.88263289300667,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.019249145149194787,
+          0.03164820868004443,
+          -7.212695003420764
+        ],
+        "M_components_degrees": [
+          -0.00022230726496435963,
+          0.009835973640777956,
+          -0.0002353171822130351
+        ],
+        "force_max_eV_per_A": 0.0007498694848576068,
+        "stress_max_component_GPa": 0.0019330702156229044,
+        "final_symmetry": {
+          "0.001": {
+            "number": 9,
+            "international": "Cc"
+          },
+          "0.01": {
+            "number": 9,
+            "international": "Cc"
+          },
+          "0.05": {
+            "number": 9,
+            "international": "Cc"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.7607579476553994
+      },
+      "frozen_chgnet": {
+        "accepted": true,
+        "variant": "frozen_chgnet",
+        "seed": null,
+        "chosen_case": "SrMnO3__frozen_chgnet__published",
+        "volume_change_percent": 7.709690443814088,
+        "volume_per_atom_A3": 11.739433900170642,
+        "mean_rotation_magnitude_degrees": 6.8995325654312305,
+        "mean_JT_amplitude_A": 0.018264126302058793,
+        "mean_BXB_angle_degrees": 168.83220523382806,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -4.84317814142256,
+          8.365967546782038e-05,
+          -4.843331276015861
+        ],
+        "M_components_degrees": [
+          -9.180941539599363e-05,
+          0.8291732895570653,
+          -6.093489556169285e-05
+        ],
+        "force_max_eV_per_A": 0.000704868754837662,
+        "stress_max_component_GPa": 0.008402097970247269,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "efs_seed17": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 17,
+        "chosen_case": "SrMnO3__efs_seed17__rattled",
+        "volume_change_percent": 7.133555031817185,
+        "volume_per_atom_A3": 11.676640073925146,
+        "mean_rotation_magnitude_degrees": 8.462516387372922,
+        "mean_JT_amplitude_A": 0.11651174139539659,
+        "mean_BXB_angle_degrees": 168.15915883713998,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.0018361376395384633,
+          -0.01641984291523777,
+          -8.46249920672171
+        ],
+        "M_components_degrees": [
+          0.004103979169491877,
+          -0.0007576223226094109,
+          0.0009317908445649614
+        ],
+        "force_max_eV_per_A": 0.0009186059701986221,
+        "stress_max_component_GPa": 0.004980955386891312,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 103,
+            "international": "P4cc"
+          },
+          "0.05": {
+            "number": 103,
+            "international": "P4cc"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.10614853994184159
+      },
+      "efs_seed29": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 29,
+        "chosen_case": "SrMnO3__efs_seed29__rattled",
+        "volume_change_percent": 7.216766649510076,
+        "volume_per_atom_A3": 11.685709427681589,
+        "mean_rotation_magnitude_degrees": 8.557903303333333,
+        "mean_JT_amplitude_A": 0.10078744233581906,
+        "mean_BXB_angle_degrees": 167.30588668457753,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -8.55770768530254,
+          0.011713579207219509,
+          -0.0018856577574708497
+        ],
+        "M_components_degrees": [
+          -0.002080782253706781,
+          0.0462923128035942,
+          -0.012084129642172023
+        ],
+        "force_max_eV_per_A": 0.0009132669688639709,
+        "stress_max_component_GPa": 0.005427903653961094,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.05": {
+            "number": 36,
+            "international": "Cmc2_1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.026411263334580326
+      },
+      "efs_seed43": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 43,
+        "chosen_case": "SrMnO3__efs_seed43__rattled",
+        "volume_change_percent": 7.733376074344145,
+        "volume_per_atom_A3": 11.74201543106954,
+        "mean_rotation_magnitude_degrees": 8.939259857723515,
+        "mean_JT_amplitude_A": 0.15277939048654643,
+        "mean_BXB_angle_degrees": 166.77533301885813,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -0.0028337177955444423,
+          -0.011874202212147541,
+          -8.939248154252917
+        ],
+        "M_components_degrees": [
+          -0.007676963718601107,
+          -0.0009056048780104135,
+          -0.0009724052883774981
+        ],
+        "force_max_eV_per_A": 0.0009258148822724804,
+        "stress_max_component_GPa": 0.0031197690487279,
+        "final_symmetry": {
+          "0.001": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.01": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.05": {
+            "number": 108,
+            "international": "I4cm"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.8966793562521502
+      },
+      "magnetic_seed17": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 17,
+        "chosen_case": "SrMnO3__magnetic_seed17__rattled",
+        "volume_change_percent": 7.15915576562185,
+        "volume_per_atom_A3": 11.679430334681232,
+        "mean_rotation_magnitude_degrees": 8.478563427822863,
+        "mean_JT_amplitude_A": 0.11740486414060805,
+        "mean_BXB_angle_degrees": 168.1074987836312,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -0.00011109354442655705,
+          -0.029918701602378937,
+          -8.47850985984745
+        ],
+        "M_components_degrees": [
+          -0.0002287018762554628,
+          -0.003377845025375213,
+          0.002926564258189046
+        ],
+        "force_max_eV_per_A": 0.000960563727042701,
+        "stress_max_component_GPa": 0.0022531280941436678,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 103,
+            "international": "P4cc"
+          },
+          "0.05": {
+            "number": 103,
+            "international": "P4cc"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.11311151491444349
+      },
+      "magnetic_seed29": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 29,
+        "chosen_case": "SrMnO3__magnetic_seed29__rattled",
+        "volume_change_percent": 7.227403575573765,
+        "volume_per_atom_A3": 11.68686876153457,
+        "mean_rotation_magnitude_degrees": 8.565795401246278,
+        "mean_JT_amplitude_A": 0.10165027379632849,
+        "mean_BXB_angle_degrees": 167.29019449785744,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -8.565599107525331,
+          0.009121644388712432,
+          -0.001723262342407242
+        ],
+        "M_components_degrees": [
+          -0.0018536109625597597,
+          0.04784687714725139,
+          -0.009726488581416655
+        ],
+        "force_max_eV_per_A": 0.0008197766691836968,
+        "stress_max_component_GPa": 0.005240151213868065,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.05": {
+            "number": 36,
+            "international": "Cmc2_1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.02621623252174743
+      },
+      "magnetic_seed43": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 43,
+        "chosen_case": "SrMnO3__magnetic_seed43__rattled",
+        "volume_change_percent": 7.744720287837081,
+        "volume_per_atom_A3": 11.743251853195543,
+        "mean_rotation_magnitude_degrees": 8.9505275559883,
+        "mean_JT_amplitude_A": 0.1534450543302947,
+        "mean_BXB_angle_degrees": 166.7537955554997,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.0004128438334673561,
+          -0.014135888032150858,
+          -8.95051054122943
+        ],
+        "M_components_degrees": [
+          -0.010086525581499325,
+          0.0015386228583848917,
+          -0.0014249608429506289
+        ],
+        "force_max_eV_per_A": 0.0007979578019439459,
+        "stress_max_component_GPa": 0.0032613176037206873,
+        "final_symmetry": {
+          "0.001": {
+            "number": 8,
+            "international": "Cm"
+          },
+          "0.01": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.05": {
+            "number": 108,
+            "international": "I4cm"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.9018136204375082
+      },
+      "auxiliary_seed17": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 17,
+        "chosen_case": "SrMnO3__auxiliary_seed17__rattled",
+        "volume_change_percent": 7.758229603987532,
+        "volume_per_atom_A3": 11.744724252970638,
+        "mean_rotation_magnitude_degrees": 8.826323096833185,
+        "mean_JT_amplitude_A": 0.1420714806405156,
+        "mean_BXB_angle_degrees": 167.0190975218468,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.006603319344720915,
+          -0.005343654854788804,
+          -8.826310536240673
+        ],
+        "M_components_degrees": [
+          -0.011522299958321967,
+          0.0039360118482347686,
+          0.000771548662671595
+        ],
+        "force_max_eV_per_A": 0.0008243193250624836,
+        "stress_max_component_GPa": 0.002206302049712715,
+        "final_symmetry": {
+          "0.001": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.01": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.05": {
+            "number": 108,
+            "international": "I4cm"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.8131543060638791
+      },
+      "auxiliary_seed29": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 29,
+        "chosen_case": "SrMnO3__auxiliary_seed29__published",
+        "volume_change_percent": 8.055623331272876,
+        "volume_per_atom_A3": 11.777137622551463,
+        "mean_rotation_magnitude_degrees": 9.41101875794429,
+        "mean_JT_amplitude_A": 0.13630482532860436,
+        "mean_BXB_angle_degrees": 166.18843846729277,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.001222287258784721,
+          0.003978690679868545,
+          -9.410842939278474
+        ],
+        "M_components_degrees": [
+          -0.045325554210085175,
+          -0.0003601102038515323,
+          -0.001137054337860155
+        ],
+        "force_max_eV_per_A": 0.000909781590042835,
+        "stress_max_component_GPa": 0.0022011405943839144,
+        "final_symmetry": {
+          "0.001": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.01": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.05": {
+            "number": 36,
+            "international": "Cmc2_1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 5.8081549347832606e-05
+      },
+      "auxiliary_seed43": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 43,
+        "chosen_case": "SrMnO3__auxiliary_seed43__published",
+        "volume_change_percent": 8.07034790264316,
+        "volume_per_atom_A3": 11.778742474738833,
+        "mean_rotation_magnitude_degrees": 9.300538216727691,
+        "mean_JT_amplitude_A": 0.14932388117730688,
+        "mean_BXB_angle_degrees": 167.00121727542225,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.0007483383287619345,
+          -0.008675633317901225,
+          -9.30053411670529
+        ],
+        "M_components_degrees": [
+          6.407791642444057e-06,
+          -0.0002322234183266157,
+          -0.0017608553498094093
+        ],
+        "force_max_eV_per_A": 0.0007012355001873627,
+        "stress_max_component_GPa": 0.007958402861936316,
+        "final_symmetry": {
+          "0.001": {
+            "number": 15,
+            "international": "C2/c"
+          },
+          "0.01": {
+            "number": 64,
+            "international": "Cmce"
+          },
+          "0.05": {
+            "number": 64,
+            "international": "Cmce"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 5.3401447708267824e-05
+      },
+      "fusion_seed17": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 17,
+        "chosen_case": "SrMnO3__fusion_seed17__rattled",
+        "volume_change_percent": 7.773273910390643,
+        "volume_per_atom_A3": 11.746363953538575,
+        "mean_rotation_magnitude_degrees": 8.848130057034975,
+        "mean_JT_amplitude_A": 0.14353204732561242,
+        "mean_BXB_angle_degrees": 166.98243564268353,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.008352208599388728,
+          -0.006748682146595412,
+          -8.848113854461277
+        ],
+        "M_components_degrees": [
+          -0.012443326384054577,
+          0.003859687596401138,
+          0.0009110217543510934
+        ],
+        "force_max_eV_per_A": 0.0009391642207465098,
+        "stress_max_component_GPa": 0.0019268110299516172,
+        "final_symmetry": {
+          "0.001": {
+            "number": 6,
+            "international": "Pm"
+          },
+          "0.01": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.05": {
+            "number": 108,
+            "international": "I4cm"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.8228242748211656
+      },
+      "fusion_seed29": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 29,
+        "chosen_case": "SrMnO3__fusion_seed29__published",
+        "volume_change_percent": 8.059838246142936,
+        "volume_per_atom_A3": 11.777597012178413,
+        "mean_rotation_magnitude_degrees": 9.426873027946966,
+        "mean_JT_amplitude_A": 0.13718248175002373,
+        "mean_BXB_angle_degrees": 166.17637788124378,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -0.0005618304912503079,
+          3.497598092659475e-05,
+          -9.426700051768494
+        ],
+        "M_components_degrees": [
+          -0.04533003752486586,
+          -5.441707544874899e-05,
+          -0.0010911366077033247
+        ],
+        "force_max_eV_per_A": 0.0008182827441419202,
+        "stress_max_component_GPa": 0.001586010616628258,
+        "final_symmetry": {
+          "0.001": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.01": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.05": {
+            "number": 36,
+            "international": "Cmc2_1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 7.345119534818423e-05
+      },
+      "fusion_seed43": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 43,
+        "chosen_case": "SrMnO3__fusion_seed43__published",
+        "volume_change_percent": 8.076817113278922,
+        "volume_per_atom_A3": 11.779447563299872,
+        "mean_rotation_magnitude_degrees": 9.311319499414038,
+        "mean_JT_amplitude_A": 0.14985447000219324,
+        "mean_BXB_angle_degrees": 166.9862166482277,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.000534245682371899,
+          -0.009023245039508012,
+          -9.311314904618015
+        ],
+        "M_components_degrees": [
+          -1.2798673811638221e-05,
+          0.0008024611888027122,
+          -0.001972981469652746
+        ],
+        "force_max_eV_per_A": 0.0009088020933023589,
+        "stress_max_component_GPa": 0.007636812564035575,
+        "final_symmetry": {
+          "0.001": {
+            "number": 64,
+            "international": "Cmce"
+          },
+          "0.01": {
+            "number": 64,
+            "international": "Cmce"
+          },
+          "0.05": {
+            "number": 64,
+            "international": "Cmce"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 3.7565750510282214e-05
+      },
+      "capacity_seed17": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 17,
+        "chosen_case": "SrMnO3__capacity_seed17__rattled",
+        "volume_change_percent": 7.652991424714917,
+        "volume_per_atom_A3": 11.733254192623654,
+        "mean_rotation_magnitude_degrees": 8.926135186251486,
+        "mean_JT_amplitude_A": 0.1351963823305225,
+        "mean_BXB_angle_degrees": 166.82457360807413,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -8.926019804399512,
+          0.008444367251985775,
+          0.002127091040656881
+        ],
+        "M_components_degrees": [
+          0.000989256117292836,
+          -0.0018123312202213168,
+          -0.042746733551430494
+        ],
+        "force_max_eV_per_A": 0.0008869692196103573,
+        "stress_max_component_GPa": 0.004774282511187057,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.05": {
+            "number": 7,
+            "international": "Pc"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.042904416886813124
+      },
+      "capacity_seed29": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 29,
+        "chosen_case": "SrMnO3__capacity_seed29__rattled",
+        "volume_change_percent": 7.311124574806449,
+        "volume_per_atom_A3": 11.695993633516826,
+        "mean_rotation_magnitude_degrees": 8.66134061304112,
+        "mean_JT_amplitude_A": 0.10958723087530697,
+        "mean_BXB_angle_degrees": 167.30392426818216,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -8.661197402279367,
+          -0.022291222208427407,
+          -0.003663316331206849
+        ],
+        "M_components_degrees": [
+          -0.0014422767990653895,
+          0.037208687037264834,
+          0.0029866035214450915
+        ],
+        "force_max_eV_per_A": 0.0008912299160435313,
+        "stress_max_component_GPa": 0.0055598098523718985,
+        "final_symmetry": {
+          "0.001": {
+            "number": 8,
+            "international": "Cm"
+          },
+          "0.01": {
+            "number": 36,
+            "international": "Cmc2_1"
+          },
+          "0.05": {
+            "number": 36,
+            "international": "Cmc2_1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.014677403944673983
+      },
+      "capacity_seed43": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 43,
+        "chosen_case": "SrMnO3__capacity_seed43__rattled",
+        "volume_change_percent": 7.799580146687668,
+        "volume_per_atom_A3": 11.749231108024848,
+        "mean_rotation_magnitude_degrees": 8.980817717590243,
+        "mean_JT_amplitude_A": 0.15619790375961412,
+        "mean_BXB_angle_degrees": 166.70047046789497,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          0.009509767824839196,
+          -0.0125630255979568,
+          -8.980800762158152
+        ],
+        "M_components_degrees": [
+          -0.002862470510921315,
+          0.006912037885921131,
+          0.001293482225542153
+        ],
+        "force_max_eV_per_A": 0.0009066463136441492,
+        "stress_max_component_GPa": 0.007784797969505953,
+        "final_symmetry": {
+          "0.001": {
+            "number": 8,
+            "international": "Cm"
+          },
+          "0.01": {
+            "number": 108,
+            "international": "I4cm"
+          },
+          "0.05": {
+            "number": 108,
+            "international": "I4cm"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.9122866476358737
+      },
+      "chgnet_efsm_seed17": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 17,
+        "chosen_case": "SrMnO3__chgnet_efsm_seed17__published",
+        "volume_change_percent": 7.709684026941632,
+        "volume_per_atom_A3": 11.739433200786495,
+        "mean_rotation_magnitude_degrees": 6.899311393816941,
+        "mean_JT_amplitude_A": 0.018266916358558247,
+        "mean_BXB_angle_degrees": 168.83255145858024,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -4.843051946936899,
+          6.664870920533583e-05,
+          -4.843162674363477
+        ],
+        "M_components_degrees": [
+          -0.00014502341900535232,
+          0.8290558291299184,
+          0.00010820370550645997
+        ],
+        "force_max_eV_per_A": 0.0007235673256218433,
+        "stress_max_component_GPa": 0.008360602892935276,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "chgnet_efsm_seed29": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 29,
+        "chosen_case": "SrMnO3__chgnet_efsm_seed29__published",
+        "volume_change_percent": 7.709519408780774,
+        "volume_per_atom_A3": 11.739415258816647,
+        "mean_rotation_magnitude_degrees": 6.899308911976874,
+        "mean_JT_amplitude_A": 0.018260308211478414,
+        "mean_BXB_angle_degrees": 168.83257504060666,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -4.843063762988304,
+          0.00010338940338538993,
+          -4.8431816455169905
+        ],
+        "M_components_degrees": [
+          0.0001618940579359851,
+          0.8288563901695393,
+          -0.0001305597328730146
+        ],
+        "force_max_eV_per_A": 0.0007066410034894943,
+        "stress_max_component_GPa": 0.008357680402696133,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "chgnet_efsm_seed43": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 43,
+        "chosen_case": "SrMnO3__chgnet_efsm_seed43__published",
+        "volume_change_percent": 7.709372515474011,
+        "volume_per_atom_A3": 11.739399248704112,
+        "mean_rotation_magnitude_degrees": 6.899265578174604,
+        "mean_JT_amplitude_A": 0.018253365901900402,
+        "mean_BXB_angle_degrees": 168.83263677200134,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -4.843001436458207,
+          0.00011215117315421796,
+          -4.843207719720158
+        ],
+        "M_components_degrees": [
+          0.00013855218665403957,
+          0.8287123382565068,
+          0.0001604152902989764
+        ],
+        "force_max_eV_per_A": 0.000692204455845058,
+        "stress_max_component_GPa": 0.008380517363548279,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      }
+    },
+    "LaMnO3": {
+      "frozen_mace": {
+        "accepted": true,
+        "variant": "frozen_mace",
+        "seed": null,
+        "chosen_case": "LaMnO3__frozen_mace__published",
+        "volume_change_percent": 1.3588079560459931,
+        "volume_per_atom_A3": 12.739354706096666,
+        "mean_rotation_magnitude_degrees": 17.381207870886463,
+        "mean_JT_amplitude_A": 0.43846893233985706,
+        "mean_BXB_angle_degrees": 151.7851504271134,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.44873814540803,
+          -9.449457890827135,
+          0.0015149923930306564
+        ],
+        "M_components_degrees": [
+          0.0013739815459483662,
+          -0.0013299052131143796,
+          -11.04780538106067
+        ],
+        "force_max_eV_per_A": 0.0008114515459432352,
+        "stress_max_component_GPa": 0.009844809971602322,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 2.2191361637169393e-05
+      },
+      "frozen_chgnet": {
+        "accepted": true,
+        "variant": "frozen_chgnet",
+        "seed": null,
+        "chosen_case": "LaMnO3__frozen_chgnet__rattled",
+        "volume_change_percent": 0.2826937569475163,
+        "volume_per_atom_A3": 12.604102518713725,
+        "mean_rotation_magnitude_degrees": 16.551440118851104,
+        "mean_JT_amplitude_A": 0.21214862865166884,
+        "mean_BXB_angle_degrees": 153.03104142327695,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.624822824908586,
+          -9.69498492868118,
+          -0.22655766778242903
+        ],
+        "M_components_degrees": [
+          -0.09044717572119709,
+          0.04759274544274872,
+          -9.136945128738098
+        ],
+        "force_max_eV_per_A": 0.0009817159734666348,
+        "stress_max_component_GPa": 0.008388863876461983,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0007629394520591859
+      },
+      "efs_seed17": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 17,
+        "chosen_case": "LaMnO3__efs_seed17__published",
+        "volume_change_percent": 1.5727149265851281,
+        "volume_per_atom_A3": 12.766239757595955,
+        "mean_rotation_magnitude_degrees": 17.893659148246034,
+        "mean_JT_amplitude_A": 0.4681015341858922,
+        "mean_BXB_angle_degrees": 150.9477412188053,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.718542807139432,
+          -9.72028942091214,
+          0.0004435708732735133
+        ],
+        "M_components_degrees": [
+          0.0017560142702484072,
+          0.0028703653185204736,
+          -11.390681258052453
+        ],
+        "force_max_eV_per_A": 0.00086387033878139,
+        "stress_max_component_GPa": 0.001528478417505765,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 9.17779630071891e-06
+      },
+      "efs_seed29": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 29,
+        "chosen_case": "LaMnO3__efs_seed29__rattled",
+        "volume_change_percent": 0.31695844824677355,
+        "volume_per_atom_A3": 12.608409101093281,
+        "mean_rotation_magnitude_degrees": 16.83355088113926,
+        "mean_JT_amplitude_A": 0.24398444815061862,
+        "mean_BXB_angle_degrees": 152.5294956953855,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.256740360548928,
+          -10.28449890644711,
+          -0.17631456379174804
+        ],
+        "M_components_degrees": [
+          -0.23877847615312775,
+          -0.227214451481895,
+          -8.205739184261063
+        ],
+        "force_max_eV_per_A": 0.0007677354410646267,
+        "stress_max_component_GPa": 0.0051861786349755344,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 8.082199798309375e-06
+      },
+      "efs_seed43": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 43,
+        "chosen_case": "LaMnO3__efs_seed43__rattled",
+        "volume_change_percent": 1.2186977790106024,
+        "volume_per_atom_A3": 12.721744857686039,
+        "mean_rotation_magnitude_degrees": 17.49587848534732,
+        "mean_JT_amplitude_A": 0.403226941051883,
+        "mean_BXB_angle_degrees": 151.56413121624618,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.712833988387057,
+          -9.712286439335479,
+          9.168367171885627e-05
+        ],
+        "M_components_degrees": [
+          0.0014803555395532797,
+          0.0007590320560928454,
+          -10.771136680064425
+        ],
+        "force_max_eV_per_A": 0.0008915916745946568,
+        "stress_max_component_GPa": 0.0034198400142352015,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 2.3802945392503716e-05
+      },
+      "magnetic_seed17": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 17,
+        "chosen_case": "LaMnO3__magnetic_seed17__rattled",
+        "volume_change_percent": 1.5668612741748689,
+        "volume_per_atom_A3": 12.76550403708104,
+        "mean_rotation_magnitude_degrees": 17.888147024455236,
+        "mean_JT_amplitude_A": 0.46797661233664356,
+        "mean_BXB_angle_degrees": 150.95639737124245,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.716089977659317,
+          -9.716952334302869,
+          0.0002916226091180807
+        ],
+        "M_components_degrees": [
+          0.000977971562181823,
+          8.633148365833065e-05,
+          -11.387168995378111
+        ],
+        "force_max_eV_per_A": 0.0005908791579470571,
+        "stress_max_component_GPa": 0.0018646896627529895,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 1.4321642538561719e-05
+      },
+      "magnetic_seed29": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 29,
+        "chosen_case": "LaMnO3__magnetic_seed29__rattled",
+        "volume_change_percent": 0.318147775322819,
+        "volume_per_atom_A3": 12.608558582522559,
+        "mean_rotation_magnitude_degrees": 16.83319268793999,
+        "mean_JT_amplitude_A": 0.24454007794533528,
+        "mean_BXB_angle_degrees": 152.52993518964698,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.258839512592893,
+          -10.290373024677363,
+          -0.17054315116773333
+        ],
+        "M_components_degrees": [
+          -0.24609342309969917,
+          -0.2205623280513871,
+          -8.192251921336814
+        ],
+        "force_max_eV_per_A": 0.0008975557864222819,
+        "stress_max_component_GPa": 0.0059531381176214145,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 6.436871480275386e-05
+      },
+      "magnetic_seed43": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 43,
+        "chosen_case": "LaMnO3__magnetic_seed43__rattled",
+        "volume_change_percent": 1.2121502577747467,
+        "volume_per_atom_A3": 12.720921927768538,
+        "mean_rotation_magnitude_degrees": 17.49184448978022,
+        "mean_JT_amplitude_A": 0.40274004019050447,
+        "mean_BXB_angle_degrees": 151.57031962806562,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.711941257168682,
+          -9.711174209145097,
+          0.0003454707998389317
+        ],
+        "M_components_degrees": [
+          0.0019238246412340843,
+          0.002174614248554807,
+          -10.766512615338584
+        ],
+        "force_max_eV_per_A": 0.0009499013676835174,
+        "stress_max_component_GPa": 0.003617687473815849,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 1.0795279337116881e-05
+      },
+      "auxiliary_seed17": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 17,
+        "chosen_case": "LaMnO3__auxiliary_seed17__published",
+        "volume_change_percent": 0.3134288148809672,
+        "volume_per_atom_A3": 12.607965476584111,
+        "mean_rotation_magnitude_degrees": 16.472362131605585,
+        "mean_JT_amplitude_A": 0.23087083964956612,
+        "mean_BXB_angle_degrees": 153.11326021351923,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.867023625578582,
+          -10.004756146377709,
+          -0.27313881457242806
+        ],
+        "M_components_degrees": [
+          0.01825961924119357,
+          -0.25371833826742485,
+          -8.396863580430795
+        ],
+        "force_max_eV_per_A": 0.0009786425266984755,
+        "stress_max_component_GPa": 0.005499329506972447,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 7.957918768397576e-07
+      },
+      "auxiliary_seed29": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 29,
+        "chosen_case": "LaMnO3__auxiliary_seed29__rattled",
+        "volume_change_percent": 0.2804025833009982,
+        "volume_per_atom_A3": 12.603814550905453,
+        "mean_rotation_magnitude_degrees": 16.564952761175388,
+        "mean_JT_amplitude_A": 0.2045216133523896,
+        "mean_BXB_angle_degrees": 152.95617470350888,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.029091738282172,
+          -10.243179998168413,
+          -0.13384476247755184
+        ],
+        "M_components_degrees": [
+          -3.28404644434066e-05,
+          -0.0011264072459864494,
+          -8.03625689565991
+        ],
+        "force_max_eV_per_A": 0.0008999288121053932,
+        "stress_max_component_GPa": 0.00729532617842664,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 2.3347389799255325e-05
+      },
+      "auxiliary_seed43": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 43,
+        "chosen_case": "LaMnO3__auxiliary_seed43__rattled",
+        "volume_change_percent": 0.5327688236772099,
+        "volume_per_atom_A3": 12.63553338340584,
+        "mean_rotation_magnitude_degrees": 16.772142745217316,
+        "mean_JT_amplitude_A": 0.25442941304858857,
+        "mean_BXB_angle_degrees": 152.62327562042358,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.047231315008828,
+          -10.30494546873264,
+          -0.18617013536018123
+        ],
+        "M_components_degrees": [
+          -0.048592680937979194,
+          -0.28336284811308543,
+          -8.356809685989639
+        ],
+        "force_max_eV_per_A": 0.000988659303487967,
+        "stress_max_component_GPa": 0.006828883536871594,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 6.794014240085744e-06
+      },
+      "fusion_seed17": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 17,
+        "chosen_case": "LaMnO3__fusion_seed17__rattled",
+        "volume_change_percent": 0.3076110246102548,
+        "volume_per_atom_A3": 12.607234263428008,
+        "mean_rotation_magnitude_degrees": 16.46285868893017,
+        "mean_JT_amplitude_A": 0.23119112700602396,
+        "mean_BXB_angle_degrees": 153.12797889668784,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.863476458756805,
+          -10.00727402288615,
+          -0.2676775190643801
+        ],
+        "M_components_degrees": [
+          0.006062751554078094,
+          -0.24851852938058983,
+          -8.37864947427019
+        ],
+        "force_max_eV_per_A": 0.0008033995276890479,
+        "stress_max_component_GPa": 0.0032554957106930176,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 6.8233489969316e-06
+      },
+      "fusion_seed29": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 29,
+        "chosen_case": "LaMnO3__fusion_seed29__rattled",
+        "volume_change_percent": 0.2791858845328177,
+        "volume_per_atom_A3": 12.603661629245355,
+        "mean_rotation_magnitude_degrees": 16.563119603481084,
+        "mean_JT_amplitude_A": 0.20426867279336317,
+        "mean_BXB_angle_degrees": 152.95932225294175,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.026184870691015,
+          -10.242699925107665,
+          -0.1339293419790647
+        ],
+        "M_components_degrees": [
+          0.00038783282284171605,
+          -0.0018526214269365404,
+          -8.036585073129167
+        ],
+        "force_max_eV_per_A": 0.0009105024526371306,
+        "stress_max_component_GPa": 0.007335963939625758,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 1.3569625423315301e-06
+      },
+      "fusion_seed43": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 43,
+        "chosen_case": "LaMnO3__fusion_seed43__rattled",
+        "volume_change_percent": 0.533564411596732,
+        "volume_per_atom_A3": 12.635633377445933,
+        "mean_rotation_magnitude_degrees": 16.771349690604104,
+        "mean_JT_amplitude_A": 0.254551610767563,
+        "mean_BXB_angle_degrees": 152.624418934945,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.048868863876882,
+          -10.306948149808026,
+          -0.1856865754012289
+        ],
+        "M_components_degrees": [
+          -0.05082084590772795,
+          -0.2831419182813941,
+          -8.349549627547395
+        ],
+        "force_max_eV_per_A": 0.0009810417341891713,
+        "stress_max_component_GPa": 0.004991518185637327,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 3.2834224228395215e-05
+      },
+      "capacity_seed17": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 17,
+        "chosen_case": "LaMnO3__capacity_seed17__published",
+        "volume_change_percent": 1.0413241502495119,
+        "volume_per_atom_A3": 12.699451525534037,
+        "mean_rotation_magnitude_degrees": 17.46650120474277,
+        "mean_JT_amplitude_A": 0.41738330680006197,
+        "mean_BXB_angle_degrees": 151.60792417414444,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.741308858050491,
+          -9.739056108810209,
+          -0.0011831278684801827
+        ],
+        "M_components_degrees": [
+          0.001412121576777503,
+          -0.0007765126716066106,
+          -10.678079637264347
+        ],
+        "force_max_eV_per_A": 0.0009003318646946249,
+        "stress_max_component_GPa": 0.0009822129485295508,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 1.735546817371869e-05
+      },
+      "capacity_seed29": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 29,
+        "chosen_case": "LaMnO3__capacity_seed29__rattled",
+        "volume_change_percent": 0.2992652424996578,
+        "volume_per_atom_A3": 12.606185317798609,
+        "mean_rotation_magnitude_degrees": 16.776721163968965,
+        "mean_JT_amplitude_A": 0.24056612252805218,
+        "mean_BXB_angle_degrees": 152.61381133649965,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -10.122724404844801,
+          -10.437808757626865,
+          -0.06978865361207731
+        ],
+        "M_components_degrees": [
+          0.0033536224027534978,
+          -0.0009719707401516509,
+          -8.063484743128026
+        ],
+        "force_max_eV_per_A": 0.000788447269673333,
+        "stress_max_component_GPa": 0.003258874777765432,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.2933338871642377
+      },
+      "capacity_seed43": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 43,
+        "chosen_case": "LaMnO3__capacity_seed43__published",
+        "volume_change_percent": 1.3006859692574313,
+        "volume_per_atom_A3": 12.732049602368104,
+        "mean_rotation_magnitude_degrees": 17.54524693718234,
+        "mean_JT_amplitude_A": 0.4074615132070769,
+        "mean_BXB_angle_degrees": 151.48454184560237,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.742133211449197,
+          -9.740031272999415,
+          -0.0018242257904810266
+        ],
+        "M_components_degrees": [
+          0.0016650177348851436,
+          0.0029679146174652615,
+          -10.799138002660547
+        ],
+        "force_max_eV_per_A": 0.0009233300538875957,
+        "stress_max_component_GPa": 0.0028327310829882827,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 5.099767719229931e-06
+      },
+      "chgnet_efsm_seed17": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 17,
+        "chosen_case": "LaMnO3__chgnet_efsm_seed17__published",
+        "volume_change_percent": 0.28540490135191554,
+        "volume_per_atom_A3": 12.604443270848874,
+        "mean_rotation_magnitude_degrees": 16.552871011482704,
+        "mean_JT_amplitude_A": 0.2123667467462622,
+        "mean_BXB_angle_degrees": 153.02866353320908,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.623367244230254,
+          -9.696473955158668,
+          -0.2281558467017064
+        ],
+        "M_components_degrees": [
+          -0.09013723625030057,
+          0.04655852003371974,
+          -9.13957865610567
+        ],
+        "force_max_eV_per_A": 0.0008081580162979662,
+        "stress_max_component_GPa": 0.005056732799857855,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "chgnet_efsm_seed29": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 29,
+        "chosen_case": "LaMnO3__chgnet_efsm_seed29__published",
+        "volume_change_percent": 0.28595634686114924,
+        "volume_per_atom_A3": 12.604512579674468,
+        "mean_rotation_magnitude_degrees": 16.55313431309537,
+        "mean_JT_amplitude_A": 0.2123945944196799,
+        "mean_BXB_angle_degrees": 153.02825117835957,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.623324627727246,
+          -9.69691624905006,
+          -0.22795220933478166
+        ],
+        "M_components_degrees": [
+          -0.08971645285570695,
+          0.04725668665826843,
+          -9.139595631177308
+        ],
+        "force_max_eV_per_A": 0.0008226148784160614,
+        "stress_max_component_GPa": 0.00511825829744339,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "chgnet_efsm_seed43": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 43,
+        "chosen_case": "LaMnO3__chgnet_efsm_seed43__published",
+        "volume_change_percent": 0.2858102630418635,
+        "volume_per_atom_A3": 12.604494219024534,
+        "mean_rotation_magnitude_degrees": 16.552918864718286,
+        "mean_JT_amplitude_A": 0.2123843272456014,
+        "mean_BXB_angle_degrees": 153.0285871886812,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          -9.6232959432972,
+          -9.696846378609612,
+          -0.22807362730749547
+        ],
+        "M_components_degrees": [
+          -0.08981820450261768,
+          0.047155761736974,
+          -9.139334014417102
+        ],
+        "force_max_eV_per_A": 0.0008615219267085195,
+        "stress_max_component_GPa": 0.005009310320019722,
+        "final_symmetry": {
+          "0.001": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.01": {
+            "number": 2,
+            "international": "P-1"
+          },
+          "0.05": {
+            "number": 2,
+            "international": "P-1"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      }
+    },
+    "CsPbI3_black": {
+      "frozen_mace": {
+        "accepted": true,
+        "variant": "frozen_mace",
+        "seed": null,
+        "chosen_case": "CsPbI3_black__frozen_mace__rattled",
+        "volume_change_percent": 0.02889074679242043,
+        "volume_per_atom_A3": 49.86583923199311,
+        "mean_rotation_magnitude_degrees": 19.372148610956017,
+        "mean_JT_amplitude_A": 0.04729231653882308,
+        "mean_BXB_angle_degrees": 148.66921180241587,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.93185618823917,
+          -9.9293820734,
+          -0.002266685405827751
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.283216114496192
+        ],
+        "force_max_eV_per_A": 0.0008663190256416293,
+        "stress_max_component_GPa": 0.0010530638756662378,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0001999236829419715
+      },
+      "frozen_chgnet": {
+        "accepted": true,
+        "variant": "frozen_chgnet",
+        "seed": null,
+        "chosen_case": "CsPbI3_black__frozen_chgnet__published",
+        "volume_change_percent": 2.1342824171959096,
+        "volume_per_atom_A3": 50.915407229527695,
+        "mean_rotation_magnitude_degrees": 17.61555582698184,
+        "mean_JT_amplitude_A": 0.07057471290837118,
+        "mean_BXB_angle_degrees": 151.43385327626297,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.702133303521263,
+          -9.7019697273713,
+          -0.00022005395315760623
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          10.959755463731813
+        ],
+        "force_max_eV_per_A": 0.0009769282769411802,
+        "stress_max_component_GPa": 0.0021119341254234314,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00019073486301479647
+      },
+      "efs_seed17": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__efs_seed17__rattled",
+        "volume_change_percent": 0.14223166255662445,
+        "volume_per_atom_A3": 49.92234130696074,
+        "mean_rotation_magnitude_degrees": 19.182533525992895,
+        "mean_JT_amplitude_A": 0.04648828524424158,
+        "mean_BXB_angle_degrees": 148.9696098864137,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.850153140931624,
+          -9.848784468829153,
+          -0.0011947476179834382
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.127301631408283
+        ],
+        "force_max_eV_per_A": 0.0008334681462695911,
+        "stress_max_component_GPa": 0.0010538037612526946,
+        "final_symmetry": {
+          "0.001": {
+            "number": 4,
+            "international": "P2_1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 4.3217961209762734e-05
+      },
+      "efs_seed29": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__efs_seed29__rattled",
+        "volume_change_percent": 0.5496419307528422,
+        "volume_per_atom_A3": 50.12544117924426,
+        "mean_rotation_magnitude_degrees": 19.263459457708656,
+        "mean_JT_amplitude_A": 0.04155075871139867,
+        "mean_BXB_angle_degrees": 148.82161788382265,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.057097891663965,
+          -10.056548871638757,
+          0.0003606474933643966
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.911417090477062
+        ],
+        "force_max_eV_per_A": 0.000919916682063145,
+        "stress_max_component_GPa": 0.000523718577116156,
+        "final_symmetry": {
+          "0.001": {
+            "number": 6,
+            "international": "Pm"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0003200840184014453
+      },
+      "efs_seed43": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__efs_seed43__rattled",
+        "volume_change_percent": -0.10687241086844157,
+        "volume_per_atom_A3": 49.79815934728178,
+        "mean_rotation_magnitude_degrees": 19.320541118576124,
+        "mean_JT_amplitude_A": 0.04649511817645659,
+        "mean_BXB_angle_degrees": 148.74549076284936,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.97394775754987,
+          -9.972460996907518,
+          -0.0013193012782295455
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.135153918655847
+        ],
+        "force_max_eV_per_A": 0.0009136569508472105,
+        "stress_max_component_GPa": 0.0010640125230390917,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00011831452484400984
+      },
+      "magnetic_seed17": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__magnetic_seed17__rattled",
+        "volume_change_percent": 0.14665476289807966,
+        "volume_per_atom_A3": 49.92454628603116,
+        "mean_rotation_magnitude_degrees": 19.1811626630788,
+        "mean_JT_amplitude_A": 0.04645228106444011,
+        "mean_BXB_angle_degrees": 148.97150878342123,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.850577350400588,
+          -9.849210516777337,
+          -0.001191365607661421
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.12465196231705
+        ],
+        "force_max_eV_per_A": 0.0008380629525859049,
+        "stress_max_component_GPa": 0.0010536931227501092,
+        "final_symmetry": {
+          "0.001": {
+            "number": 4,
+            "international": "P2_1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 4.0563268299820265e-05
+      },
+      "magnetic_seed29": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__magnetic_seed29__rattled",
+        "volume_change_percent": 0.556160960974661,
+        "volume_per_atom_A3": 50.12869100947393,
+        "mean_rotation_magnitude_degrees": 19.262212077647337,
+        "mean_JT_amplitude_A": 0.04149403923200673,
+        "mean_BXB_angle_degrees": 148.8226287104354,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.059580813294328,
+          -10.059062352694037,
+          0.0003559504036312333
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.905646837296635
+        ],
+        "force_max_eV_per_A": 0.0009393487272349779,
+        "stress_max_component_GPa": 0.0005194489529415114,
+        "final_symmetry": {
+          "0.001": {
+            "number": 6,
+            "international": "Pm"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0003233596079788015
+      },
+      "magnetic_seed43": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__magnetic_seed43__rattled",
+        "volume_change_percent": -0.0985105323588309,
+        "volume_per_atom_A3": 49.80232786386058,
+        "mean_rotation_magnitude_degrees": 19.319345835594877,
+        "mean_JT_amplitude_A": 0.04644473525418307,
+        "mean_BXB_angle_degrees": 148.74687620855812,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.975337476738115,
+          -9.973846375869297,
+          -0.0013163878682007635
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.131239245158245
+        ],
+        "force_max_eV_per_A": 0.0009194614954654378,
+        "stress_max_component_GPa": 0.0010725475710459287,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00012423875883627034
+      },
+      "auxiliary_seed17": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__auxiliary_seed17__rattled",
+        "volume_change_percent": 0.3299076260277811,
+        "volume_per_atom_A3": 50.01590047124111,
+        "mean_rotation_magnitude_degrees": 19.23759867838521,
+        "mean_JT_amplitude_A": 0.043470508686106885,
+        "mean_BXB_angle_degrees": 148.86589143011648,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.948977124761164,
+          -9.947545245977446,
+          -0.0003406845506574996
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.050101773987137
+        ],
+        "force_max_eV_per_A": 0.000848502419588427,
+        "stress_max_component_GPa": 0.0008948235800825382,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00014111811807993035
+      },
+      "auxiliary_seed29": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__auxiliary_seed29__rattled",
+        "volume_change_percent": 0.13493865768969826,
+        "volume_per_atom_A3": 49.91870563925017,
+        "mean_rotation_magnitude_degrees": 19.374366849290404,
+        "mean_JT_amplitude_A": 0.04151186811561078,
+        "mean_BXB_angle_degrees": 148.62647080545392,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.142609203495498,
+          -10.141800710678158,
+          -0.00024974756828166633
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.944706198049222
+        ],
+        "force_max_eV_per_A": 0.0008516318283360161,
+        "stress_max_component_GPa": 0.0009082102690126631,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00029943918411490245
+      },
+      "auxiliary_seed43": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__auxiliary_seed43__rattled",
+        "volume_change_percent": 0.09207442931964405,
+        "volume_per_atom_A3": 49.897337205543195,
+        "mean_rotation_magnitude_degrees": 19.315995373662865,
+        "mean_JT_amplitude_A": 0.044583436474892456,
+        "mean_BXB_angle_degrees": 148.74163213172076,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.999608175108014,
+          -9.998159856662944,
+          -0.0007606452853505807
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.087275046452922
+        ],
+        "force_max_eV_per_A": 0.0007991987161952624,
+        "stress_max_component_GPa": 0.0008397852411500211,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 5.5405419807641465e-05
+      },
+      "fusion_seed17": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__fusion_seed17__rattled",
+        "volume_change_percent": 0.3421017414471761,
+        "volume_per_atom_A3": 50.021979412980244,
+        "mean_rotation_magnitude_degrees": 19.23686659876156,
+        "mean_JT_amplitude_A": 0.0433565279106128,
+        "mean_BXB_angle_degrees": 148.8659906921848,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.952197733322077,
+          -9.950769838450137,
+          -0.00033595360320282097
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.04400410067516
+        ],
+        "force_max_eV_per_A": 0.000856600537234319,
+        "stress_max_component_GPa": 0.0009027119743538526,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 8.050366773204587e-05
+      },
+      "fusion_seed29": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__fusion_seed29__rattled",
+        "volume_change_percent": 0.13197956410100353,
+        "volume_per_atom_A3": 49.91723048858055,
+        "mean_rotation_magnitude_degrees": 19.381228262300016,
+        "mean_JT_amplitude_A": 0.04147253385813659,
+        "mean_BXB_angle_degrees": 148.61451039346588,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.15082986935172,
+          -10.150042565189432,
+          -0.00026304050572090176
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.94177551758521
+        ],
+        "force_max_eV_per_A": 0.0008714719777770323,
+        "stress_max_component_GPa": 0.0009077601003031601,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.000304074732504489
+      },
+      "fusion_seed43": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__fusion_seed43__rattled",
+        "volume_change_percent": 0.1042212278462129,
+        "volume_per_atom_A3": 49.90339255913141,
+        "mean_rotation_magnitude_degrees": 19.317395521390463,
+        "mean_JT_amplitude_A": 0.04449368159391091,
+        "mean_BXB_angle_degrees": 148.73848552825962,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.004021882151592,
+          -10.002568307294965,
+          -0.0007332389515322113
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.08240295220337
+        ],
+        "force_max_eV_per_A": 0.0008043620249675043,
+        "stress_max_component_GPa": 0.000848223794266633,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 5.9507200500519275e-05
+      },
+      "capacity_seed17": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__capacity_seed17__rattled",
+        "volume_change_percent": 0.8040277101489801,
+        "volume_per_atom_A3": 50.252256145236274,
+        "mean_rotation_magnitude_degrees": 19.215332126155147,
+        "mean_JT_amplitude_A": 0.043507372290245275,
+        "mean_BXB_angle_degrees": 148.90519816303035,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.970986383780287,
+          -9.970072406953564,
+          -0.00019661585414931793
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.978323481027909
+        ],
+        "force_max_eV_per_A": 0.0007830168799278223,
+        "stress_max_component_GPa": 0.0009835162757074799,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00022626988593899
+      },
+      "capacity_seed29": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__capacity_seed29__rattled",
+        "volume_change_percent": 0.4711779655428794,
+        "volume_per_atom_A3": 50.08632576523283,
+        "mean_rotation_magnitude_degrees": 19.286424684064237,
+        "mean_JT_amplitude_A": 0.0416105252416386,
+        "mean_BXB_angle_degrees": 148.78241184002408,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          10.064136170274143,
+          -10.063377865819298,
+          -0.00026132257237110323
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          12.935053967750289
+        ],
+        "force_max_eV_per_A": 0.0009619130684715706,
+        "stress_max_component_GPa": 0.0010227284506060582,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0003467261771028518
+      },
+      "capacity_seed43": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__capacity_seed43__rattled",
+        "volume_change_percent": -0.2198550349013506,
+        "volume_per_atom_A3": 49.74183588589006,
+        "mean_rotation_magnitude_degrees": 19.356579640493702,
+        "mean_JT_amplitude_A": 0.04675018425610421,
+        "mean_BXB_angle_degrees": 148.68730182797776,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.990485895480578,
+          -9.98893184079683,
+          -0.0015692110277991667
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          13.162813147445231
+        ],
+        "force_max_eV_per_A": 0.0009611414833557251,
+        "stress_max_component_GPa": 0.001050315410096202,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 9.602493289406766e-05
+      },
+      "chgnet_efsm_seed17": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 17,
+        "chosen_case": "CsPbI3_black__chgnet_efsm_seed17__published",
+        "volume_change_percent": 2.130291101326298,
+        "volume_per_atom_A3": 50.91341750122028,
+        "mean_rotation_magnitude_degrees": 17.614823807424557,
+        "mean_JT_amplitude_A": 0.07064481103936679,
+        "mean_BXB_angle_degrees": 151.43533007933783,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.700401658963308,
+          -9.700484242925551,
+          -0.0001965925585669659
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          10.961599509947572
+        ],
+        "force_max_eV_per_A": 0.000870103482156992,
+        "stress_max_component_GPa": 0.0024136477150022984,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00019073486301479647
+      },
+      "chgnet_efsm_seed29": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 29,
+        "chosen_case": "CsPbI3_black__chgnet_efsm_seed29__published",
+        "volume_change_percent": 2.1332087662911947,
+        "volume_per_atom_A3": 50.91487199912571,
+        "mean_rotation_magnitude_degrees": 17.614122181517715,
+        "mean_JT_amplitude_A": 0.07045858045270563,
+        "mean_BXB_angle_degrees": 151.43614865162002,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.700921370548244,
+          -9.701054233595128,
+          1.3639670561893524e-06
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          10.9594590543165
+        ],
+        "force_max_eV_per_A": 0.0009411823120899498,
+        "stress_max_component_GPa": 0.002146919723600149,
+        "final_symmetry": {
+          "0.001": {
+            "number": 31,
+            "international": "Pmn2_1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0
+      },
+      "chgnet_efsm_seed43": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 43,
+        "chosen_case": "CsPbI3_black__chgnet_efsm_seed43__published",
+        "volume_change_percent": 2.1348850558081223,
+        "volume_per_atom_A3": 50.915707653534476,
+        "mean_rotation_magnitude_degrees": 17.61482608057572,
+        "mean_JT_amplitude_A": 0.07051508734118477,
+        "mean_BXB_angle_degrees": 151.4348832121813,
+        "corner_sharing_topology": true,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": [
+          9.702014215333438,
+          -9.70188791471624,
+          0.00011975713885847838
+        ],
+        "M_components_degrees": [
+          null,
+          null,
+          10.958776173816025
+        ],
+        "force_max_eV_per_A": 0.0009358476381748915,
+        "stress_max_component_GPa": 0.002156030386686325,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00019073486301479647
+      }
+    },
+    "CsPbI3_delta": {
+      "frozen_mace": {
+        "accepted": true,
+        "variant": "frozen_mace",
+        "seed": null,
+        "chosen_case": "CsPbI3_delta__frozen_mace__rattled",
+        "volume_change_percent": 10.458430613617487,
+        "volume_per_atom_A3": 47.98886051552719,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.171406556616,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008501286771497686,
+        "stress_max_component_GPa": 0.0024598200541542893,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0003025061858785705
+      },
+      "frozen_chgnet": {
+        "accepted": true,
+        "variant": "frozen_chgnet",
+        "seed": null,
+        "chosen_case": "CsPbI3_delta__frozen_chgnet__published",
+        "volume_change_percent": 11.531916306793665,
+        "volume_per_atom_A3": 48.455238273286994,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 99.87295487478627,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.000933425035327673,
+        "stress_max_component_GPa": 0.0004274968814570457,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0007629394529473643
+      },
+      "efs_seed17": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__efs_seed17__rattled",
+        "volume_change_percent": 10.717144322132356,
+        "volume_per_atom_A3": 48.10125914370256,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.17218769009756,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.000893922115551515,
+        "stress_max_component_GPa": 0.002202653858838867,
+        "final_symmetry": {
+          "0.001": {
+            "number": 4,
+            "international": "P2_1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00010241027581514572
+      },
+      "efs_seed29": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__efs_seed29__rattled",
+        "volume_change_percent": 11.180629184932677,
+        "volume_per_atom_A3": 48.302620961975954,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.32867451790807,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009049559228430529,
+        "stress_max_component_GPa": 0.0017800326228323332,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 6.186894552229205e-06
+      },
+      "efs_seed43": {
+        "accepted": true,
+        "variant": "efs",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__efs_seed43__rattled",
+        "volume_change_percent": 10.278462063043193,
+        "volume_per_atom_A3": 47.91067286047258,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.14152793346136,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009044598375756581,
+        "stress_max_component_GPa": 0.0013799900137974861,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0002338674782720318
+      },
+      "magnetic_seed17": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__magnetic_seed17__rattled",
+        "volume_change_percent": 10.723938078763705,
+        "volume_per_atom_A3": 48.104210703285176,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.17226497737886,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008995454426647281,
+        "stress_max_component_GPa": 0.0022283922442355693,
+        "final_symmetry": {
+          "0.001": {
+            "number": 4,
+            "international": "P2_1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00010504057179616666
+      },
+      "magnetic_seed29": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__magnetic_seed29__rattled",
+        "volume_change_percent": 11.195427353624465,
+        "volume_per_atom_A3": 48.30905005253328,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.32754057074632,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008925258252997106,
+        "stress_max_component_GPa": 0.0016396624411344986,
+        "final_symmetry": {
+          "0.001": {
+            "number": 1,
+            "international": "P1"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 2.524682241045184e-06
+      },
+      "magnetic_seed43": {
+        "accepted": true,
+        "variant": "magnetic",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__magnetic_seed43__rattled",
+        "volume_change_percent": 10.293562923463305,
+        "volume_per_atom_A3": 47.91723345598656,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.14208228942043,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009046481460195761,
+        "stress_max_component_GPa": 0.0013999265446662937,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0002470992743752731
+      },
+      "auxiliary_seed17": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__auxiliary_seed17__rattled",
+        "volume_change_percent": 11.022637538460668,
+        "volume_per_atom_A3": 48.23398121177268,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 96.94958200945433,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008890545930576409,
+        "stress_max_component_GPa": 0.0013568171312126045,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00017681544406400462
+      },
+      "auxiliary_seed29": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__auxiliary_seed29__rattled",
+        "volume_change_percent": 10.72498141552909,
+        "volume_per_atom_A3": 48.10466398278795,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.00043175168682,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0007072369675815114,
+        "stress_max_component_GPa": 0.0009600620950747554,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 3.648572466374844e-05
+      },
+      "auxiliary_seed43": {
+        "accepted": true,
+        "variant": "auxiliary",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__auxiliary_seed43__rattled",
+        "volume_change_percent": 10.59966959768568,
+        "volume_per_atom_A3": 48.050222041923604,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 96.96842311877863,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009517067610706779,
+        "stress_max_component_GPa": 0.0017607945682671907,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00010726940002925289
+      },
+      "fusion_seed17": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__fusion_seed17__rattled",
+        "volume_change_percent": 11.049627717530463,
+        "volume_per_atom_A3": 48.24570714279917,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 96.94966573537396,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008991929308329739,
+        "stress_max_component_GPa": 0.0014366143370177645,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0001818036112766208
+      },
+      "fusion_seed29": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__fusion_seed29__rattled",
+        "volume_change_percent": 10.728356684589958,
+        "volume_per_atom_A3": 48.10613037440029,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 96.99901196482611,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0007020302778737432,
+        "stress_max_component_GPa": 0.0009040057041473195,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 4.312500134773245e-05
+      },
+      "fusion_seed43": {
+        "accepted": true,
+        "variant": "fusion",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__fusion_seed43__rattled",
+        "volume_change_percent": 10.625995827998857,
+        "volume_per_atom_A3": 48.06165951923865,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 96.96956500777435,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009620021467425306,
+        "stress_max_component_GPa": 0.0017849076370860413,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00011546535771955746
+      },
+      "capacity_seed17": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__capacity_seed17__rattled",
+        "volume_change_percent": 11.615313990422106,
+        "volume_per_atom_A3": 48.49147054442041,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.18858785124303,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.000845707292291611,
+        "stress_max_component_GPa": 0.0013437007141780186,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0001847276784872065
+      },
+      "capacity_seed29": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__capacity_seed29__rattled",
+        "volume_change_percent": 11.09718400427342,
+        "volume_per_atom_A3": 48.26636805567351,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.2609125664085,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008661084147278893,
+        "stress_max_component_GPa": 0.001711728580481185,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 4.9649458322420514e-05
+      },
+      "capacity_seed43": {
+        "accepted": true,
+        "variant": "capacity",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__capacity_seed43__rattled",
+        "volume_change_percent": 10.126261898880307,
+        "volume_per_atom_A3": 47.844549230000204,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 97.09726859921601,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008481412655727312,
+        "stress_max_component_GPa": 0.001368426794130153,
+        "final_symmetry": {
+          "0.001": {
+            "number": 7,
+            "international": "Pc"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.00021381945547460646
+      },
+      "chgnet_efsm_seed17": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 17,
+        "chosen_case": "CsPbI3_delta__chgnet_efsm_seed17__published",
+        "volume_change_percent": 11.53167167336344,
+        "volume_per_atom_A3": 48.455131991860625,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 99.87074940865723,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0008439936209470034,
+        "stress_max_component_GPa": 0.00040317539242096245,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0007629394529473643
+      },
+      "chgnet_efsm_seed29": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 29,
+        "chosen_case": "CsPbI3_delta__chgnet_efsm_seed29__published",
+        "volume_change_percent": 11.53193972870119,
+        "volume_per_atom_A3": 48.455248448976135,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 99.87151284781048,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0009153067949227989,
+        "stress_max_component_GPa": 0.0004331607779022306,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0007629394529473643
+      },
+      "chgnet_efsm_seed43": {
+        "accepted": true,
+        "variant": "chgnet_efsm",
+        "seed": 43,
+        "chosen_case": "CsPbI3_delta__chgnet_efsm_seed43__published",
+        "volume_change_percent": 11.53073261619979,
+        "volume_per_atom_A3": 48.454724016815234,
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "mean_BXB_angle_degrees": 99.87380813316341,
+        "corner_sharing_topology": false,
+        "local_octahedron_quality": true,
+        "R_vector_degrees": null,
+        "M_components_degrees": [
+          null,
+          null,
+          null
+        ],
+        "force_max_eV_per_A": 0.0006934666307643056,
+        "stress_max_component_GPa": 0.00025598990032449365,
+        "final_symmetry": {
+          "0.001": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.01": {
+            "number": 62,
+            "international": "Pnma"
+          },
+          "0.05": {
+            "number": 62,
+            "international": "Pnma"
+          }
+        },
+        "two_start_energy_difference_meV_per_atom": 0.0007629394529473643
+      }
+    }
+  },
+  "seed_aggregates": {
+    "SrMnO3": {
+      "auxiliary": {
+        "volume_change_percent": {
+          "mean": 7.96140027930119,
+          "sample_std": 0.17610492818506068,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 9.179293357168389,
+          "sample_std": 0.3106324049543195,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.14256672904880896,
+          "sample_std": 0.006523642160430527,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008117788050975603,
+          "sample_std": 0.00010483709448112659,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.004121948502010982,
+          "sample_std": 0.0033224679384454346,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.2710885963536451,
+          "sample_std": 0.469442675135336,
+          "n": 3
+        }
+      },
+      "capacity": {
+        "volume_change_percent": {
+          "mean": 7.5878987154030115,
+          "sample_std": 0.2506491712127238,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 8.856097838960949,
+          "sample_std": 0.1708664027665895,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.13366050565514787,
+          "sample_std": 0.02334326229457745,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.000894948483099346,
+          "sample_std": 1.0352188807934021e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.006039630111021636,
+          "sample_std": 0.0015615605789249052,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.3232894894891203,
+          "sample_std": 0.5102817165974328,
+          "n": 3
+        }
+      },
+      "chgnet_efsm": {
+        "volume_change_percent": {
+          "mean": 7.709525317065473,
+          "sample_std": 0.00015583975579396047,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 6.899295294656139,
+          "sample_std": 2.576512834574613e-05,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.01826019682397902,
+          "sample_std": 6.775915014984816e-06,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0007074709283187985,
+          "sample_std": 1.569789736160933e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.008366266886393229,
+          "sample_std": 1.2427482112617015e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "efs": {
+        "volume_change_percent": {
+          "mean": 7.361232585223802,
+          "sample_std": 0.3249601909476977,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 8.653226516143256,
+          "sample_std": 0.25226170994779645,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.12335952473925403,
+          "sample_std": 0.02666382888240714,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009192292737783578,
+          "sample_std": 6.297135320226717e-06,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.004509542696526769,
+          "sample_std": 0.0012241502287081848,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.3430797198428574,
+          "sample_std": 0.4810861943504112,
+          "n": 3
+        }
+      },
+      "frozen_chgnet": {
+        "volume_change_percent": {
+          "mean": 7.709690443814088,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 6.8995325654312305,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.018264126302058793,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.000704868754837662,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.008402097970247269,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "frozen_mace": {
+        "volume_change_percent": {
+          "mean": 7.984687055718087,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 7.212797488977922,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.06824106452039018,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0007498694848576068,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0019330702156229044,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.7607579476553994,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "fusion": {
+        "volume_change_percent": {
+          "mean": 7.969976423270833,
+          "sample_std": 0.17056077923233565,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 9.195440861465327,
+          "sample_std": 0.306278877242042,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.14352299969260982,
+          "sample_std": 0.006335998971001154,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008887496860635963,
+          "sample_std": 6.288606462149119e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.003716544736871817,
+          "sample_std": 0.003399325095949457,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.27431176392234136,
+          "sample_std": 0.47502576907083777,
+          "n": 3
+        }
+      },
+      "magnetic": {
+        "volume_change_percent": {
+          "mean": 7.377093209677565,
+          "sample_std": 0.32019789558628475,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 8.66496212835248,
+          "sample_std": 0.2511236038138535,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.12416673075574375,
+          "sample_std": 0.02655121377133438,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008594327327234478,
+          "sample_std": 8.825884800351221e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0035848656372441403,
+          "sample_std": 0.0015195687799305722,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.3470471226245664,
+          "sample_std": 0.4824024231357614,
+          "n": 3
+        }
+      }
+    },
+    "LaMnO3": {
+      "auxiliary": {
+        "volume_change_percent": {
+          "mean": 0.3755334072863918,
+          "sample_std": 0.13716747106653568,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 16.603152545999432,
+          "sample_std": 0.1534976278149234,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.2299406220168481,
+          "sample_std": 0.02496690001306017,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009557435474306119,
+          "sample_std": 4.859575561590525e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0065411797407568945,
+          "sample_std": 0.000931923342712662,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 1.0312398638726942e-05,
+          "sample_std": 1.1680236033403858e-05,
+          "n": 3
+        }
+      },
+      "capacity": {
+        "volume_change_percent": {
+          "mean": 0.880425120668867,
+          "sample_std": 0.5197376658324965,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.262823101964692,
+          "sample_std": 0.422813839871358,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.3551369808450637,
+          "sample_std": 0.09934521467412506,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008707030627518511,
+          "sample_std": 7.215774939513372e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.002357939603094422,
+          "sample_std": 0.0012103171002715647,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.09778544746671021,
+          "sample_std": 0.16934991655933493,
+          "n": 3
+        }
+      },
+      "chgnet_efsm": {
+        "volume_change_percent": {
+          "mean": 0.2857238370849761,
+          "sample_std": 0.0002857011059331624,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 16.552974729765452,
+          "sample_std": 0.00014025909036264646,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.2123818894705145,
+          "sample_std": 1.408297870569987e-05,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008307649404741824,
+          "sample_std": 2.7599716796369572e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.005061433805773656,
+          "sample_std": 5.462590995711017e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "efs": {
+        "volume_change_percent": {
+          "mean": 1.0361237179475014,
+          "sample_std": 0.647480539516047,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.407696171577538,
+          "sample_std": 0.5355272867402517,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.37177097446279794,
+          "sample_std": 0.11532226774901619,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008410658181468912,
+          "sample_std": 6.500097127803781e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0033781656889055006,
+          "sample_std": 0.0018292061891059094,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 1.3687647163844e-05,
+          "sample_std": 8.777216336348774e-06,
+          "n": 3
+        }
+      },
+      "frozen_chgnet": {
+        "volume_change_percent": {
+          "mean": 0.2826937569475163,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 16.551440118851104,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.21214862865166884,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009817159734666348,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.008388863876461983,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0007629394520591859,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "frozen_mace": {
+        "volume_change_percent": {
+          "mean": 1.3588079560459931,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.381207870886463,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.43846893233985706,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008114515459432352,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.009844809971602322,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 2.2191361637169393e-05,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "fusion": {
+        "volume_change_percent": {
+          "mean": 0.3734537735799348,
+          "sample_std": 0.13938636752464306,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 16.599109327671787,
+          "sample_std": 0.15736301888925217,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.23000380352231672,
+          "sample_std": 0.025162487270151353,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008983145715051166,
+          "sample_std": 8.944605478960036e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0051943259453187006,
+          "sample_std": 0.0020477801352617444,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 1.3671511922552781e-05,
+          "sample_std": 1.681896258409307e-05,
+          "n": 3
+        }
+      },
+      "magnetic": {
+        "volume_change_percent": {
+          "mean": 1.0323864357574781,
+          "sample_std": 0.6434730952678008,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.40439473405848,
+          "sample_std": 0.5328862522761528,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.3717522434908278,
+          "sample_std": 0.11489627445406984,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008127787706842855,
+          "sample_std": 0.0001939448209390833,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0038118384180634173,
+          "sample_std": 0.0020511274055731326,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 2.9828545559477487e-05,
+          "sample_std": 2.9964583726004893e-05,
+          "n": 3
+        }
+      }
+    },
+    "CsPbI3_black": {
+      "auxiliary": {
+        "volume_change_percent": {
+          "mean": 0.18564023767904114,
+          "sample_std": 0.1267641314574618,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.30932030044616,
+          "sample_std": 0.06862798696613684,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.04318860442553671,
+          "sample_std": 0.00155506770126924,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008331109880399018,
+          "sample_std": 2.9410541239935006e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0008809396967484074,
+          "sample_std": 3.626386316745154e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00016532090733415808,
+          "sample_std": 0.00012380408226813998,
+          "n": 3
+        }
+      },
+      "capacity": {
+        "volume_change_percent": {
+          "mean": 0.3517835469301696,
+          "sample_std": 0.5222788903448524,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.286112150237695,
+          "sample_std": 0.07062427581752376,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.0439560272626627,
+          "sample_std": 0.0025990367753170695,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009020238105850394,
+          "sample_std": 0.00010306374723556532,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0010188533788032467,
+          "sample_std": 3.356774083667754e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00022300699864530316,
+          "sample_std": 0.0001253824680211575,
+          "n": 3
+        }
+      },
+      "chgnet_efsm": {
+        "volume_change_percent": {
+          "mean": 2.132794974475205,
+          "sample_std": 0.0023247628256454315,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.614590689839332,
+          "sample_std": 0.000405741700311628,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.07053949294441907,
+          "sample_std": 9.548394081709419e-05,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009157111441406111,
+          "sample_std": 3.958735669571845e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.002238865941762924,
+          "sample_std": 0.0001514339864032921,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00012715657534319766,
+          "sample_std": 0.00011012082450543914,
+          "n": 3
+        }
+      },
+      "efs": {
+        "volume_change_percent": {
+          "mean": 0.19500039414700834,
+          "sample_std": 0.3314229540388692,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.255511367425893,
+          "sample_std": 0.06934625445553524,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.04484472071069895,
+          "sample_std": 0.0028526568163496943,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008890139263933155,
+          "sample_std": 4.820577067000164e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0008805116204693141,
+          "sample_std": 0.00030903399739059335,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00016053883481840595,
+          "sample_std": 0.00014318125809905229,
+          "n": 3
+        }
+      },
+      "frozen_chgnet": {
+        "volume_change_percent": {
+          "mean": 2.1342824171959096,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 17.61555582698184,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.07057471290837118,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0009769282769411802,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0021119341254234314,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00019073486301479647,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "frozen_mace": {
+        "volume_change_percent": {
+          "mean": 0.02889074679242043,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.372148610956017,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.04729231653882308,
+          "sample_std": null,
+          "n": 1
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008663190256416293,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0010530638756662378,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0001999236829419715,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "fusion": {
+        "volume_change_percent": {
+          "mean": 0.19276751113146418,
+          "sample_std": 0.13006984879632202,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.31183012748401,
+          "sample_std": 0.07234156952885523,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.04310758112088677,
+          "sample_std": 0.00152588147915549,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008441448466596185,
+          "sample_std": 3.524619996955388e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0008862319563078819,
+          "sample_std": 3.301266696611156e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00014802853357901805,
+          "sample_std": 0.00013554713223955307,
+          "n": 3
+        }
+      },
+      "magnetic": {
+        "volume_change_percent": {
+          "mean": 0.2014350638379699,
+          "sample_std": 0.33075572870953385,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": {
+          "mean": 19.254240192107005,
+          "sample_std": 0.06943565734514948,
+          "n": 3
+        },
+        "mean_JT_amplitude_A": {
+          "mean": 0.04479701851687664,
+          "sample_std": 0.0028604664570700536,
+          "n": 3
+        },
+        "force_max_eV_per_A": {
+          "mean": 0.0008989577250954401,
+          "sample_std": 5.366568257373507e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0008818965489125165,
+          "sample_std": 0.000314030360672349,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00016272054503829736,
+          "sample_std": 0.00014527242799626953,
+          "n": 3
+        }
+      }
+    },
+    "CsPbI3_delta": {
+      "auxiliary": {
+        "volume_change_percent": {
+          "mean": 10.782429517225145,
+          "sample_std": 0.2172571817506128,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0008493327739032768,
+          "sample_std": 0.0001269832160951121,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0013592245981848504,
+          "sample_std": 0.0004003716652426035,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00010685685625233532,
+          "sample_std": 7.016576929681998e-05,
+          "n": 3
+        }
+      },
+      "capacity": {
+        "volume_change_percent": {
+          "mean": 10.946253297858611,
+          "sample_std": 0.7559127538515318,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0008533189908640771,
+          "sample_std": 1.1142624401795443e-05,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0014746186962631188,
+          "sample_std": 0.00020571501562326072,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00014939886409474448,
+          "sample_std": 8.760160293065395e-05,
+          "n": 3
+        }
+      },
+      "chgnet_efsm": {
+        "volume_change_percent": {
+          "mean": 11.53144800608814,
+          "sample_std": 0.0006338773030239268,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0008175890155447026,
+          "sample_std": 0.00011325266883524299,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0003641086902158956,
+          "sample_std": 9.482634328761654e-05,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0007629394529473643,
+          "sample_std": 0.0,
+          "n": 3
+        }
+      },
+      "efs": {
+        "volume_change_percent": {
+          "mean": 10.725411856702742,
+          "sample_std": 0.45114038064719175,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0009011126253234088,
+          "sample_std": 6.232102232225111e-06,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0017875588318228954,
+          "sample_std": 0.00041138355989379845,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00011415488287980224,
+          "sample_std": 0.00011429376140925144,
+          "n": 3
+        }
+      },
+      "frozen_chgnet": {
+        "volume_change_percent": {
+          "mean": 11.531916306793665,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.000933425035327673,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0004274968814570457,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0007629394529473643,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "frozen_mace": {
+        "volume_change_percent": {
+          "mean": 10.458430613617487,
+          "sample_std": null,
+          "n": 1
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0008501286771497686,
+          "sample_std": null,
+          "n": 1
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0024598200541542893,
+          "sample_std": null,
+          "n": 1
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.0003025061858785705,
+          "sample_std": null,
+          "n": 1
+        }
+      },
+      "fusion": {
+        "volume_change_percent": {
+          "mean": 10.80132674337309,
+          "sample_std": 0.22104177561298294,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.000854408451816416,
+          "sample_std": 0.00013564873873859237,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0013751758927503753,
+          "sample_std": 0.0004436530916034418,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00011346465678130357,
+          "sample_std": 6.936094950428116e-05,
+          "n": 3
+        }
+      },
+      "magnetic": {
+        "volume_change_percent": {
+          "mean": 10.737642785283825,
+          "sample_std": 0.4510883802904707,
+          "n": 3
+        },
+        "mean_rotation_magnitude_degrees": null,
+        "mean_JT_amplitude_A": null,
+        "force_max_eV_per_A": {
+          "mean": 0.0008989064713280049,
+          "sample_std": 6.086368226264737e-06,
+          "n": 3
+        },
+        "stress_max_component_GPa": {
+          "mean": 0.0017559937433454537,
+          "sample_std": 0.00042630808430790373,
+          "n": 3
+        },
+        "two_start_energy_difference_meV_per_atom": {
+          "mean": 0.00011822150947082832,
+          "sample_std": 0.00012281891392572022,
+          "n": 3
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "completion": "fdae277a3f66a353c8d03a5742bbf7ab8f4a51c1bb3d22cffca23ead1727d7b1",
+    "protocol": "3a080091e96017c067528197f9139734f8568723b20ac37736f04d2b688b8895",
+    "geometry_details": "a2feccf6c2f41cd18cabc14c2b20128896e570dd96c85b28caf6eee49b40ffa2"
+  },
+  "scope": "Stationary structures from two common starts per model, zero applied stress; no proof of positive Hessian/global minimum.",
+  "limitations": "DFT source settings differ from training; La reference is a starting frame, not assumed converged. Delta CsPbI3 is nonperovskite; no M/R tilt or JT interpretation is assigned."
+}

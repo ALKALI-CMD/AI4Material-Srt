@@ -1,0 +1,21 @@
+{
+  "at_utc": "2026-11-18T21:18:15.511016+00:00",
+  "archive_sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+  "archive_members": 1361,
+  "complete_matrix_cases": 672,
+  "structures": 42,
+  "models": 16,
+  "unique_graph_records": 42,
+  "all_periodic_distances_checked": true,
+  "max_periodic_distance_error_A": 3.552713678800501e-15,
+  "scores_exported": 776560,
+  "all_original_selections_reproduced": true,
+  "html_sha256": "7661b8b7eff2a077decde5238a1472720dfaabb2340288764ed56c615acb5ecf",
+  "payload_sha256": "2a2a010bad9dc969629be074595c62abc43d9319589b1d34055b856004fcbce6",
+  "builder_sha256": "1ce90c5a4cb06b9d996ec43286bbd182560f6b4280b7f32318c7a5cd1be649e2",
+  "template_sha256": "4cb2755f231aee78f1910520622047231f883eec28d546ba999dcd185485e930",
+  "browser_review_complete": true,
+  "numerical_failures_omitted": false,
+  "physical_validation_complete": false,
+  "layout_revision": "Larger structure panel and embedded case/grid labels; scientific payload unchanged."
+}

@@ -1,0 +1,2248 @@
+{
+  "model_materials": 60,
+  "cases": 180,
+  "passed_cases": 180,
+  "selected_timesteps_fs": [
+    1.0
+  ],
+  "worst_by_timestep": {
+    "0.5": {
+      "max_energy_range_eV_per_atom": 2.7750578172280882e-05,
+      "max_absolute_drift_eV_per_atom_per_ps": 7.0861191207627e-06
+    },
+    "1.0": {
+      "max_energy_range_eV_per_atom": 0.00012893318260509545,
+      "max_absolute_drift_eV_per_atom_per_ps": 2.620236584965574e-05
+    },
+    "2.0": {
+      "max_energy_range_eV_per_atom": 0.0004741447859935022,
+      "max_absolute_drift_eV_per_atom_per_ps": 0.00014584757746511528
+    }
+  },
+  "results": {
+    "SrMnO3__frozen_mace": {
+      "system": "SrMnO3",
+      "name": "frozen_mace",
+      "variant": "frozen_mace",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.61710696024997e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.4599085826459617e-08,
+          "energy_error_RMS_eV_per_atom": 9.212632282442926e-06,
+          "passed": true,
+          "seconds": 238.86966943740845,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.471297641041929e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.1171670833824084e-07,
+          "energy_error_RMS_eV_per_atom": 3.6895256071559687e-05,
+          "passed": true,
+          "seconds": 125.79164910316467,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002589776133161692,
+          "energy_linear_drift_eV_per_atom_per_ps": 6.782912465789553e-07,
+          "energy_error_RMS_eV_per_atom": 0.0001481294344579995,
+          "passed": true,
+          "seconds": 60.2644784450531,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "7a0f9f2613b367883904028e70c33bc835e58acc874b87ceba8e10621a1b4e4d"
+    },
+    "SrMnO3__frozen_chgnet": {
+      "system": "SrMnO3",
+      "name": "frozen_chgnet",
+      "variant": "frozen_chgnet",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.7656524008712324e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.0861191207627e-06,
+          "energy_error_RMS_eV_per_atom": 1.6171985671038477e-05,
+          "passed": true,
+          "seconds": 1682.3812625408173,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.754071238734838e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.1807269190348324e-05,
+          "energy_error_RMS_eV_per_atom": 2.2471218884183682e-05,
+          "passed": true,
+          "seconds": 890.9730916023254,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0004741447859935022,
+          "energy_linear_drift_eV_per_atom_per_ps": 0.00014483772359371894,
+          "energy_error_RMS_eV_per_atom": 0.0002576751602632905,
+          "passed": true,
+          "seconds": 429.010883808136,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "e9bdbb82bbbd44e01ae27623f0b4353f61ef9b07176a5acb428d8747685f41a0"
+    },
+    "SrMnO3__efs_seed17": {
+      "system": "SrMnO3",
+      "name": "efs_seed17",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.5699861792839442e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -2.6136881380782635e-08,
+          "energy_error_RMS_eV_per_atom": 9.236811850892939e-06,
+          "passed": true,
+          "seconds": 363.44198632240295,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.284652811050506e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.3936333332429834e-07,
+          "energy_error_RMS_eV_per_atom": 3.696966047581159e-05,
+          "passed": true,
+          "seconds": 177.64863443374634,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002512821085511874,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.8202661613040843e-06,
+          "energy_error_RMS_eV_per_atom": 0.00015017775085553845,
+          "passed": true,
+          "seconds": 91.89506244659424,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "8b857e709e8a57cbd1a9f461d202ef41c8cae2ffe65fe6a1e7560e1133a2e93d"
+    },
+    "SrMnO3__efs_seed29": {
+      "system": "SrMnO3",
+      "name": "efs_seed29",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.74973520499222e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.0870934458662016e-07,
+          "energy_error_RMS_eV_per_atom": 9.577282843928051e-06,
+          "passed": true,
+          "seconds": 338.9671618938446,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.005495867318245e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.0494680127477342e-07,
+          "energy_error_RMS_eV_per_atom": 3.8470458071118894e-05,
+          "passed": true,
+          "seconds": 190.30831480026245,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002808583031255196,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.0485543007429968e-06,
+          "energy_error_RMS_eV_per_atom": 0.0001540626057399216,
+          "passed": true,
+          "seconds": 80.64286375045776,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "13f44d5024d8007afcddf501dc044f33bdd7164c09da42f460c7dd2ecc76d257"
+    },
+    "SrMnO3__efs_seed43": {
+      "system": "SrMnO3",
+      "name": "efs_seed43",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.6457945074321856e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -3.957024082590102e-08,
+          "energy_error_RMS_eV_per_atom": 9.37917509046524e-06,
+          "passed": true,
+          "seconds": 354.73569416999817,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.587701582372318e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.240593807313802e-08,
+          "energy_error_RMS_eV_per_atom": 3.768531984604539e-05,
+          "passed": true,
+          "seconds": 171.89691877365112,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00026340789494128103,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.180787514054959e-08,
+          "energy_error_RMS_eV_per_atom": 0.00015107920239630014,
+          "passed": true,
+          "seconds": 94.57188367843628,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "5f08708b34e500f98621612d7c38a633d58db03848a4f246908f84ec678e486b"
+    },
+    "SrMnO3__magnetic_seed17": {
+      "system": "SrMnO3",
+      "name": "magnetic_seed17",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.5694010294886596e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -4.6282556749882e-08,
+          "energy_error_RMS_eV_per_atom": 9.216279182737453e-06,
+          "passed": true,
+          "seconds": 235.06532740592957,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.28218337173081e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -5.2803303037931803e-08,
+          "energy_error_RMS_eV_per_atom": 3.693015710057932e-05,
+          "passed": true,
+          "seconds": 100.47521638870239,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002512027543364326,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.3041536102730006e-07,
+          "energy_error_RMS_eV_per_atom": 0.00014823414976047124,
+          "passed": true,
+          "seconds": 55.11844849586487,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "4c87a06b6138298de9f42474944101dd33e698710179730f50bcf9a68b3a986b"
+    },
+    "SrMnO3__magnetic_seed29": {
+      "system": "SrMnO3",
+      "name": "magnetic_seed29",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.7499361308459527e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.5061933123939284e-07,
+          "energy_error_RMS_eV_per_atom": 9.563212949150763e-06,
+          "passed": true,
+          "seconds": 209.05080771446228,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.006794009711825e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -7.063338151472002e-07,
+          "energy_error_RMS_eV_per_atom": 3.8229155478440956e-05,
+          "passed": true,
+          "seconds": 109.84446406364441,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00028092632943454987,
+          "energy_linear_drift_eV_per_atom_per_ps": -5.449045588454302e-07,
+          "energy_error_RMS_eV_per_atom": 0.00015440899275220594,
+          "passed": true,
+          "seconds": 51.071295499801636,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "37ba9ce92242a191d25c974fd80d6df027ca424241d48bb2c884ac3ddc918946"
+    },
+    "SrMnO3__magnetic_seed43": {
+      "system": "SrMnO3",
+      "name": "magnetic_seed43",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.645170621156211e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.1616233438790855e-08,
+          "energy_error_RMS_eV_per_atom": 9.461727771920056e-06,
+          "passed": true,
+          "seconds": 209.5964891910553,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.584674801857204e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -3.220294934477929e-08,
+          "energy_error_RMS_eV_per_atom": 3.7796379241767935e-05,
+          "passed": true,
+          "seconds": 101.66446137428284,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002633162564444902,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.7567601043498214e-06,
+          "energy_error_RMS_eV_per_atom": 0.0001521497761500088,
+          "passed": true,
+          "seconds": 50.35795593261719,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "4c493588bf4d6d3f846956802b0303bd03a7427bf3daa502b9c32d7dd7b729d7"
+    },
+    "SrMnO3__auxiliary_seed17": {
+      "system": "SrMnO3",
+      "name": "auxiliary_seed17",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.6825038025025663e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -6.03399854178334e-08,
+          "energy_error_RMS_eV_per_atom": 9.618102492278665e-06,
+          "passed": true,
+          "seconds": 214.20039582252502,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.736213075253517e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -9.436711512328788e-08,
+          "energy_error_RMS_eV_per_atom": 3.856419446681474e-05,
+          "passed": true,
+          "seconds": 108.18257403373718,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00026918349386662044,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.484691156752453e-07,
+          "energy_error_RMS_eV_per_atom": 0.0001550123381139438,
+          "passed": true,
+          "seconds": 49.815123081207275,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "fb03a12a1c89963a2a9a6590dedb79775b5e5c3546c344486f7eb98eceb759ce"
+    },
+    "SrMnO3__auxiliary_seed29": {
+      "system": "SrMnO3",
+      "name": "auxiliary_seed29",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.7342235891781854e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -4.033059566204061e-09,
+          "energy_error_RMS_eV_per_atom": 1.0085764247572927e-05,
+          "passed": true,
+          "seconds": 215.6512098312378,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.944145861886852e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -3.933112390414647e-07,
+          "energy_error_RMS_eV_per_atom": 4.011351194948646e-05,
+          "passed": true,
+          "seconds": 109.2937867641449,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00027633178893449184,
+          "energy_linear_drift_eV_per_atom_per_ps": -2.5085549813867257e-07,
+          "energy_error_RMS_eV_per_atom": 0.00016202977932663106,
+          "passed": true,
+          "seconds": 49.97869563102722,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "73daf422d8e108a3adc7d8fee59ef035a5e011e2abe52bf4d7e059b62aabe423"
+    },
+    "SrMnO3__auxiliary_seed43": {
+      "system": "SrMnO3",
+      "name": "auxiliary_seed43",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.7537012364954307e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.634564057709516e-08,
+          "energy_error_RMS_eV_per_atom": 9.808560868150866e-06,
+          "passed": true,
+          "seconds": 207.08903694152832,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.003872299282676e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.532692859641675e-07,
+          "energy_error_RMS_eV_per_atom": 3.908506402602102e-05,
+          "passed": true,
+          "seconds": 103.79028248786926,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00027986424119941233,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.9165899379637196e-07,
+          "energy_error_RMS_eV_per_atom": 0.0001572047474399801,
+          "passed": true,
+          "seconds": 51.01430106163025,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "1604fddf3185b102a9f473d92bd8e1f523d80cec225300d539639d7d530fa0c1"
+    },
+    "SrMnO3__fusion_seed17": {
+      "system": "SrMnO3",
+      "name": "fusion_seed17",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.6853245747405765e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -5.1458934184262756e-08,
+          "energy_error_RMS_eV_per_atom": 9.627805144453685e-06,
+          "passed": true,
+          "seconds": 211.6791729927063,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.747491733527511e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.5267048697597422e-07,
+          "energy_error_RMS_eV_per_atom": 3.869283495968398e-05,
+          "passed": true,
+          "seconds": 105.34245347976685,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00026969523712949695,
+          "energy_linear_drift_eV_per_atom_per_ps": -5.548127793301429e-07,
+          "energy_error_RMS_eV_per_atom": 0.00015446502690031786,
+          "passed": true,
+          "seconds": 49.54937386512756,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "fe5339d0216f3f7a5718a5f1ec5d42986cb3b9717bd0e42ab7f36a7faa911108"
+    },
+    "SrMnO3__fusion_seed29": {
+      "system": "SrMnO3",
+      "name": "fusion_seed29",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.736367684834761e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.975465789796305e-09,
+          "energy_error_RMS_eV_per_atom": 1.0068794853211122e-05,
+          "passed": true,
+          "seconds": 193.37289690971375,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.952727336528852e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -8.590350213143228e-08,
+          "energy_error_RMS_eV_per_atom": 4.0317827837383815e-05,
+          "passed": true,
+          "seconds": 104.8924355506897,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00027669027371235444,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.306637736729317e-07,
+          "energy_error_RMS_eV_per_atom": 0.00016246147187395915,
+          "passed": true,
+          "seconds": 54.352916955947876,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "2008134e1268a9769b7df87e84b022ce354baf99487c7fcd688db3a1cd8f5719"
+    },
+    "SrMnO3__fusion_seed43": {
+      "system": "SrMnO3",
+      "name": "fusion_seed43",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.7562988762875875e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -8.941188681961995e-08,
+          "energy_error_RMS_eV_per_atom": 9.739639415310113e-06,
+          "passed": true,
+          "seconds": 204.1736388206482,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.014484454259673e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -4.354335308827609e-08,
+          "energy_error_RMS_eV_per_atom": 3.91177162612244e-05,
+          "passed": true,
+          "seconds": 106.9142735004425,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002801884757310802,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.022014694111951e-07,
+          "energy_error_RMS_eV_per_atom": 0.0001577149875408469,
+          "passed": true,
+          "seconds": 55.351276874542236,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "1f5023267033c3e0ad21676ed9eaf77c08cedc1aca2d1d0b1dfddce9594c88e6"
+    },
+    "SrMnO3__capacity_seed17": {
+      "system": "SrMnO3",
+      "name": "capacity_seed17",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.712946598431131e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -8.536698404133592e-08,
+          "energy_error_RMS_eV_per_atom": 9.418024148688163e-06,
+          "passed": true,
+          "seconds": 206.52595591545105,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.858553734101491e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -2.3670700205672827e-07,
+          "energy_error_RMS_eV_per_atom": 3.775384468270462e-05,
+          "passed": true,
+          "seconds": 104.17394137382507,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.000274486935928131,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.066860843610058e-07,
+          "energy_error_RMS_eV_per_atom": 0.0001523948539983096,
+          "passed": true,
+          "seconds": 49.238196849823,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "165f9179bb6998f6c7d6dfcc153b346cd3c28e51a2441a19b35c07a012a4d725"
+    },
+    "SrMnO3__capacity_seed29": {
+      "system": "SrMnO3",
+      "name": "capacity_seed29",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.7611323035460202e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -7.818345512554017e-08,
+          "energy_error_RMS_eV_per_atom": 9.557989542076975e-06,
+          "passed": true,
+          "seconds": 209.77106499671936,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.047611012467314e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.394079798638758e-08,
+          "energy_error_RMS_eV_per_atom": 3.8393945550176375e-05,
+          "passed": true,
+          "seconds": 101.95052003860474,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00028230341964086136,
+          "energy_linear_drift_eV_per_atom_per_ps": -9.150703061797419e-07,
+          "energy_error_RMS_eV_per_atom": 0.00015353498257803986,
+          "passed": true,
+          "seconds": 54.05240511894226,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "895885fd38c24f65e27d99710418d76cd72575ec9d5aba6829d0162f94367fed"
+    },
+    "SrMnO3__capacity_seed43": {
+      "system": "SrMnO3",
+      "name": "capacity_seed43",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.645979086273286e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -2.3285795241974513e-09,
+          "energy_error_RMS_eV_per_atom": 9.512978413354003e-06,
+          "passed": true,
+          "seconds": 210.4382028579712,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.590021690744408e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -4.5467396774575975e-07,
+          "energy_error_RMS_eV_per_atom": 3.7900693913116176e-05,
+          "passed": true,
+          "seconds": 103.54348611831665,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002637344501952299,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.689187388188237e-07,
+          "energy_error_RMS_eV_per_atom": 0.00015328728610757646,
+          "passed": true,
+          "seconds": 52.403728723526,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "eef0edee8a76e9641c7ed7e507c85cee36bc9cceb94face9970905ae90aa4357"
+    },
+    "SrMnO3__chgnet_efsm_seed17": {
+      "system": "SrMnO3",
+      "name": "chgnet_efsm_seed17",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.7750578172280882e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 6.9311699659401515e-06,
+          "energy_error_RMS_eV_per_atom": 1.6061030960731955e-05,
+          "passed": true,
+          "seconds": 1424.7755739688873,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.714557445075542e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.2980909253524557e-05,
+          "energy_error_RMS_eV_per_atom": 2.3354178410031903e-05,
+          "passed": true,
+          "seconds": 686.7111039161682,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0004648550141812535,
+          "energy_linear_drift_eV_per_atom_per_ps": 0.0001426867868141614,
+          "energy_error_RMS_eV_per_atom": 0.00025623022188242897,
+          "passed": true,
+          "seconds": 346.9639005661011,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "6be114f016d2e1041cdc10609c81e728a25986bd8825aa13531e9937bfa2141d"
+    },
+    "SrMnO3__chgnet_efsm_seed29": {
+      "system": "SrMnO3",
+      "name": "chgnet_efsm_seed29",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.7108318916724272e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 6.594759147251143e-06,
+          "energy_error_RMS_eV_per_atom": 1.572355551492571e-05,
+          "passed": true,
+          "seconds": 1486.6270525455475,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.723736072711262e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.1544568014399838e-05,
+          "energy_error_RMS_eV_per_atom": 2.2143459991827775e-05,
+          "passed": true,
+          "seconds": 661.6395261287689,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00047141731587707625,
+          "energy_linear_drift_eV_per_atom_per_ps": 0.00014584757746511528,
+          "energy_error_RMS_eV_per_atom": 0.00025763238436442466,
+          "passed": true,
+          "seconds": 333.93179845809937,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "21c47f2ae3e3150c6cfc5f22e3e354c4216467ce0299a68a77ab8f77bd947952"
+    },
+    "SrMnO3__chgnet_efsm_seed43": {
+      "system": "SrMnO3",
+      "name": "chgnet_efsm_seed43",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.6410453584091442e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.806401940496773e-06,
+          "energy_error_RMS_eV_per_atom": 1.5327565597264578e-05,
+          "passed": true,
+          "seconds": 1333.0932564735413,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 6.717342079731736e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.0043149376459238e-05,
+          "energy_error_RMS_eV_per_atom": 2.105169859171626e-05,
+          "passed": true,
+          "seconds": 654.0411651134491,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0004707020280347862,
+          "energy_linear_drift_eV_per_atom_per_ps": 0.0001407102782006824,
+          "energy_error_RMS_eV_per_atom": 0.0002555660668525342,
+          "passed": true,
+          "seconds": 325.9392876625061,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "f0fdfc4364ef93593650571dc0658b1397c4fc888d7cb2a88a91725a158514ad"
+    },
+    "LaMnO3__frozen_mace": {
+      "system": "LaMnO3",
+      "name": "frozen_mace",
+      "variant": "frozen_mace",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.3536101667609444e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.20975710871945e-08,
+          "energy_error_RMS_eV_per_atom": 1.4085772480186439e-05,
+          "passed": true,
+          "seconds": 179.86311078071594,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 9.406060963801366e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.8796332853064687e-07,
+          "energy_error_RMS_eV_per_atom": 5.639206686043836e-05,
+          "passed": true,
+          "seconds": 92.51633858680725,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003769581636241526,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.211250097777137e-07,
+          "energy_error_RMS_eV_per_atom": 0.00022631789310885336,
+          "passed": true,
+          "seconds": 46.053247690200806,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "1b3313b12606813e6e16446c07efc171c9f7106970d4e85b23d6e334d83b0407"
+    },
+    "LaMnO3__frozen_chgnet": {
+      "system": "LaMnO3",
+      "name": "frozen_chgnet",
+      "variant": "frozen_chgnet",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.1358023966300266e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.665502039903267e-07,
+          "energy_error_RMS_eV_per_atom": 1.5571336482191333e-05,
+          "passed": true,
+          "seconds": 1063.7768442630768,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.87287590778385e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -7.638824947005577e-06,
+          "energy_error_RMS_eV_per_atom": 6.441791065960384e-05,
+          "passed": true,
+          "seconds": 539.3825895786285,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00035338289371189546,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.868651325907722e-05,
+          "energy_error_RMS_eV_per_atom": 0.0002572077512829217,
+          "passed": true,
+          "seconds": 267.9358389377594,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "5a92af5ac8e90bd212614f78f11ffdad13743561f96338b23f511d5b2d5c1210"
+    },
+    "LaMnO3__efs_seed17": {
+      "system": "LaMnO3",
+      "name": "efs_seed17",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.1419437712388856e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -8.733064236252953e-08,
+          "energy_error_RMS_eV_per_atom": 1.2534631001953475e-05,
+          "passed": true,
+          "seconds": 192.66720008850098,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.577189949843245e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -3.003784861321282e-07,
+          "energy_error_RMS_eV_per_atom": 5.019402226469843e-05,
+          "passed": true,
+          "seconds": 109.20683884620667,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00034192737108629245,
+          "energy_linear_drift_eV_per_atom_per_ps": -5.832032104720796e-07,
+          "energy_error_RMS_eV_per_atom": 0.00020174833404008096,
+          "passed": true,
+          "seconds": 64.96198964118958,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "e58256c1ebb0445fc2ccfea885bebddb2c3f01d3e14a76a2dc12e3ea35689ecf"
+    },
+    "LaMnO3__efs_seed29": {
+      "system": "LaMnO3",
+      "name": "efs_seed29",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.8976219465116628e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 6.511976049266204e-08,
+          "energy_error_RMS_eV_per_atom": 1.0639739568485767e-05,
+          "passed": true,
+          "seconds": 250.5660445690155,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.579300799864797e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.4209567328936974e-07,
+          "energy_error_RMS_eV_per_atom": 4.265643630300574e-05,
+          "passed": true,
+          "seconds": 124.0878324508667,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00030412708513249953,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.7000436722150977e-06,
+          "energy_error_RMS_eV_per_atom": 0.00017104688273702204,
+          "passed": true,
+          "seconds": 54.44061517715454,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "1c2443f92a0d350ea0b708296fe99952d06fd0a01a2e4e6836ed0fe2de21708a"
+    },
+    "LaMnO3__efs_seed43": {
+      "system": "LaMnO3",
+      "name": "efs_seed43",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.0816506300036508e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.2335491568601777e-07,
+          "energy_error_RMS_eV_per_atom": 1.1987914962463923e-05,
+          "passed": true,
+          "seconds": 192.3663718700409,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.332156548362946e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.81218795996121e-07,
+          "energy_error_RMS_eV_per_atom": 4.7877934399091815e-05,
+          "passed": true,
+          "seconds": 117.73422408103943,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003314567230479071,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.842486966835997e-08,
+          "energy_error_RMS_eV_per_atom": 0.0001913927257722008,
+          "passed": true,
+          "seconds": 68.9639585018158,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "a007f13557bec818f654727a538b527d7f012a10414ba4fb8510da922e11cc59"
+    },
+    "LaMnO3__magnetic_seed17": {
+      "system": "LaMnO3",
+      "name": "magnetic_seed17",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.142622621370549e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -4.168521573536389e-08,
+          "energy_error_RMS_eV_per_atom": 1.2570610031416747e-05,
+          "passed": true,
+          "seconds": 268.8457350730896,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.579927492036177e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.5950445483497464e-07,
+          "energy_error_RMS_eV_per_atom": 5.032235086697821e-05,
+          "passed": true,
+          "seconds": 134.44058680534363,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00034198452706846183,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.2352506912882381e-06,
+          "energy_error_RMS_eV_per_atom": 0.0002017472091312911,
+          "passed": true,
+          "seconds": 64.82811331748962,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "2021d89f2e88c48aac0ed09f612a6b71a395e7af1cbdfda46f255acc7fb78565"
+    },
+    "LaMnO3__magnetic_seed29": {
+      "system": "LaMnO3",
+      "name": "magnetic_seed29",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.897957052143795e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.383779748387043e-08,
+          "energy_error_RMS_eV_per_atom": 1.0624912207019155e-05,
+          "passed": true,
+          "seconds": 183.04809880256653,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.581049402460849e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.839773279190942e-07,
+          "energy_error_RMS_eV_per_atom": 4.254385325383021e-05,
+          "passed": true,
+          "seconds": 85.5364077091217,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00030410355418730717,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.2859943870635046e-08,
+          "energy_error_RMS_eV_per_atom": 0.00016996753059000738,
+          "passed": true,
+          "seconds": 42.68078565597534,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "2ef7199d3a04db0b4dca435f401b64a3785b2c124eb228bae3789ae126de0df3"
+    },
+    "LaMnO3__magnetic_seed43": {
+      "system": "LaMnO3",
+      "name": "magnetic_seed43",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.0810590115161176e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.1117336929628356e-07,
+          "energy_error_RMS_eV_per_atom": 1.1964113189861009e-05,
+          "passed": true,
+          "seconds": 167.15479516983032,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.329428184339349e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.670792562503234e-07,
+          "energy_error_RMS_eV_per_atom": 4.781110938774094e-05,
+          "passed": true,
+          "seconds": 83.65142822265625,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00033141180903761835,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.489671260785896e-08,
+          "energy_error_RMS_eV_per_atom": 0.00019126981616019248,
+          "passed": true,
+          "seconds": 42.49737477302551,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "5d3fc436e576551639bb3757cee26b152a8140d25a4e6b92d9fcb8ae6b8ee977"
+    },
+    "LaMnO3__auxiliary_seed17": {
+      "system": "LaMnO3",
+      "name": "auxiliary_seed17",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.839372000311812e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -1.0912569317975286e-08,
+          "energy_error_RMS_eV_per_atom": 1.0080610772887761e-05,
+          "passed": true,
+          "seconds": 169.81799340248108,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.348639322923844e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.3687669166275106e-07,
+          "energy_error_RMS_eV_per_atom": 4.046354633048792e-05,
+          "passed": true,
+          "seconds": 85.69159841537476,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.000295056349573386,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.1990889842022966e-06,
+          "energy_error_RMS_eV_per_atom": 0.00016280659472685946,
+          "passed": true,
+          "seconds": 43.312227964401245,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "a4bd25d4cdf0e3b419c0751ed602867e34ea77a652d1a21c85cd09a78eb02160"
+    },
+    "LaMnO3__auxiliary_seed29": {
+      "system": "LaMnO3",
+      "name": "auxiliary_seed29",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.883121030044066e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.9352361248376082e-07,
+          "energy_error_RMS_eV_per_atom": 1.0571750162016135e-05,
+          "passed": true,
+          "seconds": 170.00281286239624,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.525331171276406e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.541343300925238e-07,
+          "energy_error_RMS_eV_per_atom": 4.230280294999561e-05,
+          "passed": true,
+          "seconds": 85.16488790512085,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00030182105314402463,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.656355337348173e-06,
+          "energy_error_RMS_eV_per_atom": 0.0001694340071988993,
+          "passed": true,
+          "seconds": 42.99672508239746,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "7a6bf0ff428ceff2ab5a6133c5bcbb177529bdced94ad601169aa98354d8d7b3"
+    },
+    "LaMnO3__auxiliary_seed43": {
+      "system": "LaMnO3",
+      "name": "auxiliary_seed43",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.8422675316820403e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.521314145475448e-08,
+          "energy_error_RMS_eV_per_atom": 1.036433598068474e-05,
+          "passed": true,
+          "seconds": 169.99124217033386,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.369921255140355e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.4090999517366233e-07,
+          "energy_error_RMS_eV_per_atom": 4.156104347763649e-05,
+          "passed": true,
+          "seconds": 85.83703565597534,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00029604344615474787,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.5476718547774191e-06,
+          "energy_error_RMS_eV_per_atom": 0.00016672847921196158,
+          "passed": true,
+          "seconds": 43.10867524147034,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "0eb02db02a2f0acff0a177068bab71af9a0934f40f02b8d691f64793d01af100"
+    },
+    "LaMnO3__fusion_seed17": {
+      "system": "LaMnO3",
+      "name": "fusion_seed17",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.8397231387190516e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.322377494888369e-08,
+          "energy_error_RMS_eV_per_atom": 1.0079912041169314e-05,
+          "passed": true,
+          "seconds": 170.547137260437,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.350959228613618e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.4055408929578224e-07,
+          "energy_error_RMS_eV_per_atom": 4.0404420148181553e-05,
+          "passed": true,
+          "seconds": 85.32922983169556,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002950951533673418,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.957949212089171e-07,
+          "energy_error_RMS_eV_per_atom": 0.00016182257785231938,
+          "passed": true,
+          "seconds": 43.05081534385681,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "51ca0f6d7fe1f59ed79cf1c4c12e2f01828a58d512aca0ae9ad67c90e5688fa7"
+    },
+    "LaMnO3__fusion_seed29": {
+      "system": "LaMnO3",
+      "name": "fusion_seed29",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.8847364612994966e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.3484256171495098e-07,
+          "energy_error_RMS_eV_per_atom": 1.055534023785664e-05,
+          "passed": true,
+          "seconds": 169.56007313728333,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.532517515151937e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.206348879557828e-07,
+          "energy_error_RMS_eV_per_atom": 4.2231918078991644e-05,
+          "passed": true,
+          "seconds": 85.08085322380066,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00030206969505996994,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.8677509785587383e-06,
+          "energy_error_RMS_eV_per_atom": 0.00016935170339497804,
+          "passed": true,
+          "seconds": 43.07679796218872,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "9638e50350ccce9d0702628b219c07df6372eb98115b7a75013c2fc0388232a3"
+    },
+    "LaMnO3__fusion_seed43": {
+      "system": "LaMnO3",
+      "name": "fusion_seed43",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.84250441233047e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.3673019866655615e-07,
+          "energy_error_RMS_eV_per_atom": 1.0433095346294128e-05,
+          "passed": true,
+          "seconds": 173.18301725387573,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.370080770652265e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.568129354438786e-07,
+          "energy_error_RMS_eV_per_atom": 4.172045593869445e-05,
+          "passed": true,
+          "seconds": 85.11392021179199,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0002960511482044126,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.7488039616652046e-06,
+          "energy_error_RMS_eV_per_atom": 0.00016701012389271194,
+          "passed": true,
+          "seconds": 42.95069885253906,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "0fb4b8acae2152d7c4bc770d8ccfa6c565aa0a2ddd1231fdfe3bbfd71ce5f36e"
+    },
+    "LaMnO3__capacity_seed17": {
+      "system": "LaMnO3",
+      "name": "capacity_seed17",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.0665479373960238e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.0992777279023336e-08,
+          "energy_error_RMS_eV_per_atom": 1.1964668686871202e-05,
+          "passed": true,
+          "seconds": 168.20832467079163,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.270311092406502e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.962977314797337e-07,
+          "energy_error_RMS_eV_per_atom": 4.796101100577544e-05,
+          "passed": true,
+          "seconds": 84.20518350601196,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003304506172723265,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.942922110470586e-06,
+          "energy_error_RMS_eV_per_atom": 0.00019316559253428647,
+          "passed": true,
+          "seconds": 42.67129731178284,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "5445b94c5aa846e460ba3fbeafea4eb6a7443ec2b900acb2a62ea361c6fd75f6"
+    },
+    "LaMnO3__capacity_seed29": {
+      "system": "LaMnO3",
+      "name": "capacity_seed29",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 1.868409062844023e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.140591916124494e-07,
+          "energy_error_RMS_eV_per_atom": 1.0815795384517513e-05,
+          "passed": true,
+          "seconds": 170.51808381080627,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 7.470394942998837e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.1302427070529284e-07,
+          "energy_error_RMS_eV_per_atom": 4.328145517788833e-05,
+          "passed": true,
+          "seconds": 87.09091711044312,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003000085747384418,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.4231580988279184e-06,
+          "energy_error_RMS_eV_per_atom": 0.00017358422356771633,
+          "passed": true,
+          "seconds": 43.20932912826538,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "4b559aefe274b535f6b92fb71faa0312754fe99e53287386b8754b1615bd3b29"
+    },
+    "LaMnO3__capacity_seed43": {
+      "system": "LaMnO3",
+      "name": "capacity_seed43",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.0780808468678913e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.352417183910058e-08,
+          "energy_error_RMS_eV_per_atom": 1.197181972411919e-05,
+          "passed": true,
+          "seconds": 169.15232181549072,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 8.318750181057766e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.8471087962484755e-07,
+          "energy_error_RMS_eV_per_atom": 4.7918994144828224e-05,
+          "passed": true,
+          "seconds": 86.16607236862183,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003309518319722926,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.2705210930750794e-06,
+          "energy_error_RMS_eV_per_atom": 0.00019245452498638309,
+          "passed": true,
+          "seconds": 42.998380184173584,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "5b72022cd74863d77bb523439dd61ab1fe11eb21b0ba41cae33b4841029384eb"
+    },
+    "LaMnO3__chgnet_efsm_seed17": {
+      "system": "LaMnO3",
+      "name": "chgnet_efsm_seed17",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.4960152179787087e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.864322781998589e-06,
+          "energy_error_RMS_eV_per_atom": 1.902426928707845e-05,
+          "passed": true,
+          "seconds": 997.5482406616211,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 0.00010621171666080897,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.0953457610501235e-05,
+          "energy_error_RMS_eV_per_atom": 8.20439246982087e-05,
+          "passed": true,
+          "seconds": 500.13815689086914,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00034254957381563145,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.792900458971013e-05,
+          "energy_error_RMS_eV_per_atom": 0.00024357643577771433,
+          "passed": true,
+          "seconds": 254.5274395942688,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "b6e675b6236e9757218cbc882e763e69b2b584cbb7094bbd0b7a35234e72327c"
+    },
+    "LaMnO3__chgnet_efsm_seed29": {
+      "system": "LaMnO3",
+      "name": "chgnet_efsm_seed29",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.5122308416669625e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.5474059770274274e-06,
+          "energy_error_RMS_eV_per_atom": 1.8406493274751062e-05,
+          "passed": true,
+          "seconds": 995.2286489009857,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 0.00010329300100053729,
+          "energy_linear_drift_eV_per_atom_per_ps": -9.924417050119657e-06,
+          "energy_error_RMS_eV_per_atom": 7.470081215591819e-05,
+          "passed": true,
+          "seconds": 494.46213841438293,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.00032969365432400366,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.713703639731253e-05,
+          "energy_error_RMS_eV_per_atom": 0.00023679773303900703,
+          "passed": true,
+          "seconds": 243.38921308517456,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "6a6b5d0bf7a28ff7d4874d53989957bc7d7ca4aef800b8f2693b1f06aad614a8"
+    },
+    "LaMnO3__chgnet_efsm_seed43": {
+      "system": "LaMnO3",
+      "name": "chgnet_efsm_seed43",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 2.2339154160277985e-05,
+          "energy_linear_drift_eV_per_atom_per_ps": -6.671531053625376e-06,
+          "energy_error_RMS_eV_per_atom": 1.3185230950148288e-05,
+          "passed": true,
+          "seconds": 979.9820380210876,
+          "n_atoms": 320
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 0.00012893318260509545,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.620236584965574e-05,
+          "energy_error_RMS_eV_per_atom": 9.570099809523525e-05,
+          "passed": true,
+          "seconds": 483.14372658729553,
+          "n_atoms": 320
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 0.0003291116787504933,
+          "energy_linear_drift_eV_per_atom_per_ps": -6.2296450680391685e-06,
+          "energy_error_RMS_eV_per_atom": 0.00021555426529696887,
+          "passed": true,
+          "seconds": 242.5158543586731,
+          "n_atoms": 320
+        }
+      },
+      "source_sha256": "7a337987761834196453f699dc7f253dbad813195f2a5630e83b67e0b9948fa1"
+    },
+    "CsPbI3_black__frozen_mace": {
+      "system": "CsPbI3_black",
+      "name": "frozen_mace",
+      "variant": "frozen_mace",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.859865899182637e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.978777844978171e-09,
+          "energy_error_RMS_eV_per_atom": 3.587456765200617e-07,
+          "passed": true,
+          "seconds": 83.26820945739746,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.343879500710244e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.2427041250641343e-08,
+          "energy_error_RMS_eV_per_atom": 1.4349376530129074e-06,
+          "passed": true,
+          "seconds": 41.86561417579651,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 9.376383682813128e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.337969482805455e-07,
+          "energy_error_RMS_eV_per_atom": 5.7397560862133395e-06,
+          "passed": true,
+          "seconds": 21.286713361740112,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "253a9ac38c2d4b85a2ea83effcc2f3ea48e867ebea1b546ce4bbf0175bab7d59"
+    },
+    "CsPbI3_black__frozen_chgnet": {
+      "system": "CsPbI3_black",
+      "name": "frozen_chgnet",
+      "variant": "frozen_chgnet",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 9.676667191982347e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.574752241707953e-09,
+          "energy_error_RMS_eV_per_atom": 3.561057933514822e-07,
+          "passed": true,
+          "seconds": 164.47050976753235,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.1678733759245006e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.8508852094099726e-08,
+          "energy_error_RMS_eV_per_atom": 1.266643419326038e-06,
+          "passed": true,
+          "seconds": 82.3372437953949,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.634745748053007e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.9339555303886022e-07,
+          "energy_error_RMS_eV_per_atom": 4.964370781271061e-06,
+          "passed": true,
+          "seconds": 42.1270751953125,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "12907d7426cebcdd6b0da63ee76f498d812e0fc6c4f56e9a3b5863a135b5ebf6"
+    },
+    "CsPbI3_black__efs_seed17": {
+      "system": "CsPbI3_black",
+      "name": "efs_seed17",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.28506326702427e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.385342523621681e-09,
+          "energy_error_RMS_eV_per_atom": 3.201201792092345e-07,
+          "passed": true,
+          "seconds": 85.99522256851196,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.1140399502073137e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.390703432885727e-08,
+          "energy_error_RMS_eV_per_atom": 1.2804127684972208e-06,
+          "passed": true,
+          "seconds": 42.729910135269165,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.457159150765392e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.385228525430381e-07,
+          "energy_error_RMS_eV_per_atom": 5.1214204815004235e-06,
+          "passed": true,
+          "seconds": 21.473875522613525,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "03020987ff49eb0b8837ec65601a0306e2d75bf0ba6b6b6be1f6104983b77f1a"
+    },
+    "CsPbI3_black__efs_seed29": {
+      "system": "CsPbI3_black",
+      "name": "efs_seed29",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 4.965819053737164e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.3496329077079752e-09,
+          "energy_error_RMS_eV_per_atom": 2.904763712343606e-07,
+          "passed": true,
+          "seconds": 83.39138627052307,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 1.9863842752876337e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.376662531438541e-08,
+          "energy_error_RMS_eV_per_atom": 1.1618507393915568e-06,
+          "passed": true,
+          "seconds": 41.689858198165894,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.946447478701657e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.805579989834159e-08,
+          "energy_error_RMS_eV_per_atom": 4.647268956187285e-06,
+          "passed": true,
+          "seconds": 21.09582233428955,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "918bcd46e87880ca112f4bfa5694c0ab49f8b788a849531198cfa6aeac9468e9"
+    },
+    "CsPbI3_black__efs_seed43": {
+      "system": "CsPbI3_black",
+      "name": "efs_seed43",
+      "variant": "efs",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.217411445102016e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.786694633679444e-09,
+          "energy_error_RMS_eV_per_atom": 3.1348398772986276e-07,
+          "passed": true,
+          "seconds": 83.22264337539673,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.087025137598175e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.552802667143724e-08,
+          "energy_error_RMS_eV_per_atom": 1.2538764854642496e-06,
+          "passed": true,
+          "seconds": 42.353915214538574,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.349072162072702e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.451336184450367e-07,
+          "energy_error_RMS_eV_per_atom": 5.015333297029073e-06,
+          "passed": true,
+          "seconds": 21.455191135406494,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "3286a778801c14723349812eca4b83307abae21640854af1b97a9e8de98874dc"
+    },
+    "CsPbI3_black__magnetic_seed17": {
+      "system": "CsPbI3_black",
+      "name": "magnetic_seed17",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.285614208538902e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.391048667079657e-09,
+          "energy_error_RMS_eV_per_atom": 3.201730490124758e-07,
+          "passed": true,
+          "seconds": 83.79969048500061,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.1142677817387323e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.3929539948079606e-08,
+          "energy_error_RMS_eV_per_atom": 1.2806241053692815e-06,
+          "passed": true,
+          "seconds": 42.27371788024902,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.458069415961944e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.3861230670522372e-07,
+          "energy_error_RMS_eV_per_atom": 5.122264769674888e-06,
+          "passed": true,
+          "seconds": 21.35762357711792,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "fc8a132d5d94e438f2d302b2c0571efefbc210f68e7fc0f02daea3866c0192a7"
+    },
+    "CsPbI3_black__magnetic_seed29": {
+      "system": "CsPbI3_black",
+      "name": "magnetic_seed29",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 4.965552302671483e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.409783373578673e-09,
+          "energy_error_RMS_eV_per_atom": 2.9039836816460165e-07,
+          "passed": true,
+          "seconds": 84.285653591156,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 1.9862741531539996e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.4006782844329282e-08,
+          "energy_error_RMS_eV_per_atom": 1.1615388153703526e-06,
+          "passed": true,
+          "seconds": 42.061511754989624,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.946007031467417e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.9014216242371706e-08,
+          "energy_error_RMS_eV_per_atom": 4.646021549602817e-06,
+          "passed": true,
+          "seconds": 21.245209217071533,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "79243d0c3c0d0a4f501a7036113f096cf910f79e3aa6e1024650f8c3d3d10a3c"
+    },
+    "CsPbI3_black__magnetic_seed43": {
+      "system": "CsPbI3_black",
+      "name": "magnetic_seed43",
+      "variant": "magnetic",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.216795893048243e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.786962077297048e-09,
+          "energy_error_RMS_eV_per_atom": 3.134325062561515e-07,
+          "passed": true,
+          "seconds": 83.94841480255127,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.0867788501632845e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.552889885751576e-08,
+          "energy_error_RMS_eV_per_atom": 1.2536704693618617e-06,
+          "passed": true,
+          "seconds": 42.08527731895447,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.348086809828459e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.4513563962042863e-07,
+          "energy_error_RMS_eV_per_atom": 5.014509004356881e-06,
+          "passed": true,
+          "seconds": 21.32882523536682,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "852674669c26fc4ce4578dee076bd4a4dd7ce9249e0d34ba8d99c68f0b785021"
+    },
+    "CsPbI3_black__auxiliary_seed17": {
+      "system": "CsPbI3_black",
+      "name": "auxiliary_seed17",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.001105489732538e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.2758550568199146e-09,
+          "energy_error_RMS_eV_per_atom": 2.972301555158752e-07,
+          "passed": true,
+          "seconds": 85.25757813453674,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.0003895131459615e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.749343321765321e-08,
+          "energy_error_RMS_eV_per_atom": 1.1888705595329012e-06,
+          "passed": true,
+          "seconds": 43.41827154159546,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.002491729275363e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.30972552680792e-08,
+          "energy_error_RMS_eV_per_atom": 4.755390389898703e-06,
+          "passed": true,
+          "seconds": 21.774769067764282,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "c20441364dc7ea1535f3f675f1db2b40f2671de7e7864d16f6c10e0fab4310f6"
+    },
+    "CsPbI3_black__auxiliary_seed29": {
+      "system": "CsPbI3_black",
+      "name": "auxiliary_seed29",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 4.99709007062421e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.336330292510972e-09,
+          "energy_error_RMS_eV_per_atom": 2.919407026853836e-07,
+          "passed": true,
+          "seconds": 85.45395517349243,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 1.9988922468350268e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.663097397955183e-09,
+          "energy_error_RMS_eV_per_atom": 1.1676937356173749e-06,
+          "passed": true,
+          "seconds": 43.09187889099121,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.99647347449195e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.120574860884946e-08,
+          "energy_error_RMS_eV_per_atom": 4.670526092735406e-06,
+          "passed": true,
+          "seconds": 21.67876672744751,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "5aaee060a0eb4b80f80e3cd989ff90c903a490878378b9dae1cee3d50227701d"
+    },
+    "CsPbI3_black__auxiliary_seed43": {
+      "system": "CsPbI3_black",
+      "name": "auxiliary_seed43",
+      "variant": "auxiliary",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.096589954511899e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.5156123224155e-09,
+          "energy_error_RMS_eV_per_atom": 3.030923992151098e-07,
+          "passed": true,
+          "seconds": 85.42983913421631,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.038695080752717e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.248528678319808e-08,
+          "energy_error_RMS_eV_per_atom": 1.2123273618936878e-06,
+          "passed": true,
+          "seconds": 42.73963236808777,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.15572020229638e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.3324386106842e-08,
+          "energy_error_RMS_eV_per_atom": 4.849274858903083e-06,
+          "passed": true,
+          "seconds": 21.62220001220703,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "9b8ce9a2349bd02bdd107ac0212414f86bf6f6e37483554e77e0345eabf82ff5"
+    },
+    "CsPbI3_black__fusion_seed17": {
+      "system": "CsPbI3_black",
+      "name": "fusion_seed17",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.001519016722966e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.159775636389836e-09,
+          "energy_error_RMS_eV_per_atom": 2.9711413167622277e-07,
+          "passed": true,
+          "seconds": 85.24363613128662,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.000555508363533e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.702666693281277e-08,
+          "energy_error_RMS_eV_per_atom": 1.1884059845408132e-06,
+          "passed": true,
+          "seconds": 42.728293895721436,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.003155324232125e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 7.120871333284517e-08,
+          "energy_error_RMS_eV_per_atom": 4.753524404504593e-06,
+          "passed": true,
+          "seconds": 21.609180450439453,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "d2167dcc0c0472eed2b2f4c6d1d798ed4602d3469c2fc1bf76acaa0edcfd4230"
+    },
+    "CsPbI3_black__fusion_seed29": {
+      "system": "CsPbI3_black",
+      "name": "fusion_seed29",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.001385372516154e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.3160072455641676e-09,
+          "energy_error_RMS_eV_per_atom": 2.9202791822371444e-07,
+          "passed": true,
+          "seconds": 85.82788944244385,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.0006105954095688e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.58284235173399e-09,
+          "energy_error_RMS_eV_per_atom": 1.168042950175939e-06,
+          "passed": true,
+          "seconds": 42.99629998207092,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.003348324070458e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.088685513252608e-08,
+          "energy_error_RMS_eV_per_atom": 4.671920951964235e-06,
+          "passed": true,
+          "seconds": 22.02257251739502,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "6a41639a184b1e7ae2645dc4fd2fabc886d354bf9fa5eed2e24849963b331033"
+    },
+    "CsPbI3_black__fusion_seed43": {
+      "system": "CsPbI3_black",
+      "name": "fusion_seed43",
+      "variant": "fusion",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.097259716535518e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.409906460739134e-09,
+          "energy_error_RMS_eV_per_atom": 3.0297536913882236e-07,
+          "passed": true,
+          "seconds": 88.09712386131287,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.0389629971084844e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.2062423853406568e-08,
+          "energy_error_RMS_eV_per_atom": 1.211859136936965e-06,
+          "passed": true,
+          "seconds": 43.27453112602234,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.156793170233101e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 9.163592670592244e-08,
+          "energy_error_RMS_eV_per_atom": 4.84740433173883e-06,
+          "passed": true,
+          "seconds": 21.84512209892273,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "1844a0cdb9516b55bcc89f35a8f8e685b00f1ec98d7a0b1cf206491be99b3013"
+    },
+    "CsPbI3_black__capacity_seed17": {
+      "system": "CsPbI3_black",
+      "name": "capacity_seed17",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 4.930990908924571e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.4098909229360144e-09,
+          "energy_error_RMS_eV_per_atom": 2.915376749080973e-07,
+          "passed": true,
+          "seconds": 85.26526188850403,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 1.972440514030893e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.398661744676815e-08,
+          "energy_error_RMS_eV_per_atom": 1.1660895796950764e-06,
+          "passed": true,
+          "seconds": 42.64743208885193,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.889406215877415e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 5.8726992344731714e-08,
+          "energy_error_RMS_eV_per_atom": 4.664167223822217e-06,
+          "passed": true,
+          "seconds": 21.651102781295776,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "9d4394925deccde2642bcfebf2ba14cd892b957a5f23c12ec1311fd4b17071e4"
+    },
+    "CsPbI3_black__capacity_seed29": {
+      "system": "CsPbI3_black",
+      "name": "capacity_seed29",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 4.966859594723871e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.701842800406558e-09,
+          "energy_error_RMS_eV_per_atom": 2.9069761184264377e-07,
+          "passed": true,
+          "seconds": 88.65596747398376,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 1.986800254982768e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.1152704583041377e-08,
+          "energy_error_RMS_eV_per_atom": 1.162728705984666e-06,
+          "passed": true,
+          "seconds": 43.889543771743774,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.948111476530073e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.740375239830893e-08,
+          "energy_error_RMS_eV_per_atom": 4.650726550114259e-06,
+          "passed": true,
+          "seconds": 22.077496767044067,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "c3de534e375a2398f5476cacd5761f756416cc25858f533550c6064f304bff85"
+    },
+    "CsPbI3_black__capacity_seed43": {
+      "system": "CsPbI3_black",
+      "name": "capacity_seed43",
+      "variant": "capacity",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 5.240405736017806e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 8.903328636451941e-09,
+          "energy_error_RMS_eV_per_atom": 3.1493416326818624e-07,
+          "passed": true,
+          "seconds": 87.66191554069519,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.0962231155330358e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.5994161222559746e-08,
+          "energy_error_RMS_eV_per_atom": 1.2596765643124202e-06,
+          "passed": true,
+          "seconds": 43.454667806625366,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 8.385867047877582e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.469936812033417e-07,
+          "energy_error_RMS_eV_per_atom": 5.0385286084996585e-06,
+          "passed": true,
+          "seconds": 22.048481225967407,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "e4c6bf09ef13c8c3222320bb819f85d5dbe9f14673413a87cef124241ecc0eb4"
+    },
+    "CsPbI3_black__chgnet_efsm_seed17": {
+      "system": "CsPbI3_black",
+      "name": "chgnet_efsm_seed17",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 9.286624962356882e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": 3.023335197031183e-08,
+          "energy_error_RMS_eV_per_atom": 5.342708948554636e-07,
+          "passed": true,
+          "seconds": 162.7196044921875,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.279410884487021e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 4.052814733026834e-08,
+          "energy_error_RMS_eV_per_atom": 1.2494055036591183e-06,
+          "passed": true,
+          "seconds": 81.62491726875305,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.960444692756141e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.681932701008419e-07,
+          "energy_error_RMS_eV_per_atom": 5.178883909674187e-06,
+          "passed": true,
+          "seconds": 41.512840032577515,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "779f1561684d89d251b6d9f7a284787eb1d96ec0b2fa7b697b47d791a81137c0"
+    },
+    "CsPbI3_black__chgnet_efsm_seed29": {
+      "system": "CsPbI3_black",
+      "name": "chgnet_efsm_seed29",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 9.212993603568975e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": -2.2155171559687533e-11,
+          "energy_error_RMS_eV_per_atom": 1.869900243241599e-07,
+          "passed": true,
+          "seconds": 163.02225184440613,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.085900329351631e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 2.2536010146112443e-08,
+          "energy_error_RMS_eV_per_atom": 1.0740476457665444e-06,
+          "passed": true,
+          "seconds": 83.47152352333069,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.704078401449266e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.5792493530058548e-07,
+          "energy_error_RMS_eV_per_atom": 4.764596457481693e-06,
+          "passed": true,
+          "seconds": 43.674126386642456,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "ec4a462645891a951d4049b2e3a4cc00252fa9baa83eb99fceba8adcb930b268"
+    },
+    "CsPbI3_black__chgnet_efsm_seed43": {
+      "system": "CsPbI3_black",
+      "name": "chgnet_efsm_seed43",
+      "variant": "chgnet_efsm",
+      "selected_timestep_fs": 1.0,
+      "identical_initial_state_verified": true,
+      "cases": {
+        "0p5fs": {
+          "timestep_fs": 0.5,
+          "energy_range_eV_per_atom": 9.48727354455059e-07,
+          "energy_linear_drift_eV_per_atom_per_ps": -3.34898822544891e-09,
+          "energy_error_RMS_eV_per_atom": 3.43541009645737e-07,
+          "passed": true,
+          "seconds": 163.54905247688293,
+          "n_atoms": 160
+        },
+        "1p0fs": {
+          "timestep_fs": 1.0,
+          "energy_range_eV_per_atom": 2.2166065978268534e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.8526305973784004e-08,
+          "energy_error_RMS_eV_per_atom": 1.2411049152967152e-06,
+          "passed": true,
+          "seconds": 81.33685159683228,
+          "n_atoms": 160
+        },
+        "2p0fs": {
+          "timestep_fs": 2.0,
+          "energy_range_eV_per_atom": 7.622266954054879e-06,
+          "energy_linear_drift_eV_per_atom_per_ps": 1.6618717435043688e-07,
+          "energy_error_RMS_eV_per_atom": 4.952050579604591e-06,
+          "passed": true,
+          "seconds": 41.30156970024109,
+          "n_atoms": 160
+        }
+      },
+      "source_sha256": "898481067e44cbd1f98d32e04a06c8c820bdbd56160750343a10e38b3d83e91d"
+    }
+  },
+  "scope": "2 ps fixed-cell NVE time-step diagnostic from identical coordinates/momenta, initial 1000 K using 3N-3 DOF. Not an equilibrated 1000 K ensemble or heating/cooling study.",
+  "audit": "Every NVE artifact hash checked; common starting coordinates/momenta across dt verified exactly; energy range/drift and 2 ps duration independently recomputed.",
+  "protocol_sha256": "7adb464b3c782a5a534a2626df1d5870fbbb5f97a8897f9063b831d3adac3fcd",
+  "completion_sha256": "b70a8f52f81f2d165c093fdc1c72ff23562c1b0f0eb95c014e8d80afbf168b10"
+}

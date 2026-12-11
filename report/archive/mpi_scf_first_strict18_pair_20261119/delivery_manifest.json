@@ -1,0 +1,24 @@
+{
+  "at_utc": "2026-11-19T04:20:42.541208+00:00",
+  "bundle": "releases/mpi_scf_first_strict18_pair_20261119/AtomLens_MPI_SCF_first_strict18_pair_evidence_20261119.zip",
+  "bundle_sha256": "0d810ca9a781c8259cd2c7c2aa7244ee63efeedb9632151ae355654987771241",
+  "bytes": 738958,
+  "content_members": 14,
+  "nested_CRC_and_member_hashes_passed": true,
+  "files": {
+    "artifacts/physical-study-20261117/qe_mpi_scf_first_strict18_pair_20261119.zip": "79fb2357a46696778b07d3a1edd3c3a5a7f62f5d2f6170a2b3f1191231dd9da3",
+    "scripts/plot_mpi_scf_three_threshold_pair_20261119.py": "c280ff9046a65cd6ea5b1616c00b1ac8cc12d1488e9a14a5ef8093344701672a",
+    "scripts/audit_qe_mpi_scf_sensitivity_20261119.py": "b11c91dfc27455c26f4837b31c01cdc1fd3fa5ccd7f87380b8a4f7039a3599cc",
+    "scripts/verify_mpi_scf_raw_case_20261119.py": "8cd6fea61667c12ce4237c1f07a5a364876ff3bb80e1fa785f628ac72904956a",
+    "scripts/diagnose_qe_mpi_scf_sensitivity_20261119.py": "97101e95025584c61e6bef40613aefbb530ee1ef3af3da1b6456c447cbe3d7d0",
+    "scripts/diagnose_qe_mpi_fftw_20261119.py": "d6e8e8dea27551d489c49fa22e342c082b5ea5e2a33365bc6175ccda4e3c56ac",
+    "releases/mpi_scf_first_strict18_pair_20261119/cross_environment_verified.json": "d0bbfaa2f11099827f2bb0bbe9092b2bfcdf8a15c5ba761a644193768fe00958",
+    "releases/mpi_scf_first_strict18_pair_20261119/local_verified.json": "8a727d8e197c0120d69ec765a59a9be7dac5be759381cc7e062c1974e2fb3010",
+    "releases/mpi_scf_first_strict18_pair_20261119/remote_verified.json": "b29257a517fa73601b20649118b370b93f213a472fa81e090cb0b60aaea3e2e9",
+    "releases/mpi_scf_first_strict18_pair_20261119/\u9996\u7ec4\u4e25\u683c\u9608\u503c\u901a\u8fc7\u7ed3\u679c.txt": "8353072b82bc97a8b84022cbce6618e4c60a2f845a860377508aa288581b7eb4",
+    "output/figures/mpi_scf_three_threshold_pair_20261119/first_pair_three_thresholds.pdf": "a60fdb17323610abab10c794c6c522e97ee83e064de480bb52244a8bce8833e4",
+    "output/figures/mpi_scf_three_threshold_pair_20261119/first_pair_three_thresholds.png": "950e2f35409cd00d5dc31000262a4171b05f5650722cf7a21ad07b53408c1aa0",
+    "output/figures/mpi_scf_three_threshold_pair_20261119/plot_data.json": "3d8453bbe16e6223ed0992f3e5cadae0c691d37ef734ec042198f6776453b6c0",
+    "output/figures/mpi_scf_three_threshold_pair_20261119/pdf_qa.json": "429905ce3bc6e06956978e0fbf589c775a6bc50f6944d6ffc868640a7f37348d"
+  }
+}

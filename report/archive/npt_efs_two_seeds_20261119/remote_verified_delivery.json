@@ -1,0 +1,64 @@
+{
+  "at_utc": "2026-11-19T03:31:55.272145+00:00",
+  "verified_files": {
+    "results/npt_efs_two_seeds_snapshot_20261119.zip": "3467e0e11df951476a6e2e45a2af934db8615fe818e0c1caf2c999eb2ca596de",
+    "scripts/snapshot_npt_comparisons_20261119.py": "0b0be8bdf0d5abf22c0d1835d82d22aa3e7bfe04bab2004f303ca76a5c893cf1",
+    "scripts/snapshot_npt_efs_two_seeds_20261119.py": "ada89066bd2aa9700cc27584f7c6096da830b162b87dc7289b3c11e650a61839",
+    "scripts/verify_npt_efs_two_seeds_20261119.py": "0d8e39eb606ffcb124f6c79f07599a111f5938d3e1869243a76a43ae85443e5a",
+    "scripts/test_npt_efs_two_seeds_20261119.py": "0ae3315913c4cb2cea5c11c63dd0a305a563a0841c8f53d21b6d46e69f72ad95",
+    "scripts/plot_npt_efs_two_seeds_20261119.py": "0296171758939133753071d98dc09475820b6a902e8cb8135da3b9d20e8be06d",
+    "reports/npt_efs_two_seeds_20261119/usage_zh.txt": "1eb2389630a876be58228b5ef90efa373fb74a421e2dd90764057bc0ea6c91cd",
+    "reports/npt_efs_two_seeds_20261119/La_two_training_seeds.pdf": "0a05a0495bb0e5d8511f776cb3d41c1d445851c4335e01caa374b957690b25f5",
+    "reports/npt_efs_two_seeds_20261119/La_two_training_seeds.png": "00da3d230f4dfe882af66b835408653cb610db049cfc62b640a8d3ba0affaf2f",
+    "reports/npt_efs_two_seeds_20261119/plot_data.json": "874086a5ff9b8b564c445383a54e97cf4c16f5a7c24a8960ced5f2f87dc42d35",
+    "reports/npt_efs_two_seeds_20261119/pdf_qa.json": "63a333f9e3a0ce1f2a7b5ffa7820f02e73e5b237f60431f75ae2e1156df19ca2"
+  },
+  "immutable_protocols_and_readme": {
+    "README.md": "efd9bbb2939195cb06094da4b156c71b4aa6d7722f49e0edd01b14879626a638",
+    "results/npt_heating_cooling_20261117/protocol.json": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+    "results/npt_full_plan_audit_20261119/protocol.json": "bccda6f614a7537f92f6e3a92252ef2ea6f5722575ad94752a588269c25340fe",
+    "results/npt_sensitivity_comparisons_20261119/protocol.json": "67e34251a5e2f0fcb252180e9b59b19c2ded19301733bda3ed3d5ca04875910a"
+  },
+  "bundle_sha256": "ea09a57c5cefac3a55f45f2da152315e2c524dc11f44b5a0070d51f23285dde5",
+  "bundle_CRC_and_all_members_passed": true,
+  "workers_observed": [
+    {
+      "pid": 4159016,
+      "expected_start_ticks": 3597884814,
+      "state": "S",
+      "start_ticks": 3597884814,
+      "cpu_ticks": 258687,
+      "cmd": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python /GenSIvePFS/users/yzhding/srt/scripts/audit_remaining_npt_cycles_20261119.py --run",
+      "matching_live_process": true
+    },
+    {
+      "pid": 4160662,
+      "expected_start_ticks": 3598243282,
+      "state": "S",
+      "start_ticks": 3598243282,
+      "cpu_ticks": 1211,
+      "cmd": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python /GenSIvePFS/users/yzhding/srt/scripts/analyze_npt_sensitivity_plan_20261119.py --run",
+      "matching_live_process": true
+    },
+    {
+      "pid": 4153165,
+      "expected_start_ticks": 3597315408,
+      "state": "R",
+      "start_ticks": 3597315408,
+      "cpu_ticks": 3577848,
+      "cmd": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/npt_heating_cooling.py --resume --tier velocity_replicates --system SrMnO3",
+      "matching_live_process": true
+    },
+    {
+      "pid": 4155103,
+      "expected_start_ticks": 3597501852,
+      "state": "R",
+      "start_ticks": 3597501852,
+      "cpu_ticks": 3485263,
+      "cmd": "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python scripts/npt_heating_cooling.py --resume --tier velocity_replicates --system LaMnO3",
+      "matching_live_process": true
+    }
+  ],
+  "SCFs_launched": 0,
+  "MD_launched": 0
+}

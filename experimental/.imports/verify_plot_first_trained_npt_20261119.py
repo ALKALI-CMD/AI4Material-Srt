@@ -1,0 +1,1 @@
+../dynamics/verify_plot_first_trained_npt.py

@@ -1,0 +1,99 @@
+
+\heading{1｜全图归因与局部删边的实验对照}
+16 份原权重 $\times$ 42 个原结构，完整 672 组；保留原两套前十边，以 33/65/129 点嵌套网格同时计算全图和删边路径。
+\begin{center}\vspace{-3mm}\includegraphics[width=.98\linewidth,height=146mm,keepaspectratio]{../../report/output/figures/attribution_path_audit_20261119/signed_paths_and_refinement.pdf}\end{center}
+\vspace{-3mm}\small
+\textbf{检查了哪些结果。}基于全部已存储节点，独立重算各路径积分；原结果复现失败 0 组，最细网格路径闭合失败 0 组，均保留原判定。这里比较的是固定模型的内部响应；重复使用相同源结构，不能视为 672 个独立材料样本。图 c 显示加密网格后结果改变了多少，不能据此给出积分误差上界。
+
+\clearpage
+\heading{2｜不同结构和模型权重下，差异有多大？}
+\begin{center}\vspace{-2mm}\includegraphics[width=.99\linewidth,height=158mm,keepaspectratio]{../../report/output/figures/attribution_path_audit_20261119/signed_gap_full_matrix.pdf}\end{center}
+\vspace{-3mm}\small
+每列固定一个原结构，每行固定一份原权重；两幅图共用带符号色标。黑点表示归因与距离基线选择同一套边，叉号保留数值失败。\textbf{原始 1344 套选边中，每套十个已存储归因值均为负；不能用符号抵消的反例直接解释这批选边结果。}
+
+\clearpage
+\heading{3｜两类积分路径的定义与实测差值}
+\small
+\begin{center}\begin{tabular}{llrrrrr}\toprule
+材料 & 选边 & \shortstack{负号端点响应\\/ 总数} & \shortstack{$|\widehat B_{129}-\widehat D|$\\中位数 / eV} & \shortstack{$|\widehat B_{129}-\widehat B_{65}|$\\中位数 / eV} & \shortstack{$|\widehat T_{129}-\widehat D|$\\最大值 / eV} & \shortstack{加密量 / 差值\\中位数}\\\midrule
+SrMnO$_3$ & 归因前十 & 192/192 & 4.61 & 0.0017009 & $1.136\times10^{-4}$ & $3.777\times10^{-4}$\\
+SrMnO$_3$ & 最短距离十边 & 192/192 & 4.6002 & 0.0017009 & $1.200\times10^{-4}$ & $3.777\times10^{-4}$\\
+LaMnO$_3$ & 归因前十 & 192/192 & 11.115 & $4.319\times10^{-4}$ & $2.428\times10^{-5}$ & $3.934\times10^{-5}$\\
+LaMnO$_3$ & 最短距离十边 & 192/192 & 4.7059 & 0.0015117 & $8.094\times10^{-5}$ & $3.245\times10^{-4}$\\
+CsPbI$_3$ & 归因前十 & 288/288 & 3.8937 & $9.103\times10^{-5}$ & $1.146\times10^{-4}$ & $1.866\times10^{-5}$\\
+CsPbI$_3$ & 最短距离十边 & 288/288 & 3.2328 & $9.176\times10^{-5}$ & $1.430\times10^{-4}$ & $2.027\times10^{-5}$\\
+\bottomrule\end{tabular}\end{center}
+\normalsize
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}
+\textbf{A．先区分数学定义与实际计算结果}
+
+固定结构与权重，$\bm g\in[0,1]^M$ 为边门控，$\bm\chi_S$ 为原选边集合的示性向量。若相关路径上 $E\in C^1$，则
+\begin{align}
+B_S&=\int_0^1\bm\chi_S^\top\nabla E(t\bm1)\,dt,\notag\\
+D_S&=E(\bm1)-E(\bm1-\bm\chi_S)\notag\\
+&=\int_0^1\bm\chi_S^\top\nabla E(\bm1-t\bm\chi_S)\,dt.\label{targets}
+\end{align}
+$\widehat B_n,\widehat T_n$ 分别为全图与删边路径的已计算积分，$\widehat D$ 为已计算的端点差。把两项相加减，可以写成
+\begin{equation}
+\widehat B_n-\widehat D=
+(\widehat B_n-\widehat T_n)+(\widehat T_n-\widehat D).\label{decomposition}
+\end{equation}
+右侧第二项检验删边路径的积分闭合；第一项比较两个路径的梯度积分。即使第二项很小，也不能把第一项等同于真实化学键能或物理因果作用。
+
+本次额外观察了
+\begin{equation}
+q_S=|\widehat B_{129}-\widehat B_{65}|.\label{empirical}
+\end{equation}
+$q_S$ 只描述这两档离散化的变化。完整性总残差、两档接近或较小的 $q_S$，都不能单独给出任意选边子集的严格积分误差界。
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}
+\textbf{B．用集合之间的混合导数表示路径差}
+
+令 $\bm\chi_{\bar S}=\bm1-\bm\chi_S$，并定义二维限制函数
+\begin{equation}
+h(x,y)=E(x\bm\chi_S+y\bm\chi_{\bar S}).\label{restricted}
+\end{equation}
+全图路径取 $x=y=t$，但 $B_S$ 仅积分所选边方向的 $h_x$；删边路径反向参数化后固定 $y=1$。若 $h\in C^2$，由微积分基本定理，
+\begin{align}
+B_S-D_S&=\int_0^1[h_x(t,t)-h_x(t,1)]\,dt\notag\\
+&=-\int_0^1\!\int_t^1 h_{xy}(t,y)\,dy\,dt.\label{triangle}
+\end{align}
+其中 $h_{xy}=\bm\chi_S^\top H_E\bm\chi_{\bar S}$。只在 $S$ 内或只在其补集内的非线性，不会独自产生这个路径差。
+\end{minipage}
+\par\small
+\textbf{这个公式能说明什么。}式\eqref{triangle}描述固定网络中两组门控之间的相互影响。对每个选边集合，本次仅计算相关路径的梯度与端点，没有直接测量 Hessian，也未建立严格积分误差界；不能把有限网格下的差值直接等同于精确混合导数积分或真实化学键相互作用。
+
+\clearpage
+\heading{4｜用解析例子检查路径差，并说明误差界的条件}
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth,height=91mm,keepaspectratio]{../../report/output/figures/attribution_path_audit_20261119/gate_space_triangle.pdf}
+
+\textbf{为何 $E$ 是标量函数，部分归因仍依赖路径？}
+$dh=h_x\,dx+h_y\,dy$ 的闭合路径积分为零；$B_S$ 只保留 $h_x\,dx$。沿图中三角形，左边界 $dx=0$，所以 Green 公式给出式\eqref{triangle}，并不违反完整梯度场的路径无关性。
+
+\textbf{解析检查。}取
+\[
+h(x,y)=-8x-3y+2xy+3x^2y-xy^2.
+\]
+精确积分给出 $B_S=-16/3$、$D_S=-4$，而三角形内 $h_{xy}=2+6x-2y$ 的积分为 $4/3$，满足 $B_S-D_S=-4/3$。加性多项式与双线性项也已用有理数独立验证；这些均是解析例，不是材料数据。
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}
+\textbf{严格误差界还需要哪些条件？}
+
+令 $f_S(t)=\bm\chi_S^\top\nabla E(t\bm1)$。若 $E\in C^3$，且有已验证的界
+\begin{equation}\begin{aligned}
+M_S&\ge\sup_{0\le t\le1}|f_S''(t)|,\\
+f_S''(t)&=\bm\chi_S^\top\nabla^3E(t\bm1)[\bm1,\bm1],
+\end{aligned}\label{third}\end{equation}
+复合梯形法对精确节点值的误差至多为 $M_S/[12(n-1)^2]$。再设每个投影导数节点误差不超过 $\varepsilon_g$，积分累加误差不超过 $\varepsilon_\Sigma$，两端总能量各有误差界 $\varepsilon_E$，减法误差界为 $\varepsilon_-$，则
+\begin{align}
+|(B_S-D_S)&-(\widehat B_n-\widehat D)|\notag\\
+&\le\frac{M_S}{12(n-1)^2}+\varepsilon_g+\varepsilon_\Sigma
+       +2\varepsilon_E+\varepsilon_-.\label{conditional}
+\end{align}
+\textbf{使用这个误差界需要满足上述条件。}本次没有验证 $M_S$、模型梯度或端点能量相对精确评价的统一误差界，因此还不能用式\eqref{conditional}给出材料计算的具体误差上界。复核器的浮点求和比较容差也不能代替这些未知量。
+
+\small\textbf{用精确算例检查公式。}采用有理数精确计算，$f(t)=t^2$ 的梯形误差在 33/65/129 点均严格等于 $2/[12(n-1)^2]$；加入同向节点误差和最不利端点误差后，达到相应条件界。这是解析验证，不是真实模型的误差测量。
+\end{minipage}
+\par\vspace{1mm}\footnotesize
+数据来源：全部原始积分节点及独立核验归档 SHA-256 前缀 \texttt{7cef21638b40}。本地再次重算全部 672 组；图表、逐组数值、源码与核验记录随附。原 18 页报告及 4 页补充保持冻结版本；本补充没有给出完整 Hessian、真实键能或独立 DFT 物理精度结论。

@@ -1,0 +1,1 @@
+../dynamics/summarize_npt_sample_snapshot.py

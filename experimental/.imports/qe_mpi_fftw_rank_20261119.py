@@ -1,0 +1,1 @@
+../dft/qe_mpi_fftw_rank.py

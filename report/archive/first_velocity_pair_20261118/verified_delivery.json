@@ -1,0 +1,33 @@
+{
+  "at_utc": "2026-11-18T15:15:03.240253+00:00",
+  "archive_sha256": "e5d50eeb83029ebdfefffc99afdf159832fc7e424d45e14d2f163d7eaa2dc8d2",
+  "archives": [
+    {
+      "label": "first_velocity_pair_figures_evidence_20261118.zip::artifacts/physical-study-20261117/npt_first_velocity_pair_20261118.zip",
+      "files": 74,
+      "sha256": "11586b1659782f81939d6b11202724a83713cb6db55daa1ca8c0747ec912381c"
+    },
+    {
+      "label": "first_velocity_pair_figures_evidence_20261118.zip::artifacts/physical-study-20261117/npt_first_velocity_geometry_20261118.zip::results/npt_first_velocity_geometry_20261118/spatial/audit_evidence.zip",
+      "files": 52,
+      "sha256": "8a032a3402fe820de6f4093ce5971d13a76c2b627cd95b27b4463cc6598dd312"
+    },
+    {
+      "label": "first_velocity_pair_figures_evidence_20261118.zip::artifacts/physical-study-20261117/npt_first_velocity_geometry_20261118.zip::results/npt_first_velocity_geometry_20261118/neighbours/audit_evidence.zip",
+      "files": 39,
+      "sha256": "744af51663d857c48ca5a95e33988dd5ad00da8fa74c62e75b3601d7c8a4a036"
+    },
+    {
+      "label": "first_velocity_pair_figures_evidence_20261118.zip::artifacts/physical-study-20261117/npt_first_velocity_geometry_20261118.zip",
+      "files": 144,
+      "sha256": "cb1176ccca7b9d124a8a8aef84c5f534f65c4ec4d65bcc3e5c6f443f33fa2664"
+    },
+    {
+      "label": "first_velocity_pair_figures_evidence_20261118.zip",
+      "files": 18,
+      "sha256": "e5d50eeb83029ebdfefffc99afdf159832fc7e424d45e14d2f163d7eaa2dc8d2"
+    }
+  ],
+  "total_archives": 5,
+  "total_members_verified": 327
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "all_fields_identical": true,
+  "scenario_count": 144,
+  "calibration_headers": 13,
+  "calibration_fields": 65,
+  "local_sha256": "12165c157d4d422a917c7f088444565b390f4fc5f8db28e9db5acc3e1af5c6a9",
+  "remote_sha256": "0e4c1952d127280af9530a2928be5213d50ba073bebc133523786ac33a7a6f13"
+}

@@ -1,0 +1,24 @@
+原生 FFTW 严格 I/O 完整面板结果
+
+2026-11-18 22:04 UTC，11 次 SCF 全部完成，工作进程和汇总进程均实际退出。
+其中 4 次复用原记录、7 次新增；八次磁性计算均达到 1e-18 Ry 自洽残差条件，Cs 三次仍使用原 1e-10 Ry 条件。
+
+原六项 I/O 比较（对比 low 与同设置重复 / minimal）
+CsPbI3_black / low_repeat: E=0 eV, Fmax=3.79840659e-12 eV/Å, Smax=1.2121526e-11 GPa；通过。
+CsPbI3_black / minimal: E=0 eV, Fmax=2.25726023e-12 eV/Å, Smax=5.7929217e-12 GPa；通过。
+SrMnO3 / low_repeat: E=2.09183781e-10 eV, Fmax=5.04376701e-09 eV/Å, Smax=2.74766979e-07 GPa；应力未通过。
+SrMnO3 / minimal: E=3.0377123e-10 eV, Fmax=6.36745357e-09 eV/Å, Smax=2.11192793e-07 GPa；应力未通过。
+LaMnO3 / low_repeat: E=1.34605216e-10 eV, Fmax=8.91120741e-09 eV/Å, Smax=2.74119882e-07 GPa；应力未通过。
+LaMnO3 / minimal: E=2.47382559e-10 eV, Fmax=5.1252038e-09 eV/Å, Smax=1.08766161e-07 GPa；应力未通过。
+
+I/O 原判据为各登记量绝对差不超过 1e-7：Cs 两项通过，Sr/La 四项应力失败，原判定保留。
+最大应力差 2.74767e-7 GPa 约为 275 Pa；这是未达到约定的数值重复性要求，不能据此推断物理误差很大，也不能拿参数收敛的另一套较宽阈值替换原判据。
+
+Sr、La 的两项 atomic 与 atomic+random 初值比较通过各自原分支条件：E/N 1e-6 eV、Fmax 1e-5 eV/Å、Smax 1e-4 GPa。分支比较和 I/O 比较使用不同条件，不可混用。
+
+本地独立重读全部十一份 XML、最终能量/力/应力文本、初始波函数信息和带符号 Hubbard 磁矩；核对输入与 XML 几何、全数组、输入/输出哈希，八项原比较逐项复算一致。
+63 成员完整原始归档：artifacts/physical-study-20261117/qe_io_strict_atomic_completed_20261119.zip
+归档 SHA-256：83b31a68ce3dee86d6e7748654fb40eb7f5c09380918ad6bd43ad4c1e4d70bb3
+复核命令：python scripts/verify_native_strict_io_20261119.py
+
+结论：仅收紧 SCF 残差并固定 atomic 初始波函数，仍不足以通过原生 FFTW 运行方式的全套 I/O 重复性条件。固定 FFTW 算法选择的另一组完整对照仍在运行；本结果不批准正式声子运行，也不是完整 DFT 精度或物理声子验证。已交付 PDF 保留原冻结时间。

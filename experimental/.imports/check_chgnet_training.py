@@ -1,0 +1,1 @@
+../training/check_chgnet_training.py

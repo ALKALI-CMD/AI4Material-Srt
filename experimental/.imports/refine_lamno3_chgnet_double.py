@@ -1,0 +1,1 @@
+../training/refine_lamno3_chgnet_double.py

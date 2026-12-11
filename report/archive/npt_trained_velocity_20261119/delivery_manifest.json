@@ -1,0 +1,38 @@
+{
+  "output\\figures\\npt_trained_velocity_20261119\\joint_and_Q2_sampling.pdf": {
+    "sha256": "cdaa21d77a325b65f23dab015493d136f6f512e0c9462428b3d743a8b162710a",
+    "remote_name": "joint_and_Q2_sampling.pdf"
+  },
+  "output\\figures\\npt_trained_velocity_20261119\\joint_and_Q2_sampling.png": {
+    "sha256": "0f06f094f35ccca01bac2b0adab3a2d6e43167ec1e91c03e5d362aeac5b9abc3",
+    "remote_name": "joint_and_Q2_sampling.png"
+  },
+  "output\\figures\\npt_trained_velocity_20261119\\source_data.json": {
+    "sha256": "c986e3826fcf07f6d49ddd5f500085c1ddc4cf0c0ae29435aba090ae55a271b8",
+    "remote_name": "source_data.json"
+  },
+  "releases\\npt_trained_velocity_20261119\\verified.json": {
+    "sha256": "c986e3826fcf07f6d49ddd5f500085c1ddc4cf0c0ae29435aba090ae55a271b8",
+    "remote_name": "verified.json"
+  },
+  "releases\\npt_trained_velocity_20261119\\\u7ed3\u679c\u4e0e\u8303\u56f4\u8bf4\u660e.txt": {
+    "sha256": "ee983a73114afa059685ea08794e072569a35b17c36ff0c2a332ed6e0de7b11c",
+    "remote_name": "usage_zh.txt"
+  },
+  "releases\\npt_trained_velocity_20261119\\archive_receipt.json": {
+    "sha256": "81173291ca2c3be89912ef8d076114f4efea516dcb2acd2dde54ea4b65ac7199",
+    "remote_name": "archive_receipt.json"
+  },
+  "releases\\npt_trained_velocity_20261119\\invocation.json": {
+    "sha256": "d4c4d1f72261cb098606b00ebe0da896bfaf9ef61622ed1538184c01a1ca41ef",
+    "remote_name": "invocation.json"
+  },
+  "scripts\\verify_plot_trained_velocity_20261119.py": {
+    "sha256": "2f02fbb64d53beeab25f175e4290651fb98fc6dd582b45060c21ef99d0697d72",
+    "remote_name": "verify_plot_trained_velocity_20261119.py"
+  },
+  "scripts\\snapshot_npt_trained_velocity_20261119.py": {
+    "sha256": "c75ef4434608437a612be9022ec9e76a878e83d4d0b99a32caa0d14cb5ea9ce2",
+    "remote_name": "snapshot_npt_trained_velocity_20261119.py"
+  }
+}

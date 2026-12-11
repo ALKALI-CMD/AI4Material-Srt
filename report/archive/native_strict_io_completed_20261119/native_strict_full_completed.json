@@ -1,0 +1,118 @@
+{
+  "at_utc": "2026-11-18T22:04:39.511566+00:00",
+  "cases": 11,
+  "decoded_cases": 11,
+  "comparisons": [
+    {
+      "system": "CsPbI3_black",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 3.7984065925565185e-12,
+        "stress_tension_positive_GPa": 1.2121526005159922e-11
+      },
+      "passed": true
+    },
+    {
+      "system": "CsPbI3_black",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 0.0,
+        "forces_eV_per_A": 2.257260230367056e-12,
+        "stress_tension_positive_GPa": 5.792921697889142e-12
+      },
+      "passed": true
+    },
+    {
+      "system": "SrMnO3",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 2.091837814077735e-10,
+        "forces_eV_per_A": 5.043767009951794e-09,
+        "stress_tension_positive_GPa": 2.747669785030382e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    },
+    {
+      "system": "SrMnO3",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 3.0377123039215803e-10,
+        "forces_eV_per_A": 6.367453572221626e-09,
+        "stress_tension_positive_GPa": 2.111927928094559e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    },
+    {
+      "system": "LaMnO3",
+      "left": "low",
+      "right": "low_repeat",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 1.3460521586239338e-10,
+        "forces_eV_per_A": 8.911207412002466e-09,
+        "stress_tension_positive_GPa": 2.74119881904511e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    },
+    {
+      "system": "LaMnO3",
+      "left": "low",
+      "right": "minimal",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 2.473825588822365e-10,
+        "forces_eV_per_A": 5.125203800463297e-09,
+        "stress_tension_positive_GPa": 1.087661609666668e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "passed": false
+    }
+  ],
+  "initializer_branch_checks": [
+    {
+      "system": "SrMnO3",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 2.582964953035116e-10,
+        "forces_eV_per_A": 5.992055093426152e-09,
+        "stress_tension_positive_GPa": 4.330984046951869e-07,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "energy_per_atom_eV": 2.582964953035116e-11,
+      "passed": true
+    },
+    {
+      "system": "LaMnO3",
+      "available": true,
+      "differences": {
+        "energy_total_eV": 1.2005330063402653e-10,
+        "forces_eV_per_A": 5.415043094481042e-09,
+        "stress_tension_positive_GPa": 2.356314787732572e-08,
+        "hubbard_3d_moment_muB": 0.0,
+        "total_magnetization_muB": 0.0
+      },
+      "energy_per_atom_eV": 1.2005330063402652e-11,
+      "passed": true
+    }
+  ],
+  "passed": false,
+  "protocol_sha256": "100b7dc487e6d2eaf3807db22212776ab6d571f7bd45252b7a48b978500a3613",
+  "scope": "Nine I/O cases plus two matched-precision branch controls. Four reused and seven new SCFs. No changed Hamiltonian, pseudopotentials, fixture geometry, k mesh, mixing, 600-step magnetic budget, original I/O limit or branch limits. Each new case starts from scratch. No automatic restart or production dispatch. Passing would validate this serialization configuration, not physical convergence or independent phonon accuracy."
+}

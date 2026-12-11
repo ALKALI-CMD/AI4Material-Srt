@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-11-19T01:04:14.640693+00:00",
+  "sha256": "bcd619775f25c4c3bd58f6d95ff3ff1a013e3a0db8f8c2e1778501d2b92165cf",
+  "files": 10,
+  "bytes": 204561,
+  "completed_groups": 10,
+  "audited_stages": 525,
+  "scope": "Three complete LaMnO3 velocity groups, including the first completed trained-weight group. Other original groups remain in the unchanged 63-group plan. Audited statistics only; raw trajectories retained in the existing cycle archives."
+}

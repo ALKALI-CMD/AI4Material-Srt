@@ -17,8 +17,9 @@ artifacts/
 releases/
 
 # Generated document builds and exports
-/output/build/
-/output/pdf/
+/report/output/build/
+/report/output/reports/*.pdf
+/report/output/pdf/
 /pdf/
 /dist/
 /tmp/
@@ -34,5 +35,7 @@ report/missfont.log
 report/previews/
 report/page-check.png
 repro/
-/docs/research_report/main.pdf
-/docs/research_report/*.out
+
+# Local experiment scripts
+/scripts/
+/docs/

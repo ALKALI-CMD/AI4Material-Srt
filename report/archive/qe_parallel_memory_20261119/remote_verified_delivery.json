@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "at_utc": "2026-11-19T06:58:52.177772+00:00",
+  "verified_files": {
+    "main.pdf": "f05eee9602f69362e7c22203db30ad1dc07abdb1f36cf32d73f29fdf8d88c0ab",
+    "source_evidence.zip": "ee9041527eff296cf5a791c918fda4b9997b805fa5249675fb19f6cd731208c7",
+    "reading_notes.txt": "d12db5c6731e878fcbc5edaf31d76e2bd82bf745d89efbfa1d2833802cbbbf98",
+    "cross_environment_verified.json": "81098e841f4d012b039fb5734c0b0205463df00a1ddcf248d7fae03bc33946bd",
+    "visual_qa.json": "e59503e859a0fac79ec416ba0fc0ed00c0939409577c67bd6f0f66ba3046729f",
+    "pdf_checks.json": "e1b0e3a585b5b8a7fc4a7c8c7f1e9e7a19eee07049bad1cd2d5702343fabc632",
+    "delivery_receipt.json": "2ee894b6f050fb4f28eab3eecce9eb7059b07added3506cfe283c498a6f34710"
+  },
+  "remote_README_unchanged": true,
+  "original_protocols_unchanged": {
+    "results/npt_heating_cooling_20261117/protocol.json": "b7b5821265720944b2bd2f5c3353fcc1062dc0d83c59a9a88f1d83ff99cd9ff3",
+    "results/npt_full_plan_audit_20261119/protocol.json": "bccda6f614a7537f92f6e3a92252ef2ea6f5722575ad94752a588269c25340fe",
+    "results/npt_sensitivity_comparisons_20261119/protocol.json": "67e34251a5e2f0fcb252180e9b59b19c2ded19301733bda3ed3d5ca04875910a",
+    "results/qe_mpi_fftw_20261119/protocol.json": "ca02a93f68ff7d40cff0f97115103ddf547594d50afe44d1158233e15b41a227"
+  },
+  "workers": [
+    {
+      "pid": 10132,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 5992,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 3651,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 3652,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 4153165,
+      "same_process_live": true,
+      "state": "R"
+    },
+    {
+      "pid": 4155103,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 4155099,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 4159016,
+      "same_process_live": true,
+      "state": "S"
+    },
+    {
+      "pid": 4160662,
+      "same_process_live": true,
+      "state": "S"
+    }
+  ],
+  "all_nine_workers_live": true
+}

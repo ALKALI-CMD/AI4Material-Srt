@@ -1,0 +1,40 @@
+{
+  "at_utc": "2026-11-18T20:56:31.471533+00:00",
+  "pdf_sha256": "0216b06db347da9f48cf1285ec100229ed163137541c86cdf5a3891f3ae9d24a",
+  "archive_sha256": "7cef21638b40db19a0b08d99de48a4c7d084078a319a4d4905f0dee255e0dc6a",
+  "archive_members_verified": 1361,
+  "complete_matrix_cases": 672,
+  "selected_sets": 1344,
+  "all_selected_sets_have_negative_original_values": true,
+  "all_signed_endpoint_responses_negative": true,
+  "all_observed_signed_path_gaps_negative": true,
+  "numbered_equation_groups": 7,
+  "rational_math_examples": 6,
+  "pages": [
+    {
+      "page": 1,
+      "rendered_png_sha256": "4d611c009fb6392b07e8215b1bf262aae9b9e08a9f672a3a08f1a016a304e9c6",
+      "text_characters": 1188,
+      "all_text_inside_page": true
+    },
+    {
+      "page": 2,
+      "rendered_png_sha256": "e8c8a92c6cfce5d858f73c234ffe2503d130e3b6c4df6647674795e944879ba0",
+      "text_characters": 1143,
+      "all_text_inside_page": true
+    },
+    {
+      "page": 3,
+      "rendered_png_sha256": "3e97e12eb6c6f7e7c0027d89689641a348d8b540659ecdd2edceef1f7925b6e3",
+      "text_characters": 1313,
+      "all_text_inside_page": true
+    },
+    {
+      "page": 4,
+      "rendered_png_sha256": "1abf934e845e528bc22a296a8d4eaad58e7ef8c9f9b61fcfccdd08bc93d9a01f",
+      "text_characters": 1145,
+      "all_text_inside_page": true
+    }
+  ],
+  "scope": "Stored gradients and endpoints, independently reduced. No model reevaluation by this verifier; no established quadrature bound or physical validation."
+}

@@ -1,0 +1,15 @@
+{
+  "at_utc": "2026-11-17T09:31:27.342158+00:00",
+  "phase": "waiting_for_locked_selection",
+  "pid": 4082753,
+  "dependency": {
+    "live": true,
+    "state": "S",
+    "command_matches": true,
+    "actual_command": [
+      "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+      "scripts/auxiliary_weight_study.py",
+      "--resume"
+    ]
+  }
+}

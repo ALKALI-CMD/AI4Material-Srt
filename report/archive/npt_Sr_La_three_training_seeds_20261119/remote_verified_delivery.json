@@ -1,0 +1,163 @@
+{
+  "at_utc": "2026-11-19T06:31:09.360801+00:00",
+  "passed": true,
+  "verified_files": {
+    "main.pdf": "3cf025fd89a4fc014978cb8f51345f4346b5067754924a32fab41f98bd5fe90e",
+    "source_evidence.zip": "e3430146219079acaa12e15ee4f2f11086f52c8b6ba42d14d8b083c67762e92e",
+    "reading_notes.txt": "8428464b70bd30dd66d4e5c87bf1ae909cb2466a64ac2d618a0df9db748797b7",
+    "cross_environment_verified.json": "40bf856faa46f3b57ad52a7f14f72fa997cef79f91a7f69fe218d2ac9a84a0c9",
+    "visual_qa.json": "a75e10aa40eb422c8c0fa9fddb3d399f8e24c3b17cdfc1307c5ad067d8549318",
+    "pdf_checks.json": "47e1aec929e2e23485b71c3f72f5df45bf6c2936638443da14f0e9da6adfbfb8",
+    "delivery_receipt.json": "d653d72c772c7341c533402edcb2ff6e681201ac1764397bc89ca093e6e12c9e"
+  },
+  "remote_README_unchanged": true,
+  "original_NPT_protocols_unchanged": true,
+  "live_original_workers": [
+    {
+      "pid": 10132,
+      "start_ticks": 3602002640,
+      "entrypoint": "diagnose_qe_mpi_fftw_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/diagnose_qe_mpi_fftw_20261119.py",
+        "--run"
+      ]
+    },
+    {
+      "pid": 5992,
+      "start_ticks": 3601680814,
+      "entrypoint": "extend_sr_kmesh_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/extend_sr_kmesh_20261119.py",
+        "--worker"
+      ]
+    },
+    {
+      "pid": 3651,
+      "start_ticks": 3601364645,
+      "entrypoint": "continue_cs_grid_reference_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/continue_cs_grid_reference_20261119.py",
+        "--worker",
+        "grid"
+      ]
+    },
+    {
+      "pid": 3652,
+      "start_ticks": 3601364650,
+      "entrypoint": "continue_cs_grid_reference_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/continue_cs_grid_reference_20261119.py",
+        "--worker",
+        "reference"
+      ]
+    },
+    {
+      "pid": 4153165,
+      "start_ticks": 3597315408,
+      "entrypoint": "npt_heating_cooling.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "velocity_replicates",
+        "--system",
+        "SrMnO3"
+      ]
+    },
+    {
+      "pid": 4155103,
+      "start_ticks": 3597501852,
+      "entrypoint": "npt_heating_cooling.py",
+      "state": "R",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "scripts/npt_heating_cooling.py",
+        "--resume",
+        "--tier",
+        "velocity_replicates",
+        "--system",
+        "LaMnO3"
+      ]
+    },
+    {
+      "pid": 4155099,
+      "start_ticks": 3597501830,
+      "entrypoint": "dispatch_npt_parallel_20261118.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/dispatch_npt_parallel_20261118.py",
+        "--run"
+      ]
+    },
+    {
+      "pid": 4159016,
+      "start_ticks": 3597884814,
+      "entrypoint": "audit_remaining_npt_cycles_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/audit_remaining_npt_cycles_20261119.py",
+        "--run"
+      ]
+    },
+    {
+      "pid": 4160662,
+      "start_ticks": 3598243282,
+      "entrypoint": "analyze_npt_sensitivity_plan_20261119.py",
+      "state": "S",
+      "live": true,
+      "actual_command": [
+        "/GenSIvePFS/users/yzhding/srt/.venv-gpu/bin/python",
+        "/GenSIvePFS/users/yzhding/srt/scripts/analyze_npt_sensitivity_plan_20261119.py",
+        "--run"
+      ]
+    }
+  ],
+  "progress": {
+    "NPT_complete_groups": 15,
+    "NPT_pending_groups": 48,
+    "NPT_audited_stages": 602,
+    "MPI_case": "SrMnO3__r2_p2_repeat1",
+    "MPI_completed": 10,
+    "MPI_QE_ranks": [
+      {
+        "rank": 1,
+        "pid": 15961,
+        "live": true,
+        "state": "R"
+      },
+      {
+        "rank": 0,
+        "pid": 15960,
+        "live": true,
+        "state": "R"
+      }
+    ],
+    "MPI_iteration": [
+      "91"
+    ],
+    "MPI_estimate": [
+      "1.3E-14 Ry"
+    ]
+  },
+  "formal_phonon_outputs_absent": true
+}

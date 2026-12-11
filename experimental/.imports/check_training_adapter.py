@@ -1,0 +1,1 @@
+../training/check_training_adapter.py

@@ -1,0 +1,29 @@
+{
+  "at_utc": "2026-11-19T04:10:39.304499+00:00",
+  "bundle": "releases/npt_two_materials_two_seeds_20261119/AtomLens_Sr_La_two_training_seeds_evidence_20261119.zip",
+  "bundle_sha256": "8f16b68f27b2f090496e1b8a6ee0823be01b08712eb57488e0625021880ccee6",
+  "bytes": 4576480,
+  "content_members": 19,
+  "nested_CRC_and_member_hashes_passed": true,
+  "files": {
+    "artifacts/physical-study-20261117/npt_two_materials_two_seeds_snapshot_20261119.zip": "1ce1e834a7b1a064a1b0eb05572b541feb96e0b9d63ffa1330f23a7e82cef206",
+    "artifacts/physical-study-20261117/npt_efs_two_seeds_snapshot_20261119.zip": "3467e0e11df951476a6e2e45a2af934db8615fe818e0c1caf2c999eb2ca596de",
+    "scripts/snapshot_npt_two_materials_two_seeds_20261119.py": "a46c0c7683e9653511167ff03dd2a8f0cb5ea2474e1c186ff743021e4536152e",
+    "scripts/verify_npt_two_materials_two_seeds_20261119.py": "fc685a7cdfb3c717fdff9300d02cb664572da8880a9370bd58d8dd1f3dff938e",
+    "scripts/test_npt_two_materials_two_seeds_20261119.py": "ba144e864ab32a37885e868c87c7d92a49d2779599567f1626a2143b2a623ddf",
+    "scripts/plot_npt_two_materials_two_seeds_20261119.py": "fcfc8431b98f2128be95aee171455fb5222a7a8feeaf17410cd1449dd490e931",
+    "scripts/snapshot_npt_comparisons_20261119.py": "0b0be8bdf0d5abf22c0d1835d82d22aa3e7bfe04bab2004f303ca76a5c893cf1",
+    "scripts/verify_npt_efs_two_seeds_20261119.py": "0d8e39eb606ffcb124f6c79f07599a111f5938d3e1869243a76a43ae85443e5a",
+    "scripts/test_npt_efs_two_seeds_20261119.py": "0ae3315913c4cb2cea5c11c63dd0a305a563a0841c8f53d21b6d46e69f72ad95",
+    "releases/npt_two_materials_two_seeds_20261119/cross_environment_verified.json": "8144e3a0939a9a779ccc93f48d355c87088a9b8bfe774b57b6dbee71281d9315",
+    "releases/npt_two_materials_two_seeds_20261119/remote_verified.json": "45a4e98a13f086472d02b143ec41ddc9f6bd54ee15d8746529b548d01a4285d6",
+    "releases/npt_two_materials_two_seeds_20261119/verified.json": "f3a9156267e31d8dc539949b4dcd894dec313033df6614c6cc56b05b23450a08",
+    "releases/npt_two_materials_two_seeds_20261119/verification_tests.txt": "e197627be2ced4ba4ea9464d652507c4da4fb875bca299a5510f85a0cd4dbb99",
+    "releases/npt_two_materials_two_seeds_20261119/两材料两个训练种子结果.txt": "210e73b1c1cc18319352dc057e5b6b72e9a401564ffa9cb2a006d1a208739724",
+    "output/figures/npt_two_materials_two_seeds_20261119/Sr_La_two_training_seeds.pdf": "fc16d34a22031eb500c3f6cc8be16e4f8679feac89f102d20130a5741d677d26",
+    "output/figures/npt_two_materials_two_seeds_20261119/SrMnO3.png": "76b57abf24777f9240c31fed70777cffb7fae7b1b466a513c24809568e823bb5",
+    "output/figures/npt_two_materials_two_seeds_20261119/LaMnO3.png": "719c15bf07d3629a0192d2ec7e7aa0a6527a14e628a6e015ec0690feeb37f24d",
+    "output/figures/npt_two_materials_two_seeds_20261119/plot_data.json": "a26a5529d18fa93f16b8116290f7957c871593ff06f7f9afa7765e9d517779b1",
+    "output/figures/npt_two_materials_two_seeds_20261119/pdf_qa.json": "c81a6e2d9c71e4f51c0aa0e0f67fecf99568b56c2184abe1d53a208ad9819f9f"
+  }
+}

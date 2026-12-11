@@ -1,0 +1,19 @@
+{
+  "source_sha256": "3945423d7eaf0cdd3031087965c4abb88a2386a43000ac221772dfaf6d8b852e",
+  "validated_inference_AST_unchanged": true,
+  "changes": "Figure element legend, periodic image endpoint markers and readable axis labels only",
+  "rendered_from_frozen_results": {
+    "chgnet__CsPbI3.png": "cfa3f3357567c1f9ab4e9029c56d3e3243acfcb2ec566fe838e95c28250ccf3c",
+    "chgnet__LaMnO3.png": "6d9ed145ea25ea84143616a1601740e1579ad9c2a500c57eb5883866ad35fc77",
+    "chgnet__SrMnO3.png": "ad90487c59727f7e5b1d779e126185471025509f01974628036a27d2dd6e872e",
+    "mace-mp__CsPbI3.png": "4e30bf938fe1408c3b9ba7c5766b5a6b3f021f365090cf67c6429794e8ca354a",
+    "mace-mp__LaMnO3.png": "a73f2eea818a6da12eba9279b46daa45dbc73d4ab09c1e71687b6fbd24eb3152",
+    "mace-mp__SrMnO3.png": "797fb2be65e6540b509261dbc33a02ada4b61f7b7f43c25e6d40dca1488842ea"
+  },
+  "visual_review_complete": true,
+  "component_tests": {
+    "local_passed": 11,
+    "remote_passed": 11
+  },
+  "visual_review": "All six updated figures inspected; element legends, periodic-image markers and labels readable."
+}

@@ -1,0 +1,8 @@
+{
+  "phase": "waiting_for_DFT_registration",
+  "pid": 4096647,
+  "live_dependencies": [
+    4096645
+  ],
+  "at_utc": "2026-11-17T09:31:27.348327+00:00"
+}

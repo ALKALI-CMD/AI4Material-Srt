@@ -1,0 +1,29 @@
+{
+  "package": {
+    "sha256": "c5994c26c1f14dc4c33267e5530e025e704745ba46431b0970b69d587c53257d",
+    "bytes": 7880471,
+    "members": 72,
+    "all_member_hashes_verified": true,
+    "weights_included": false
+  },
+  "recursive_archives": [
+    {
+      "name": "AtomLens_\u7ed3\u6784\u6587\u4ef6\u5f52\u56e0\u5de5\u5177\u4e0e\u793a\u4f8b_20261119.zip",
+      "members": 72
+    },
+    {
+      "name": "AtomLens_\u7ed3\u6784\u6587\u4ef6\u5f52\u56e0\u5de5\u5177\u4e0e\u793a\u4f8b_20261119.zip!releases/structure_file_cli_20261119/validation/source_snapshot.zip",
+      "members": 10
+    },
+    {
+      "name": "AtomLens_\u7ed3\u6784\u6587\u4ef6\u5f52\u56e0\u5de5\u5177\u4e0e\u793a\u4f8b_20261119.zip!artifacts/structure_file_cli_validation_20261119.zip",
+      "members": 47
+    },
+    {
+      "name": "AtomLens_\u7ed3\u6784\u6587\u4ef6\u5f52\u56e0\u5de5\u5177\u4e0e\u793a\u4f8b_20261119.zip!artifacts/structure_file_cli_validation_20261119.zip!source_snapshot.zip",
+      "members": 10
+    }
+  ],
+  "remote_installed_entry_matches_package": true,
+  "frozen_README_sha256": "efd9bbb2939195cb06094da4b156c71b4aa6d7722f49e0edd01b14879626a638"
+}

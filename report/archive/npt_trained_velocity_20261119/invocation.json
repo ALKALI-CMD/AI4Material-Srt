@@ -1,0 +1,19 @@
+{
+  "at_utc": "2026-11-19T01:55:53.452709+00:00",
+  "wrapper_sha256": "c75ef4434608437a612be9022ec9e76a878e83d4d0b99a32caa0d14cb5ea9ce2",
+  "historical_source_sha256": "0b0be8bdf0d5abf22c0d1835d82d22aa3e7bfe04bab2004f303ca76a5c893cf1",
+  "explicit_output": "results/npt_trained_velocity_snapshot_20261119",
+  "required_complete_groups": [
+    "velocity_replicates__LaMnO3__efs_seed17",
+    "velocity_replicates__LaMnO3__frozen_chgnet",
+    "velocity_replicates__LaMnO3__frozen_mace",
+    "velocity_replicates__SrMnO3__efs_seed17",
+    "velocity_replicates__SrMnO3__frozen_chgnet",
+    "velocity_replicates__SrMnO3__frozen_mace"
+  ],
+  "archive_sha256": "2b6205499f8f79f2b3a6ba18a3988788a35daae94b17fcfb95b635e67ea70ddb",
+  "archive_receipt_sha256": "81173291ca2c3be89912ef8d076114f4efea516dcb2acd2dde54ea4b65ac7199",
+  "SCFs_launched": 0,
+  "MD_launched": 0,
+  "scope": "New snapshot destination; unchanged full 63-group plan and original acceptance flags."
+}

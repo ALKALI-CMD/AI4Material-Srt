@@ -1,0 +1,37 @@
+{
+  "joint_and_Q2_sampling.png": {
+    "local_path": "D:\\26autumn\\srt\\output\\figures\\npt_first_trained_velocity_20261119\\joint_and_Q2_sampling.png",
+    "sha256": "4b32083c09a5e5ebdc1131f32bd332bba48a071c2234290915e35d24c36e1a9b",
+    "bytes": 254802
+  },
+  "joint_and_Q2_sampling.pdf": {
+    "local_path": "D:\\26autumn\\srt\\output\\figures\\npt_first_trained_velocity_20261119\\joint_and_Q2_sampling.pdf",
+    "sha256": "94aa11eb27a71c2ff5a49fc914e93aa9e212a1431f2e6fbc303a2f84370edd0a",
+    "bytes": 89300
+  },
+  "source_data.json": {
+    "local_path": "D:\\26autumn\\srt\\output\\figures\\npt_first_trained_velocity_20261119\\source_data.json",
+    "sha256": "dd8c04525ef8afdd03b43786369a8d6c4e152e30356dec8391fd8bfd4be414b5",
+    "bytes": 4273
+  },
+  "verified.json": {
+    "local_path": "D:\\26autumn\\srt\\releases\\npt_first_trained_velocity_20261119\\verified.json",
+    "sha256": "dd8c04525ef8afdd03b43786369a8d6c4e152e30356dec8391fd8bfd4be414b5",
+    "bytes": 4273
+  },
+  "README_zh.txt": {
+    "local_path": "D:\\26autumn\\srt\\releases\\npt_first_trained_velocity_20261119\\结果说明.txt",
+    "sha256": "e380c043a0cac3a8cfdd37dd567e332b98410e918d12873c195e223f8c8f15e5",
+    "bytes": 3277
+  },
+  "verify_plot_first_trained_npt_20261119.py": {
+    "local_path": "D:\\26autumn\\srt\\scripts\\verify_plot_first_trained_npt_20261119.py",
+    "sha256": "3d8c486cd83161d2e6dfa6ed790df39d97ef654a86f9ff0d7e6c2c650ac62deb",
+    "bytes": 13067
+  },
+  "archive_receipt.json": {
+    "local_path": "D:\\26autumn\\srt\\artifacts\\physical-study-20261117\\npt_first_trained_velocity_20261119_receipt.json",
+    "sha256": "39fea6c50173652875314984fdf26f345d1a61c02e7e2fd4ae77a3b3c3286ee5",
+    "bytes": 465
+  }
+}
