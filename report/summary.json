@@ -1,0 +1,51 @@
+{
+  "stability": {
+    "mace-mp": {
+      "n_comparisons": 90,
+      "rho_median": 0.9655198917532691,
+      "rho_min": 0.9230521032864991,
+      "jaccard_median": 0.29166666666666663,
+      "key_overlap_min": 0.9899328859060402
+    },
+    "chgnet": {
+      "n_comparisons": 90,
+      "rho_median": 0.9714512652229901,
+      "rho_min": 0.919601148405484,
+      "jaccard_median": 0.48351648351648346,
+      "key_overlap_min": 0.9899328859060402
+    }
+  },
+  "summary": {
+    "mace-mp": {
+      "n": 120,
+      "residual_median": 0.00014571506585312404,
+      "residual_max": 0.00021083480862129955,
+      "tolerance_pass": 120,
+      "points_max": 33,
+      "channel_sum_max": 6.661338147750939e-16,
+      "symmetry_energy_max": 1.4210854715202004e-14,
+      "symmetry_attr_max": 5.828670879282072e-15,
+      "symmetry_complete": true,
+      "faithfulness_cases": 12,
+      "top_random_positive_k10": 12,
+      "top_random_mean_difference_k10": 4.739029263341355
+    },
+    "chgnet": {
+      "n": 120,
+      "residual_median": 0.0004977957914720229,
+      "residual_max": 0.0009919962007863543,
+      "tolerance_pass": 120,
+      "points_max": 65,
+      "channel_sum_max": null,
+      "symmetry_energy_max": 9.5367431640625e-06,
+      "symmetry_attr_max": 3.0429418984567747e-06,
+      "symmetry_complete": true,
+      "faithfulness_cases": 12,
+      "top_random_positive_k10": 12,
+      "top_random_mean_difference_k10": 4.283224622408548
+    }
+  },
+  "bootstrap_seed": 1234,
+  "bootstrap_draws": 4000,
+  "bootstrap_scope": "descriptive structure-resampling interval of the fixed 12-case panel; not a population confidence claim"
+}

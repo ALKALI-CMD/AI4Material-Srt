@@ -29,3 +29,9 @@ releases/
 *.fdb_latexmk
 *.fls
 *.log
+# Local report previews and temporary exports
+report/compile-output.txt
+report/missfont.log
+report/previews/
+report/page-check.png
+repro/

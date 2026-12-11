@@ -1,0 +1,25 @@
+{
+  "mace-mp": {
+    "matrix_coverage": true,
+    "sample_identity": true,
+    "residual_recomputed": true,
+    "symmetry_full_alignment": true,
+    "max_relative_residual": 0.00021083480862129955,
+    "under_target": true,
+    "source_sha256": "6713e298e674d7428473fea9ded95d9c9900032285c32831406c69081c01395b"
+  },
+  "chgnet": {
+    "matrix_coverage": true,
+    "sample_identity": true,
+    "residual_recomputed": true,
+    "symmetry_full_alignment": true,
+    "max_relative_residual": 0.0009919962007863543,
+    "under_target": true,
+    "source_sha256": "6713e298e674d7428473fea9ded95d9c9900032285c32831406c69081c01395b"
+  },
+  "channels": {
+    "complete_width": 2048,
+    "n_cases": 12,
+    "sum_max_error": 6.661338147750939e-16
+  }
+}

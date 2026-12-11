@@ -1,0 +1,162 @@
+% Compile with XeLaTeX twice. No BibTeX, Biber, or external fonts required.
+\documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref,float}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\graphicspath{{figures/}}
+\title{预训练力场的结构与消息归因\\CsPbI$_3$ 扩展验证实验报告}
+\author{SRT 项目：AtomLens}
+\date{2026 年 10 月 12 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+本实验围绕 MACE-MP 与 CHGNet 的模型归因开展补充验证。工作包括修正消息通道切片、建立分层通道门控、统一 CHGNet 总能量口径，以及扩大结构样本和干预对照。结构矩阵包含 120 个构型，两模型分别计算，共 240 个模型--结构组合；此外开展积分收敛、周期对齐后的几何对称性检查和最高 1080 原子的固定几何尺寸比较。报告从原始 JSON 自动生成数值表和图，避免沿用早期通道分析中尚未正确分块的结果。研究对象是模型对人工干预的响应。没有独立 DFT 标签，本实验不评价预训练力场的物理精度，也不将消息归因解释为真实键能。
+\end{abstract}
+\tableofcontents
+
+\section{研究问题与范围}
+已有工作采用公开预训练力场 MACE 与 CHGNet\cite{mace,chgnet} 分析八面体倾斜和碘空位。早期实验主要集中在一个理想超胞，难以判断归因在结构变化下是否稳定；中文说明中的部分表述也超出了数据能够支持的范围。此次扩展保留力场归因任务，不增加未经定义的识别分类任务，也没有重新训练预训练力场。评价问题如下：
+\begin{enumerate}
+\item 消息门控能否恢复正常模型，并满足归因积分的完备性？
+\item 角动量通道是否完整覆盖张量，分层归因的和是否等于整边归因？
+\item 在倾斜、应变、位置扰动和空位条件下，排名能否预测实际门控响应？
+\item 数值结果是否对积分点数、几何变换和超胞尺寸保持可解释的一致性？
+\end{enumerate}
+这些问题涉及模型计算的一致性和归因方法的有效范围，不能单独回答材料真实缺陷的热力学性质。
+
+\section{方法}
+\subsection{归因目标和基线}
+对于固定结构 $R$，给每个无向周期性边 $p$ 的消息乘标量门 $g_p$。两个有向边 $(i,j,s)$ 与 $(j,i,-s)$ 共用一个门，其中 $s$ 是晶胞镜像位移。归因采用积分梯度方法\cite{ig}，使用共同的直线路径 $g_p(\alpha)=\alpha$：
+\begin{equation}
+ A_p=\int_0^1\frac{\partial E(R,g(\alpha))}{\partial g_p}\,d\alpha .
+\end{equation}
+计算对象为整个结构的总能量，单位 eV。完备性残差和相对残差分别定义为
+\begin{equation}
+ \epsilon=\sum_p A_p-[E(R,1)-E(R,0)],\qquad
+ \epsilon_{\rm rel}=\frac{|\epsilon|}{\max(|E(R,1)-E(R,0)|,10^{-12})}.
+\end{equation}
+全关状态是人为的计算基线，不等同于真实孤立原子的能量。门控描述模型消息的变化，不应理解成化学实验中的断键操作。
+
+MACE 的门插入每层交互的 \texttt{conv\_tp} 输出。CHGNet 的门作用于 \texttt{bond\_weights\_ag/bg}。两者不是完全相同的网络干预；相同的原子对集合也不能保证内部语义相同。CHGNet 默认输出每原子能量，所有干预结果按当前结构的原子数换算为总能量：
+\begin{equation} E_{\rm total}=N E_{\rm per\ atom}.\end{equation}
+完美结构与空位结构必须分别使用各自的 $N$，不能给差分结果统一乘一个常数。
+
+\subsection{完整通道与独立分层门控}
+不可约表示的 $l$ 块若含 $m_l$ 个副本，平坦输出中该块的宽度为 $m_l(2l+1)$。早期代码只使用 $m_l$，因而没有覆盖完整的磁量子分量。修正后，一个 $l$ 块中的全部分量共用标量门，保持该块的旋转变换规则。真实 MACE 输出为
+\begin{equation}
+128\times0e+128\times1o+128\times2e+128\times3o,
+\end{equation}
+对应宽度 128、384、640、896，总计 2048。
+
+新门控使用 $g_{p,t,l}$，分别对应边、交互层和角动量块。全部门共同沿 $0\to1$ 变化，但梯度对各门分别计算，因此链式法则给出
+\begin{equation}
+ A_p=\sum_{t,l}A_{p,t,l}
+\end{equation}
+（使用相同积分点时，只有浮点运算误差）。这一等式需要实际检查，不能仅凭设计认为成立。
+
+图中的通道占比使用 $\sum_p|A_{p,t,l}|/\sum_{p,t,l}|A_{p,t,l}|$，各块之和为 1。它是归因绝对值的归一化比例；符号抵消意味着它不等于某种物理能量份额。
+
+\subsection{忠实性对照}
+按 $|A_p|$ 排序，关闭前 $k$ 条边，记录
+\begin{equation}D_k=|E(R,g^{(k)})-E(R,1)|.\end{equation}
+对照包括随机边、最短距离边、MACE 第一层消息总范数最大的边，以及归因最低的边。每个 $k$ 随机重复 30 次，保留单次响应。随机种子固定；未对结果选择有利的随机重复。
+
+图中阴影为固定 12 案例面板上的结构重采样区间，4000 次 bootstrap，种子 1234。它用于描述本面板内平均值对结构选择的敏感性，不是对未知材料总体的置信声明。每条边存在空间和网络依赖，不能把全部边当作独立统计样本。
+
+\section{实验设计和复现}
+\begin{table}[H]\centering
+\caption{预先固定的扩展实验矩阵。}
+\begin{tabular}{ll}\toprule
+维度 & 设置\\\midrule
+倾斜角 & $0,4,8,12,16$ 度\\
+各向同性线性应变 & $-2\%,0,+2\%$\\
+位置扰动 & 无扰动；$\sigma=0.03$ Å，种子 17、29、43\\
+结构 & 完美、删除第一个碘的空位结构\\
+超胞 & $2\times2\times2$，分别 40、39 个原子\\
+模型 & MACE-MP small、CHGNet v0.3.0\\
+积分 & 梯形积分，初始 33 点，必要时增至 65、129 点\\
+数值目标 & $\epsilon_{\rm rel}\leq10^{-3}$，未满足时保留失败结果\\
+对照面板 & 应变 0，角度 0、8、16，扰动无/种子17，两种结构\\
+尺寸比较 & $n=2,3,4,5,6$；完美结构最多 1080 原子\\\bottomrule
+\end{tabular}\end{table}
+同一完美/空位配对共享位置扰动，然后删除碘原子。随机位移不对应一个明确的热力学温度。构型由程序构造，没有进行几何弛豫。倾斜模式也只是规定的畸变，不代表每个角度对应一个平衡相。
+
+实验在 CPU 上运行，每进程两个计算线程（尺寸检查为一个线程）。MACE 使用 float64，CHGNet 使用 float32，两者积分误差与计算精度不同。包版本、实际 dtype、源代码哈希和模型 state-dict 哈希记录在各模型的 \texttt{manifest.json} 中。结果按构型单独保存，可断点续算；历史 case1--case3 输出保留，不混入修正后的数值统计。
+
+单独对角度 0 和 16 的空位结构计算 9、17、33、65、129 点收敛序列；对含扰动的角度 0、16 完美/空位结构检查三维整体旋转、平移和原子重编号。对齐身份包含晶胞镜像，避免扩胞中同一原子对的多个周期边混淆。
+
+\section{结果}
+\input{findings.tex}
+\subsection{积分完备性与收敛}
+\begin{table}[H]\centering\small
+\caption{扩展矩阵的相对残差统计。数值由原始数据生成；达标数量不是物理准确率。}
+\input{metrics.tex}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{completeness.pdf}
+\caption{左：每个模型的 120 个相对残差按大小排列。右：两个代表性空位结构的积分点数收敛。虚线为预设的 $10^{-3}$ 数值目标。排序图不保留结构身份；身份与参数可在原始记录中核查。}
+\end{figure}
+残差衡量积分与门控能量摆幅的一致性。即使残差足够小，基线的物理含义、不同路径的归因差异和分布外干预风险仍然存在。
+
+\subsection{对照实验}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{faithfulness.pdf}
+\caption{选定的 12 案例面板中关闭前 $k$ 条边的平均总能量响应。随机对照为每案例每个 $k$ 的 30 次均值；阴影表示固定面板的描述性重采样区间。消息范数对照只适用于 MACE，不将两个架构的内部范数直接比较。}
+\end{figure}
+在 k=10 时，MACE 的 top-k、随机、距离和消息范数对照的面板均值分别为 5.456、0.717、4.065、4.058 eV；CHGNet 的前三项分别为 4.578、0.295、2.438 eV。两模型各有 8/12 个案例的 top-k 响应超过距离对照，而不是全部案例。因此结果支持本面板的平均区分能力，不支持逐结构的绝对优势。归因排序要同时与距离和消息范数比较，而不只是比随机大。模型中边与边存在非线性交互，多个门同时关闭的响应也不等于单条边响应的简单求和；曲线因此不一定严格单调。总能量归因的忠实性通过，也不能证明它能够定位缺陷。
+
+\subsection{位置扰动下的排序稳定性}
+每个模型有 90 次有扰动与无扰动构型的配对比较，保持角度、应变及缺陷状态相同。匹配共同的周期边后，比较带符号归因的 Spearman 以及绝对值排名前十的 Jaccard。拓扑变化导致的边覆盖率另行保存，不将未匹配的边当作零误差。
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{stability.pdf}
+\caption{90 次配对扰动的分布，散点为各次比较，小提琴为分布展示。多个比较共享基础结构，因此它们并非 90 个完全独立的材料样本。高总体相关不保证前十名集合不变，对称结构中的接近并列也会影响集合重合。}
+\end{figure}
+MACE 和 CHGNet 的配对 Spearman 中位数分别为 0.966、0.971，但 Top-10 Jaccard 中位数只有 0.292、0.484。这说明总体排序相关较高时，最前面的少数边仍然会更换，不宜将局部排名描述为完全稳定。
+
+\subsection{结构变化和通道分解}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{energy_surface.pdf}
+\caption{无随机位移的完美结构，比较不同线性应变下的倾斜能量曲线。每条曲线以自己的零倾斜能量为基线，再除以 8，使用每化学式单位口径。图表示未弛豫构型上的模型响应，不是相变自由能。}
+\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.92\textwidth]{channels.pdf}
+\caption{正确分块和独立分层门控后的绝对归因占比。每个案例先归一化，再对 12 案例求平均。旧的通道范数和门控结果没有完整覆盖输出，因此不用于解释本图。}
+\end{figure}
+层/通道加和一致性以及几何变换的最大误差记录在随包提供的 \texttt{summary.json}。高阶块参与某个构型的归因，并不足以证明它普遍主导特定化学机制。后续若要解释结构与通道之间的关系，还需要区分符号、元素、距离和构型之间的混杂。
+
+\subsection{尺寸比较与空间图}
+\begin{figure}[H]\centering\includegraphics[width=.92\textwidth]{size.pdf}
+\caption{固定几何结构下的 $E_{\rm vac}-E_{\rm perfect}+E_{I_2}/2$。仅比较模型在所选分子参考下的尺寸依赖，不将其宣称为经过验证的碘富条件缺陷形成能。}
+\end{figure}
+有限作用范围模型在未弛豫结构上表现出局域响应，是尺寸变化较小的一个可能原因。它不能排除真实缺陷的长程弹性、电荷和介电效应。奇数尺寸用于理想立方结构的尺寸检查，没有使用棋盘式倾斜模式。
+\begin{figure}[H]\centering\includegraphics[width=.92\textwidth]{structure.pdf}
+\caption{8 度倾斜、含随机位移的空位构型。红线显示 MACE 归因绝对值最大的 20 条周期边，线宽按归因大小缩放；周期边终点按晶胞镜像展开。该图展示的是总能量归因，不是缺陷位置的监督学习预测。}
+\end{figure}
+
+\section{局限和完成情况}
+本次交付完成了扩大样本下的模型归因数值验证、对照计算、原始结果归档及可编译报告。没有新增监督训练，因为继续研究力场归因已得到任务确认，且没有提供可靠的独立能量/力标签。随意使用预训练模型自己产生的标签训练另一个模型，不能增加独立物理证据。
+
+物理层面仍存在明确边界：只有 CsPbI$_3$ 一个材料族；结构未弛豫；扰动样本不是独立实验测量；没有 DFT 真值；$I_2$ 模型参考可能不准确；门控引入训练分布之外的中间状态。不同模型的一致性也可能源于共有偏差。应把结果称为可复核的归因实验，而非真实键能、真实缺陷形成能或跨材料的泛化证明。
+
+更深入的材料结论需要独立 DFT 参照、弛豫和更广材料样本。本报告不把这些缺失项伪装成已经完成的验证。
+
+\section{运行与本地编译}
+将整个 \texttt{report} 目录保留在同一位置，运行：
+\begin{verbatim}
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+\end{verbatim}
+TeX Live 或 MiKTeX 需要中文 ctex、Fandol 字体及常见宏包。无需 BibTeX/Biber，也不依赖操作系统专用字体。图均提供 PDF 矢量版与 PNG 预览版。
+
+完整复现需要仓库源码和模型依赖，使用如下命令：
+\begin{verbatim}
+PYTHONPATH=src python scripts/run_validation.py --model mace-mp
+PYTHONPATH=src python scripts/run_validation.py --model chgnet
+PYTHONPATH=src python scripts/run_size_validation.py
+python scripts/build_validation_report.py
+\end{verbatim}
+环境与权重校验值见 \texttt{results/validation/}。对新结果的判断应查看 \texttt{audit.json} 和原始数值，而不能仅凭编译成功或测试通过。
+
+\begin{thebibliography}{9}
+\bibitem{mace} Batatia I., Kovács D. P., Simm G. N. C., et al. MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields. NeurIPS, 2022. \url{https://arxiv.org/abs/2206.07697}.
+\bibitem{chgnet} Deng B., Zhong P., Jun K., et al. CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling. Nature Machine Intelligence, 2023. \url{https://arxiv.org/abs/2302.14231}.
+\bibitem{ig} Sundararajan M., Taly A., Yan Q. Axiomatic Attribution for Deep Networks. ICML, 2017, 3319--3328. \url{https://proceedings.mlr.press/v70/sundararajan17a.html}.
+\bibitem{implementation} MACE and CHGNet official source repositories. \url{https://github.com/ACEsuit/mace}; \url{https://github.com/CederGroupHub/chgnet}. 本实验安装版本分别为 mace-torch 0.3.10、chgnet 0.4.0；具体预训练权重见运行 manifest。
+\end{thebibliography}
+\end{document}

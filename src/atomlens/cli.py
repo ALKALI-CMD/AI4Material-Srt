@@ -946,9 +946,9 @@ def run_channel_gating(n_supercell: int, vacancy: bool, steps: int, device: str,
     channels = gate_result["channels"]
     rows = []
     for layer_index, layer in enumerate(channel_result["layers"]):
-        for name in channels:
-            attr_c = np.abs(gate_result["attribution_per_channel"][name])
-            norm_c = per_pair(layer["edge_l_norms"][int(name[1:])])
+        for channel_index, name in enumerate(channels):
+            attr_c = np.abs(gate_result["attribution_per_layer_channel"][:, layer_index, channel_index])
+            norm_c = per_pair(layer["edge_l_norms"].get(int(name[1:]), np.zeros(len(pair_ids))))
             share = float(attr_c.sum() / max(abs_total.sum(), 1e-30))
             rows.append(
                 {

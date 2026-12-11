@@ -1,0 +1,14 @@
+# Exact package versions used for the CPU validation; torch includes local build tag.
+torch==2.13.0
+mace-torch==0.3.10
+chgnet==0.4.0
+e3nn==0.4.4
+numpy==1.26.4
+scipy==1.17.1
+ase==3.29.0
+matplotlib==3.11.2
+pymatgen==2026.9.24
+pymatgen-core==2026.10.2
+torchmetrics==1.9.0
+opt-einsum-fx==0.1.4
+matscipy==1.1.1

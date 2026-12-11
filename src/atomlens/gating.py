@@ -202,11 +202,12 @@ def edge_gate_integrated_gradients(
             g = torch.full((n_pairs,), float(alpha), dtype=dtype, device=device, requires_grad=True)
             gater.set_edge_gate(g[pair_ids_t])
             energy = model(data, training=False, compute_force=False)["energy"].sum()
-            energy.backward()
-            grads[step] = g.grad.detach().cpu().numpy()
+            gradient, = torch.autograd.grad(energy, g)
+            grads[step] = gradient.detach().cpu().numpy()
 
         # 沿 alpha 积分(梯形公式)。路径从 0 到 1,乘的系数就是 1。
-        attribution = np.trapz(grads, x=alphas, axis=0)
+        trapezoid = getattr(np, "trapezoid", None) or np.trapz
+        attribution = trapezoid(grads, x=alphas, axis=0)
     finally:
         gater.remove()
 
@@ -315,8 +316,12 @@ def rotation_consistency(calc, atoms: Atoms, angle_degrees: float = 37.0) -> dic
 
     idx_i_a, idx_j_a, _ = pair_distances(calc, atoms, result_a["pair_ids"])
     idx_i_b, idx_j_b, _ = pair_distances(calc, rotated_z(atoms, angle_degrees), result_b["pair_ids"])
-    values_a = {(int(idx_i_a[p]), int(idx_j_a[p])): float(result_a["attribution"][p]) for p in range(result_a["n_pairs"])}
-    values_b = {(int(idx_i_b[p]), int(idx_j_b[p])): float(result_b["attribution"][p]) for p in range(result_b["n_pairs"])}
+    data_a, _ = _batch_and_pair_info(calc, atoms)
+    data_b, _ = _batch_and_pair_info(calc, rotated_z(atoms, angle_degrees))
+    keys_a = canonical_pair_keys(result_a["pair_ids"], *edge_index_shifts(data_a))
+    keys_b = canonical_pair_keys(result_b["pair_ids"], *edge_index_shifts(data_b))
+    values_a = dict(zip(keys_a, result_a["attribution"], strict=True))
+    values_b = dict(zip(keys_b, result_b["attribution"], strict=True))
     if len(values_a) != result_a["n_pairs"] or len(values_b) != result_b["n_pairs"]:
         raise RuntimeError("duplicate atom pairs in edge list, cannot align attributions")
     common = sorted(set(values_a) & set(values_b))

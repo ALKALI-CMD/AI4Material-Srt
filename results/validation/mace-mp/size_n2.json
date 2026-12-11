@@ -1,0 +1,13 @@
+{
+  "n": 2,
+  "atoms_perfect": 40,
+  "atoms_vacancy": 39,
+  "mu_I_model_eV": -1.3008501891606308,
+  "energy_perfect": -113.40142131608035,
+  "energy_vacancy": -111.05047382597105,
+  "unrelaxed_reference_energy": 1.0500973009486607,
+  "gate_points": 33,
+  "gate_relative_residual": 0.00014968121146219956,
+  "gate_pair_count": 290,
+  "seconds": 8.418493509292603
+}

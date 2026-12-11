@@ -35,6 +35,15 @@ python -m pytest -q tests tools/structure_attribution/test_attribute_structure.p
 
 积分完整性、重复性和接口检查通过，不等于模型物理准确，也不等于归因排序最优。历史状态以各证据的时间和适用范围为准；本次目录整理没有重新运行远端实验。
 
+## 扩展归因验证报告
+
+扩展验证使用 120 个 CsPbI3 构型，比较 MACE 和 CHGNet，并检查积分收敛、随机/距离/范数干预对照、分层通道加和、周期对齐后的对称性和最高 1080 原子的尺寸效应。
+
+- [LaTeX 报告源码](report/main.tex)、[编译说明](report/README.md)和[报告 PDF](report/main.pdf)。
+- [原始验证数据](results/validation/)及[运行脚本](scripts/run_validation.py)、[图表生成](scripts/build_validation_report.py)、[独立覆盖核查](scripts/audit_validation.py)。
+
+该工作继续研究预训练力场归因；没有独立 DFT 标签，因此不据此宣称物理预测精度得到验证。
+
 ## 项目结构
 
 | 路径 | 用途 |

@@ -26,8 +26,8 @@ def _irreps_l_blocks(irreps) -> list[tuple[int, int, int]]:
     blocks = []
     start = 0
     for mul, ir in irreps:
-        blocks.append((int(ir.l), start, int(mul)))
-        start += mul
+        blocks.append((int(ir.l), start, int(mul * ir.dim)))
+        start += mul * ir.dim
     return blocks
 
 
@@ -58,9 +58,12 @@ def mace_message_channel_norms(calc, atoms: Atoms) -> dict:
         def make_hook(container, blocks):
             def hook(module, inputs, output):
                 messages = output.detach()
+                if messages.ndim != 2 or messages.shape[1] != sum(width for _, _, width in blocks):
+                    raise ValueError("conv_tp output does not match the flat irreps layout")
                 per_l = {}
-                for l, start, mul in blocks:
-                    block = messages[:, start : start + mul]
+                for l in sorted({l for l, _, _ in blocks}):
+                    block = torch.cat([messages[:, start:start + width]
+                                       for label, start, width in blocks if label == l], dim=1)
                     per_l[l] = block.pow(2).mean(dim=1).sqrt().cpu().numpy()
                 container["per_l"] = per_l
                 # 整条消息的均方根范数(所有通道一起算),给相关性分析用

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "angles": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "strains": [
+      -0.02,
+      0,
+      0.02
+    ],
+    "seeds": [
+      null,
+      17,
+      29,
+      43
+    ],
+    "sigma": 0.03,
+    "n": 2,
+    "initial_points": 33,
+    "max_points": 129,
+    "residual_target": 0.001,
+    "random_repeats": 30,
+    "ks": [
+      5,
+      10,
+      20
+    ]
+  },
+  "model": "chgnet",
+  "source_sha256": "6713e298e674d7428473fea9ded95d9c9900032285c32831406c69081c01395b",
+  "state_dict_sha256": "818dbd975187b2df03eb56d0c4f28fdd3bd05aa97758b2c530be80b72cfdc335",
+  "environment": {
+    "python": "/GenSIvePFS/users/yzhding/srt/.venv/bin/python",
+    "python_version": "3.12.1 | packaged by Anaconda, Inc. | (main, Jan 19 2024, 15:51:05) [GCC 11.2.0]",
+    "platform": "Linux-5.4.250-2-velinux1u1-amd64-x86_64-with-glibc2.35",
+    "packages": {
+      "atomlens": "0.1.0",
+      "ase": "3.29.0",
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "torch": "2.13.0",
+      "mace-torch": "0.3.10",
+      "chgnet": "0.4.0",
+      "plotly": "7.1.0"
+    },
+    "cuda_visible_devices": null,
+    "torch": {
+      "available": true,
+      "version": "2.13.0+cu130",
+      "cuda_available": false,
+      "cuda_device_count": 1
+    }
+  },
+  "dtype": "torch.float32",
+  "device": "cpu"
+}

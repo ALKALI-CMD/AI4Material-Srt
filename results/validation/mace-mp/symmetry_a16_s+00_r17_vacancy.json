@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "a16_s+00_r17_vacancy",
+    "angle": 16,
+    "strain": 0,
+    "seed": 17,
+    "state": "vacancy",
+    "n_atoms": 39
+  },
+  "rows": [
+    {
+      "transform": "rotation",
+      "n_common": 298,
+      "n_base": 298,
+      "energy_error": 1.4210854715202004e-14,
+      "attribution_max_error": 4.468647674116255e-15,
+      "spearman": 0.9999999999999999
+    },
+    {
+      "transform": "translation",
+      "n_common": 298,
+      "n_base": 298,
+      "energy_error": 1.4210854715202004e-14,
+      "attribution_max_error": 5.828670879282072e-15,
+      "spearman": 0.9999999999999999
+    },
+    {
+      "transform": "permutation",
+      "n_common": 298,
+      "n_base": 298,
+      "energy_error": 0.0,
+      "attribution_max_error": 3.3306690738754696e-16,
+      "spearman": 0.9999999999999999
+    }
+  ]
+}

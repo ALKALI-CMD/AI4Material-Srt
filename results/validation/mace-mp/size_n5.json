@@ -1,0 +1,10 @@
+{
+  "n": 5,
+  "atoms_perfect": 625,
+  "atoms_vacancy": 624,
+  "mu_I_model_eV": -1.3008501891606308,
+  "energy_perfect": -1771.8972080637586,
+  "energy_vacancy": -1769.5468687060327,
+  "unrelaxed_reference_energy": 1.0494891685653123,
+  "seconds": 8.77880859375
+}

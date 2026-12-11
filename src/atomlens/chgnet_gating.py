@@ -118,7 +118,8 @@ def chgnet_gated_energy(calc, atoms: Atoms, gater: ChgnetEdgeGater, gate_per_bon
         g = torch.as_tensor(np.asarray(gate_per_bond, dtype=np.float32), device=calc.device)
         gater.set_bond_gate(g)
     energy = calc.model([graph], task="e")["e"]
-    return float(energy.detach().cpu().item())
+    factor = len(atoms) if calc.model.is_intensive else 1
+    return float(energy.detach().cpu().item()) * factor
 
 
 def chgnet_edge_gate_integrated_gradients(calc, atoms: Atoms, n_steps: int = 24) -> dict:
@@ -130,7 +131,7 @@ def chgnet_edge_gate_integrated_gradients(calc, atoms: Atoms, n_steps: int = 24)
 
     graph = _build_graph(calc, atoms)
     n_bonds = graph.undirected2directed.shape[0]
-    n_atoms = int(graph.atomic_number.shape[0])
+    n_atoms = int(graph.atomic_number.shape[0]) if calc.model.is_intensive else 1
     info = chgnet_bond_info(calc, atoms)
 
     gater = ChgnetEdgeGater(calc)
@@ -149,8 +150,8 @@ def chgnet_edge_gate_integrated_gradients(calc, atoms: Atoms, n_steps: int = 24)
             g = torch.full((n_bonds,), float(alpha), device=calc.device, requires_grad=True)
             gater.set_bond_gate(g)
             energy = calc.model([graph], task="e")["e"].sum()
-            energy.backward()
-            grads[step] = g.grad.detach().cpu().numpy()
+            gradient, = torch.autograd.grad(energy, g)
+            grads[step] = gradient.detach().cpu().numpy()
 
         trapezoid = getattr(np, "trapezoid", None) or np.trapz
         attribution = trapezoid(grads, x=alphas, axis=0)

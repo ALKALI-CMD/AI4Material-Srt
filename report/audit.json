@@ -1,0 +1,7 @@
+{
+  "sample_files": 240,
+  "expected": 240,
+  "all_residuals_under_target": true,
+  "periodic_symmetry_alignment_complete": true,
+  "layer_channel_sum_error": 6.661338147750939e-16
+}
